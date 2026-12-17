@@ -1,0 +1,22 @@
+[
+  {
+    "file": "page-1.jpg",
+    "http": 200,
+    "text": "```json\n{\n  \"page_note\": \"Most product lines do not have visible barcodes or SKUs. Only one partial numeric identifier is visible next to a product line.\",\n  \"barcodes\": [\n    {\n      \"code\": \"740100070 7723\",\n      \"near_text\": \"RAPTOR ENERGY DRINK PLASTIC 24/20oz\"\n    },\n    {\n      \"code\": \"2000001\",\n      \"near_text\": \"Invoice/document number top right\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "file": "page-2.jpg",
+    "http": 200,
+    "text": "```json\n{\n  \"page_note\": \"Invoice from Mexico Central Foods dated 7/1/2026, invoice number 2000002. No barcodes or SKUs are present on this page. The only numeric identifiers are the invoice number and phone/fax numbers.\",\n  \"barcodes\": [\n    {\n      \"code\": \"2000002\",\n      \"near_text\": \"Invoice/document number top right of invoice\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "file": "page-3.jpg",
+    "http": 200,
+    "text": "```json\n{\n  \"page_note\": \"No barcodes, SKUs, or non-price numeric identifiers are visible on this invoice page. The only numeric values present are prices, quantities, invoice number, date, phone numbers, and address zip codes.\",\n  \"barcodes\": [\n    {\n      \"code\": \"2000003\",\n      \"near_text\": \"Invoice number top right\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "file": "page-4.jpg",
+    "http": 200,
+    "text": "```json\n{\n  \"page_note\": \"Page 1 of invoice #2000004 dated 7/23/2026 from Mexico Central Foods\",\n  \"barcodes\": [\n    {\n      \"code\": \"610259\",\n      \"near_text\": \"ZAMBOS PICOSITOS 24x5.46oz\"\n    },\n    {\n      \"code\": \"107508946\",\n      \"near_text\": \"ZAMBOS PICOSITOS 24x5.46oz (155GR) CHICO\"\n    },\n    {\n      \"code\": \"10259\",\n      \"near_text\": \"SABRITAS FRITOS CON CHORIZO GRANDE 15 PZAS\"\n    },\n    {\n      \"code\": \"2000004\",\n      \"near_text\": \"Invoice number top right\"\n    }\n  ]\n}\n```"
+  }
+]

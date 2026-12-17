@@ -1,0 +1,52 @@
+[
+  {
+    "item_name": "Elf Bar BC5000 Watermelon Ice 5% 5000 puffs",
+    "size": "5000 puffs",
+    "must_match": true
+  },
+  {
+    "item_name": "Elfbar 600 Blueberry",
+    "size": "600 puffs",
+    "must_match": true
+  },
+  {
+    "item_name": "Elf Bar Strawberry Ice",
+    "size": null,
+    "must_match": true
+  },
+  {
+    "item_name": "Elfbar Peach Ice disposable",
+    "size": null,
+    "must_match": true
+  },
+  {
+    "item_name": "Elf Bar Mix Berries",
+    "size": null,
+    "must_match": true
+  },
+  {
+    "item_name": "Elfbar 5000 Mango",
+    "size": "5000 puffs",
+    "must_match": true
+  },
+  {
+    "item_name": "JUUL Virginia Tobacco pods 5%",
+    "size": "4ct",
+    "must_match": true
+  },
+  {
+    "item_name": "Juul Blond Royal pods",
+    "size": null,
+    "must_match": true
+  },
+  {
+    "item_name": "Geekvape L200 kit",
+    "size": null,
+    "must_match": true
+  },
+  {
+    "item_name": "88 Vape e-liquid Cola 10ml 6mg",
+    "size": "10ml",
+    "must_match": true
+  }
+]

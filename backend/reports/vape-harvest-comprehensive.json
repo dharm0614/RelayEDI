@@ -1,0 +1,38 @@
+{
+  "go_upc_phase": {
+    "name_search_http": 400,
+    "note": "GET https://go-upc.com/search?q=vape (and e-cigarette, disposable, pod system, vaping, elf bar, juul) returns 400 Invalid Value. Experimental /api/v1/search is 404. Official API is barcode-only: GET /api/v1/code/:code. Go-UPC cannot be scraped by product name. Existing catalog rows with source=go_upc: 12."
+  },
+  "manufacturer_phase": {
+    "json_ld_imported": 0,
+    "pages_tried": ["juul.com", "vuse.com", "njoy.com", "smok.com", "vaporesso.com", "geekvape.com"],
+    "note": "Brand homepages do not publish GTINs in JSON-LD. Product lists without barcodes were not imported. GTINs were not invented from flavor names."
+  },
+  "wholesale_phase": {
+    "note": "iVape / Vape Wholesale / Vapor Hub do not publish GTIN lists on the public web. State vapor directories are the retailer-facing certified barcode lists."
+  },
+  "state_directories": {
+    "ncdor": 674,
+    "wisconsin_dor": 599,
+    "louisiana_atc": 548,
+    "note": "Official published UPC/SKU columns. Invalid check digits skipped. Nicotine pouches and hemp/cannabis rows skipped. Deduped by GTIN across states."
+  },
+  "totals": {
+    "unique_valid_vape_gtins": 1964,
+    "with_nicotine": 892,
+    "with_device_type": 1475,
+    "distinct_brands": 189,
+    "target_requested": 5000,
+    "invented_gtins": 0
+  },
+  "matching_category": {
+    "regions": ["Mexico", "USA"],
+    "required_fields": ["nicotine_strength_mg", "device_type", "flavor", "pack_size"],
+    "device_types": ["disposable", "pod", "cartridge", "mod", "e_liquid", "device"],
+    "size_conversions": "5000 puffs ≈ 13ml; 5% = 50 mg/ml; 3mg = 0.3%; 5mg = 0.5%"
+  },
+  "regression": {
+    "vape_invoice_10": { "matched": 10, "total": 10, "rate_pct": 100 },
+    "vape_invoice_50": { "matched": 49, "total": 50, "rate_pct": 98 }
+  }
+}

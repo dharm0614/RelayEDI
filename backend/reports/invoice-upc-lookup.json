@@ -1,0 +1,603 @@
+{
+  "generated_at": "2026-08-24T20:16:52.082Z",
+  "source": {
+    "description": "Printed lines from the Mexico Central Foods 4-page invoice set (2000001 = 22 lines, 2000002 = 5 lines). Names come from the prior Claude Vision extract; original JPEG bytes are not stored in this VM.",
+    "invoices": [
+      "2000001",
+      "2000002"
+    ],
+    "file": "backend/reports/mexican-invoice-rematch-local.json",
+    "product_count": 27
+  },
+  "api": {
+    "requested": "GET https://api.goupc.com/v3/product?barcode={product_name}",
+    "requested_probe": {
+      "http_status": 0,
+      "error": "fetch failed"
+    },
+    "official": "GET https://go-upc.com/api/v1/code/:code (barcode only, 2 req/s, $0.02 on 200/404)",
+    "name_search": "Not available on this API key. Go-UPC keyword search is experimental and requires contacting them. Sending a product name to /v1/code/:code returns HTTP 400.",
+    "go_upc_returns_price": false
+  },
+  "cost": {
+    "live_calls": 27,
+    "billed_lookups": 10,
+    "cost_cents": 20,
+      "cost_usd": 0.2,
+      "note": "HTTP 400 invalid-format responses are not billed. Ten names still returned HTTP 404 because they contain digit clusters (for example 12/625, 24/20oz); Go-UPC treated those as barcode lookups at $0.02 each. No GTIN was assigned from those misses. 200 and 404 are billed; 400 is not."
+  },
+  "counts": {
+    "found": 0,
+    "not_found": 27,
+    "multiple_variants": 0
+  },
+  "rows": [
+    {
+      "invoice_number": "2000001",
+      "product_name": "JUMEX LATA MANGO 12X16.9oz",
+      "pack_size": "16.9oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=JUMEX%20LATA%20MANGO%2012X16.9oz",
+          "http_status": 0,
+          "error": "fetch failed"
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/JUMEX%20LATA%20MANGO%2012X16.9oz",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "JUMEX LATA FRESA/BANANA 12X16.9oz",
+      "pack_size": "16.9oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=JUMEX%20LATA%20FRESA%2FBANANA%2012X16.9oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/JUMEX%20LATA%20FRESA%2FBANANA%2012X16.9oz",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "JUMEX LATA DURAZNO 12X16.9oz",
+      "pack_size": "16.9oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=JUMEX%20LATA%20DURAZNO%2012X16.9oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/JUMEX%20LATA%20DURAZNO%2012X16.9oz",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "JUMEX LATA COCO Y PINA 12x16.9oz",
+      "pack_size": "16.9oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=JUMEX%20LATA%20COCO%20Y%20PINA%2012x16.9oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/JUMEX%20LATA%20COCO%20Y%20PINA%2012x16.9oz",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "JARRITO MANDARINA 24X13oz",
+      "pack_size": "13oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=JARRITO%20MANDARINA%2024X13oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/JARRITO%20MANDARINA%2024X13oz",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "JARRITO TAMARINDO 24x13oz",
+      "pack_size": "13oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=JARRITO%20TAMARINDO%2024x13oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/JARRITO%20TAMARINDO%2024x13oz",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "ALOEVINE SABOR PINA 20X500 ML",
+      "pack_size": "500ml",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=ALOEVINE%20SABOR%20PINA%2020X500%20ML",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/ALOEVINE%20SABOR%20PINA%2020X500%20ML",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "ALOEVINE SABOR MANGO 20X500",
+      "pack_size": "500ml",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=ALOEVINE%20SABOR%20MANGO%2020X500",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/ALOEVINE%20SABOR%20MANGO%2020X500",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "ALOEVINE SABOR MANGO 12X1.5LT",
+      "pack_size": "1.5L",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=ALOEVINE%20SABOR%20MANGO%2012X1.5LT",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/ALOEVINE%20SABOR%20MANGO%2012X1.5LT",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "ALOEVINE SABOR PINA 12X1.5LT",
+      "pack_size": "1.5L",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=ALOEVINE%20SABOR%20PINA%2012X1.5LT",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/ALOEVINE%20SABOR%20PINA%2012X1.5LT",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "JARRITO AGUA MINERAL 24x12.5oz",
+      "pack_size": "12.5oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=JARRITO%20AGUA%20MINERAL%2024x12.5oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/JARRITO%20AGUA%20MINERAL%2024x12.5oz",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "RAPTOR ENERGY DRINK PLASTIC 24/20oz",
+      "pack_size": "20oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=RAPTOR%20ENERGY%20DRINK%20PLASTIC%2024%2F20oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/RAPTOR%20ENERGY%20DRINK%20PLASTIC%2024%2F20oz",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "VOLT BLUE ENERGY BLUEBERRY 15X16 OZ",
+      "pack_size": "16oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=VOLT%20BLUE%20ENERGY%20BLUEBERRY%2015X16%20OZ",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/VOLT%20BLUE%20ENERGY%20BLUEBERRY%2015X16%20OZ",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "ELECTROLIT BEBIDA MORA AZUL 12/625ml",
+      "pack_size": "625ml",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=ELECTROLIT%20BEBIDA%20MORA%20AZUL%2012%2F625ml",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/ELECTROLIT%20BEBIDA%20MORA%20AZUL%2012%2F625ml",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "ELECTROLIT BEBIDA CHERRY ICE 12/625",
+      "pack_size": "625ml",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=ELECTROLIT%20BEBIDA%20CHERRY%20ICE%2012%2F625",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/ELECTROLIT%20BEBIDA%20CHERRY%20ICE%2012%2F625",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "ELECTROLIT SABOR TORONJA 12/625 ML",
+      "pack_size": "625ml",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=ELECTROLIT%20SABOR%20TORONJA%2012%2F625%20ML",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/ELECTROLIT%20SABOR%20TORONJA%2012%2F625%20ML",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "VIVE 100% MORA-AZUL BEBIDA ENERGETICA 24/16.09 OZ",
+      "pack_size": "16.09oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=VIVE%20100%25%20MORA-AZUL%20BEBIDA%20ENERGETICA%2024%2F16.09%20OZ",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/VIVE%20100%25%20MORA-AZUL%20BEBIDA%20ENERGETICA%2024%2F16.09%20OZ",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "VIVE 100% ORIGINAL VERDE BEBIDA ENERGETICA 24/16.09 OZ",
+      "pack_size": "16.09oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=VIVE%20100%25%20ORIGINAL%20VERDE%20BEBIDA%20ENERGETICA%2024%2F16.09%20OZ",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/VIVE%20100%25%20ORIGINAL%20VERDE%20BEBIDA%20ENERGETICA%2024%2F16.09%20OZ",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)",
+      "pack_size": "500ml",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=AMP%20365%20ENERGY%20DRINK%20PLASTICA%2012%2F500ml%20(LIMON)",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/AMP%20365%20ENERGY%20DRINK%20PLASTICA%2012%2F500ml%20(LIMON)",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "TOPOCHICO 24X12 OZ vidrio",
+      "pack_size": "12oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=TOPOCHICO%2024X12%20OZ%20vidrio",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/TOPOCHICO%2024X12%20OZ%20vidrio",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "FOCO COCO QUEMADO 24/17.6oz",
+      "pack_size": "17.6oz",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=FOCO%20COCO%20QUEMADO%2024%2F17.6oz",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/FOCO%20COCO%20QUEMADO%2024%2F17.6oz",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000001",
+      "product_name": "BOING TETRA DURAZNO 12/1 LT",
+      "pack_size": "1L",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=BOING%20TETRA%20DURAZNO%2012%2F1%20LT",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/BOING%20TETRA%20DURAZNO%2012%2F1%20LT",
+          "http_status": 404,
+          "error": null
+        }
+      },
+      "cost_cents": 2
+    },
+    {
+      "invoice_number": "2000002",
+      "product_name": "SPRITE MEXICANO 24X500 OZ MEDIO LITRO",
+      "pack_size": "500ml",
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=SPRITE%20MEXICANO%2024X500%20OZ%20MEDIO%20LITRO",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/SPRITE%20MEXICANO%2024X500%20OZ%20MEDIO%20LITRO",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000002",
+      "product_name": "SQUIRT MEXICANO",
+      "pack_size": null,
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=SQUIRT%20MEXICANO",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/SQUIRT%20MEXICANO",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000002",
+      "product_name": "NATURAS",
+      "pack_size": null,
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=NATURAS",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/NATURAS",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000002",
+      "product_name": "PEPSI",
+      "pack_size": null,
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=PEPSI",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/PEPSI",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    },
+    {
+      "invoice_number": "2000002",
+      "product_name": "PAKETAZO VERDE GRANDE",
+      "pack_size": null,
+      "gtin": null,
+      "status": "Not Found",
+      "price": null,
+      "api": {
+        "requested_v3": {
+          "url": "https://api.goupc.com/v3/product?barcode=PAKETAZO%20VERDE%20GRANDE",
+          "http_status": 0,
+          "error": null
+        },
+        "official_code": {
+          "url": "https://go-upc.com/api/v1/code/PAKETAZO%20VERDE%20GRANDE",
+          "http_status": 400,
+          "error": "The provided code is not in a recognized format."
+        }
+      },
+      "cost_cents": 0
+    }
+  ]
+}

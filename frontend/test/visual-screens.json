@@ -1,0 +1,9 @@
+[
+  { "id": "landing", "path": "/", "title": "Marketing" },
+  { "id": "login", "path": "/login", "title": "Login" },
+  { "id": "register", "path": "/register", "title": "Signup" },
+  { "id": "invoices", "path": "/app", "title": "Invoice list" },
+  { "id": "invoice-detail", "path": "/app/stores/1/invoices/1", "title": "Invoice detail" },
+  { "id": "billing", "path": "/stores/1/billing", "title": "Billing" },
+  { "id": "stores", "path": "/app/stores", "title": "Store management" }
+]

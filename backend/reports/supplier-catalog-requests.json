@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-08-24T19:41:12.992Z",
+  "resend_configured": true,
+  "reply_to": null,
+  "requested_fields": [
+    "gtin",
+    "brand",
+    "item_name",
+    "size",
+    "case_pack"
+  ],
+  "note": "Part A does not invent GTINs. Drafts are always written so the same letter can be pasted into a brand contact form.",
+  "results": [
+    {
+      "brand": "Jumex",
+      "to": "catalog@example.com",
+      "status": "SEND_FAILED",
+      "error": "The invoiceocr.app domain is not verified. Please, add and verify your domain on https://resend.com/domains",
+      "source": "https://jumexus.com/pages/contact-us",
+      "draft": "supplier-catalog-drafts/jumex.txt"
+    },
+    {
+      "brand": "Boing (Cooperativa Pascual)",
+      "to": "orders@example.com",
+      "status": "SEND_FAILED",
+      "error": "The invoiceocr.app domain is not verified. Please, add and verify your domain on https://resend.com/domains",
+      "source": "https://pascual.com.mx/",
+      "draft": "supplier-catalog-drafts/boing-cooperativa-pascual.txt"
+    },
+    {
+      "brand": "Jarritos",
+      "to": null,
+      "status": "DRAFT_ONLY",
+      "reason": "No public catalog email; contact form only.",
+      "source": "https://jarritosoficial.com/contacto/",
+      "draft": "supplier-catalog-drafts/jarritos.txt"
+    },
+    {
+      "brand": "Electrolit",
+      "to": null,
+      "status": "DRAFT_ONLY",
+      "reason": "No public catalog email listed.",
+      "source": "https://electrolit.com/",
+      "draft": "supplier-catalog-drafts/electrolit.txt"
+    },
+    {
+      "brand": "Vive",
+      "to": null,
+      "status": "DRAFT_ONLY",
+      "reason": "No public catalog email listed.",
+      "source": "https://vive100.com/",
+      "draft": "supplier-catalog-drafts/vive.txt"
+    },
+    {
+      "brand": "Aloevine",
+      "to": null,
+      "status": "DRAFT_ONLY",
+      "reason": "No public trade email found.",
+      "source": null,
+      "draft": "supplier-catalog-drafts/aloevine.txt"
+    },
+    {
+      "brand": "AMP",
+      "to": null,
+      "status": "DRAFT_ONLY",
+      "reason": "No public convenience-catalog email found.",
+      "source": "PepsiCo brand",
+      "draft": "supplier-catalog-drafts/amp.txt"
+    },
+    {
+      "brand": "Paketazo",
+      "to": null,
+      "status": "DRAFT_ONLY",
+      "reason": "No public trade email found.",
+      "source": null,
+      "draft": "supplier-catalog-drafts/paketazo.txt"
+    }
+  ]
+}

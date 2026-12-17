@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+backend/.env
+backend/.env.railway
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+mobile/.env
+backend/uploads/
+backend/secrets/
+*.sql.gz
+/tmp/upc_database.sql
+
+*.log
+.DS_Store
+.vite/
+
+# Local export drops and unused UI captures. Not read by the API or the clients.
+exports/
+docs/redesign-screenshots/

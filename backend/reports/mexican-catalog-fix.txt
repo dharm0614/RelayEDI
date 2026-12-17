@@ -1,0 +1,42 @@
+MEXICAN CATALOG BULK FIX
+generated_at: 2026-08-24T17:56:00Z
+
+Did not invent pack sizes or GTINs. Prompt SQL used gtin and exact brand =
+Jumex/Jarrito/Electrolito; this catalog uses upc and mixed-case Jumex /
+Jarritos / Electrolit.
+
+CUMULATIVE UPDATES
+  Sizes filled from a real volume token: 7
+    (the 454 MISSING_SIZE audit rows have no oz/ml/L in item_name)
+  Brand prefixed onto USDA-style names: 481
+  Spanish flavor aliases (fresa/strawberry, durazno/peach, ...): 84
+  Duplicate generic names disambiguated (size or UPC suffix): 268
+  Leftover duplicate names: 0
+
+AUDIT (same Fuse self-match as upc:audit-mx)
+  Before: CRITICAL 507  WARNING 164  INFO 506   SELF_MATCH_FAILED 53
+  After:  CRITICAL 454  WARNING 38   INFO 4    SELF_MATCH_FAILED 0
+
+  CRITICAL remaining is empty size on rows with no volume in the name.
+  Cannot fill those without inventing 11.3oz vs 16.9oz. Paketazo still 0 rows.
+  WARNING remaining is mostly real size variants (same flavor, different packs).
+  INFO remaining: Jumex OCR junk "Cargando…", Cooperativa Pascual, Del Valle.
+
+MEXICO CENTRAL INVOICE LINES (local catalog matcher; production Postgres
+is railway.internal and not reachable from this VM)
+  Previous production rematch: 2000001 13/22, 2000002 4/5, overall 17/27 (63%)
+  After this catalog fix (local replay): 2000001 13/22, 2000002 4/5, overall 17/27
+
+  Still unmatched (missing packs, not name bugs):
+    JUMEX LATA MANGO 12X16.9oz (16.9oz)
+    JUMEX LATA FRESA/BANANA 12X16.9oz (16.9oz)
+    JUMEX LATA DURAZNO 12X16.9oz (16.9oz)
+    JUMEX LATA COCO Y PINA 12x16.9oz (16.9oz)
+    ALOEVINE SABOR MANGO 20X500 (500ml)
+    ALOEVINE SABOR MANGO 12X1.5LT (1.5L)
+    ALOEVINE SABOR PINA 12X1.5LT (1.5L)
+    AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON) (500ml)
+    BOING TETRA DURAZNO 12/1 LT (1L)
+    PAKETAZO VERDE GRANDE (no size)
+
+  Jumex 16.9oz lata must not be assigned 072878122504 (11.3oz can).

@@ -1,0 +1,457 @@
+{
+  "generated_at": "2026-08-24T17:25:31.929Z",
+  "expected_vs_actual": {
+    "ean_search": {
+      "expected": "500+",
+      "actual": 0,
+      "blocked": true
+    },
+    "wikidata": {
+      "expected": "2000-5000 beverages",
+      "actual": 2
+    },
+    "mercado_libre": {
+      "expected": "10000+",
+      "actual": 0,
+      "blocked": true
+    },
+    "open_food_facts": {
+      "expected": "5000+",
+      "actual": 1939
+    },
+    "walmart": {
+      "expected": "2000+",
+      "actual": 0,
+      "blocked": true
+    },
+    "kaggle": {
+      "expected": "50000-100000",
+      "actual": 0,
+      "note": "no Kaggle API key"
+    },
+    "github": {
+      "expected": "100000-200000",
+      "actual": 635
+    },
+    "manufacturer": {
+      "expected": "300-400",
+      "actual": 0
+    }
+  },
+  "source_counts": {
+    "ean_search": {
+      "rows": 0,
+      "errors": 8,
+      "note": "Paid API (api.ean-search.org). The ?format=json HTML URL is not public JSON."
+    },
+    "wikidata": {
+      "rows": 2,
+      "errors": 0,
+      "note": "P600 is not GTIN (use P3962). Worldwide P3962 is only ~2.8k items."
+    },
+    "mercado_libre": {
+      "rows": 0,
+      "errors": 7,
+      "note": "Public MLM search is forbidden from this datacenter IP."
+    },
+    "open_food_facts": {
+      "rows": 1939,
+      "errors": 1,
+      "note": "Live API host https://world.openfoodfacts.net (world.openfoodfacts.org returned 503)."
+    },
+    "walmart_mx": {
+      "rows": 0,
+      "errors": 4,
+      "note": "Search pages require a Mexico identity challenge from this IP."
+    },
+    "kaggle": {
+      "rows": 0,
+      "errors": 0,
+      "note": "Kaggle CLI/key not present. Used the public Datakick CSV mirrored on GitHub (same family as Kaggle UPC dumps). Grocery.com UPC xls links are not exposed as direct hrefs."
+    },
+    "github": {
+      "rows": 635,
+      "errors": 0,
+      "note": "papyrussolution/UhttBarcodeReference TSV, brand-filtered."
+    },
+    "manufacturer": {
+      "rows": 0,
+      "errors": 2,
+      "note": "Electrolit Shopify lists 26 products with barcode=null. Jumex is Cloudflare. Jarritos DNS/HTML. No manufacturer GTINs published."
+    }
+  },
+  "unique_valid_gtins": 2138,
+  "dual_or_manufacturer": 148,
+  "off_only_target_brands": 405,
+  "inserted_dual": 0,
+  "inserted_new_off_target": 4,
+  "already_in_catalog": 549,
+  "dual_samples": [
+    {
+      "upc": "021136010541",
+      "name": "Topo chico mineral Water 20oz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501125104411",
+      "name": "Suero electrolit coco 625ml",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "021136010480",
+      "name": "Topo chico Water mineral 1.5l",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501013122022",
+      "name": "Néctar clarificado de manzana",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501013122039",
+      "name": "Nectar jumex mango 1l brick",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501013122053",
+      "name": "Nectar jumex durazno 1l brick",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501013118193",
+      "name": "Nectar jumex manzana 335ml lata",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406021307",
+      "name": "Jumex pineapple nectar 11.3 fz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406021604",
+      "name": "Jumex guava Juice 11oz 11.3floz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406023103",
+      "name": "Can jumex nectar strawberry&banana 11.3floz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406063109",
+      "name": "Jumex low sodium nectar, strawberry-banana",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "75010935",
+      "name": "Nectar jumex durazno 200ml minibrick",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501013122114",
+      "name": "Jugo jumex pina 1l brick",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501013174199",
+      "name": "Nectar jumex manzana 450ml vidrio",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406065509",
+      "name": "Jumex mango Juice 64oz 64floz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406065608",
+      "name": "Strawberry-Banana Nectar From Concentrate",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "7501013122060",
+      "name": "Nectar jumex guayaba 1l brick",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406021505",
+      "name": "Apricot nectar from concentrate",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406021703",
+      "name": "Jumex nectar-Apple +crv 11.3oz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406021802",
+      "name": "Jumex mango Juice 11oz 11.3floz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406022403",
+      "name": "Jumex guanabana nectar 11.3 fz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406061600",
+      "name": "Jumex nectar guava tet 33.8floz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406061709",
+      "name": "Jumex tetra Apple nectar 33.8oz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406061808",
+      "name": "Jumex nectar mango tet 33.8floz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    },
+    {
+      "upc": "076406061907",
+      "name": "Jumex nectar Peach tet 33.8floz",
+      "sources": [
+        "github_uhtt",
+        "open_food_facts"
+      ]
+    }
+  ],
+  "still_missing_invoice_packs": [
+    "Jumex lata 16.9oz flavors",
+    "Aloevine 1.5L pineapple/mango",
+    "AMP 305 500ml plastic",
+    "Boing tetra durazno 1L",
+    "Paketazo verde grande"
+  ],
+  "errors": {
+    "ean_search": [
+      {
+        "brand": "Jumex",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      },
+      {
+        "brand": "Jarrito",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      },
+      {
+        "brand": "Electrolito",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      },
+      {
+        "brand": "Vive",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      },
+      {
+        "brand": "Aloevine",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      },
+      {
+        "brand": "AMP",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      },
+      {
+        "brand": "Boing",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      },
+      {
+        "brand": "Topo Chico",
+        "status": 403,
+        "note": "HTML search is not a public JSON API; token required at api.ean-search.org"
+      }
+    ],
+    "wikidata": [],
+    "mercado_libre": [
+      {
+        "brand": "Jumex",
+        "status": 403,
+        "body": {
+          "message": "forbidden",
+          "error": "forbidden",
+          "status": 403,
+          "cause": []
+        }
+      },
+      {
+        "brand": "Jarrito",
+        "status": 403,
+        "body": {
+          "message": "forbidden",
+          "error": "forbidden",
+          "status": 403,
+          "cause": []
+        }
+      },
+      {
+        "brand": "Electrolito",
+        "status": 403,
+        "body": {
+          "message": "forbidden",
+          "error": "forbidden",
+          "status": 403,
+          "cause": []
+        }
+      },
+      {
+        "brand": "Vive",
+        "status": 403,
+        "body": {
+          "message": "forbidden",
+          "error": "forbidden",
+          "status": 403,
+          "cause": []
+        }
+      },
+      {
+        "brand": "Aloevine",
+        "status": 403,
+        "body": {
+          "message": "forbidden",
+          "error": "forbidden",
+          "status": 403,
+          "cause": []
+        }
+      },
+      {
+        "brand": "Boing",
+        "status": 403,
+        "body": {
+          "message": "forbidden",
+          "error": "forbidden",
+          "status": 403,
+          "cause": []
+        }
+      },
+      {
+        "brand": "Paketazo",
+        "status": 403,
+        "body": {
+          "message": "forbidden",
+          "error": "forbidden",
+          "status": 403,
+          "cause": []
+        }
+      }
+    ],
+    "open_food_facts": [
+      {
+        "page": 11,
+        "status": 401
+      }
+    ],
+    "walmart_mx": [
+      {
+        "brand": "jumex",
+        "status": 412,
+        "note": "identity/captcha wall"
+      },
+      {
+        "brand": "jarrito",
+        "status": 412,
+        "note": "identity/captcha wall"
+      },
+      {
+        "brand": "electrolito",
+        "status": 412,
+        "note": "identity/captcha wall"
+      },
+      {
+        "brand": "vive",
+        "status": 412,
+        "note": "identity/captcha wall"
+      }
+    ],
+    "kaggle": [],
+    "github": [],
+    "manufacturer": [
+      {
+        "url": "https://jumex.com/",
+        "status": 403,
+        "note": "http error"
+      },
+      {
+        "url": "https://jarritos.com/",
+        "status": 200,
+        "note": "challenge/cloudflare or no gtin"
+      }
+    ]
+  }
+}

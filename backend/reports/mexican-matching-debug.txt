@@ -1,0 +1,68 @@
+MEXICAN UPC MATCHING DEBUG
+generated_at: 2026-08-24
+
+Live invoices (invoice 2000003 is gone):
+  #2000001 MEXICO CENTRAL FOODS  22 lines  (Jumex / Jarrito / Aloevine / Electrolit / Vive)
+  #2000002 MEXICO CENTRAL FOODS   5 lines  (Sprite Mexicano, Squirt, Naturas, Pepsi, Paketazo)
+
+BEFORE (production, as stored):
+  Invoice 2000001: 7 matched / 22 total  (31.8%)
+  Invoice 2000002: 3 matched / 5 total   (60.0%)
+  Overall: 10/27  (37.0%)
+
+AFTER (production rematch with the updated matcher):
+  Invoice 2000001: 13 matched / 22 total  (59.1%)
+  Invoice 2000002: 4 matched / 5 total    (80.0%)
+  Overall: 17/27  (63.0%)
+
+Production rematch wrote these new hits on 2000001: Jarritos Tamarindo, Mineragua,
+Volt Blue, Electrolit Cherry Ice, Electrolit Toronja, Vive Original, Foco roasted
+coconut. Sprite Mexicano medio litro matched a 500ml Sprite. Aloevine mango 500ml
+was cleared (it had been pinned to a generic Aloevine 500ml with no mango in the name).
+
+FINDINGS:
+  Products already in the catalog but not matching: 8
+    Jarritos Tamarindo 13oz     -> 090478410029 (370ml)
+    Jarritos Mineragua 12.5oz   -> 090478008332
+    Volt Blue 16oz              -> 7503027753650 (473ml)
+    Electrolit Cherry Ice 625ml -> 887725002416 (unsized catalog row)
+    Electrolit Toronja 625ml    -> 887725001815 Pink Grapefruit (unsized)
+    Vive 100% Original 16.09oz  -> 7702354253769 (500ml)
+    Foco Coco Quemado 17.6oz    -> 016229902933 (520ml)
+    Sprite Mexicano medio litro -> Sprite 500ml (name parsed as 500oz in the stored size column)
+
+  Matcher fixed by:
+    - Fuse query is brand + distinctive flavor (not size, not alias translations)
+    - Candidate Fuse threshold 0.72 (global Fuse stays 0.4)
+    - Spanish flavor aliases (fresa, durazno, pina, toronja, mora, quemado, mineragua)
+    - Word-boundary token match so "grape" does not hit "grapefruit"
+    - Size-aware substring ranking; 16.09oz is treated as 500ml
+    - Lata/can invoices never take an unsized "1 CAN" row or a 500ml carton
+    - Flavor conflict: Jumex Lata Mango will not take "Naranja y mango"
+    - medio litro / OCR "24X500 OZ" parsed as 500ml
+
+  New GTINs added: 4 verified upserts (Foco roasted coconut 520ml, Electrolit Cherry Ice,
+    Jarritos Mineragua 12.5oz, Jarritos Tamarind 370ml). Prompt "manual_seed" GTINs were
+    NOT inserted (duplicates / wrong sizes / invented codes).
+  Cost (Go-UPC calls only): $0.00 this pass (barcode-only API; no name search)
+
+  Still unmatched (genuinely missing or wrong pack):
+    Jumex Lata 16.9oz mango / fresa-banana / durazno / coco-pina
+      Catalog has 11.3oz cans and 500ml Unico Fresco / tetra, not 16.9oz lata.
+      Open Food Facts search for "jumex mango 16.9" returned 0 hits.
+    Aloevine mango 500ml and both Aloevine 1.5L flavors (no sized mango; 1.5L pineapple missing)
+    AMP 305/365 500ml plastic (catalog Amp Energy is 16oz / 473ml cans)
+    Boing Tetra Durazno 1L (catalog peach is 250ml or unsized)
+    Paketazo verde grande (0 catalog rows)
+
+SUMMARY:
+  The problem was mostly (1) plus (4), not an empty Mexican catalog.
+  1. Products existed but Fuse searched "volt blue blueberry 16oz" and substring picked a
+     wrong-size sibling, then the size gate dropped the whole match.
+  2. Spanish flavors are now aliased, but that was not enough by itself.
+  3. Size variants are handled when volumes actually match (13oz ~ 370ml, 16oz ~ 473ml,
+     16.09oz ~ 500ml, 17.6oz ~ 520ml). 16.9oz Jumex lata is not equivalent to 11.3oz.
+  4. Jumex 16.9oz lata, Aloevine 1.5L pineapple, AMP 500ml plastic, Boing 1L peach, and
+     Paketazo are missing from every free dump we loaded. They stay unmatched.
+
+Do not assign 072878122504 (11.3oz Jumex mango can) to a 16.9oz invoice line.

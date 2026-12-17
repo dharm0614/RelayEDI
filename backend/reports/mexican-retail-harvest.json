@@ -1,0 +1,339 @@
+{
+  "started_at": "2026-09-10T03:18:57.136Z",
+  "query_count": 3,
+  "started_at_index": 0,
+  "added": 0,
+  "updated": 0,
+  "review": 1,
+  "rejected": 0,
+  "processed": 3,
+  "bySource": {},
+  "reasons": {
+    "unconfirmed_single_image": 1
+  },
+  "errors": [
+    {
+      "query": "Electrolit mora azul 625ml",
+      "category": "MLM1403",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "query": "Electrolit mora azul 625ml",
+      "category": "MLM1246",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "mercadolibre",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "mercadolibre",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "ebay",
+      "skipped": "robots_disallow"
+    },
+    {
+      "source": "ebay",
+      "skipped": "robots_disallow"
+    },
+    {
+      "source": "retailer_mx:walmart_mx",
+      "status": 412,
+      "error": "blocked"
+    },
+    {
+      "source": "retailer_mx:chedraui",
+      "status": 404,
+      "error": "blocked"
+    },
+    {
+      "query": "AMP 365 lemon 500ml",
+      "category": "MLM1403",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "query": "AMP 365 lemon 500ml",
+      "category": "MLM1246",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "mercadolibre",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "mercadolibre",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "amazon_mx",
+      "skipped": "no_product_listings"
+    },
+    {
+      "source": "ebay",
+      "skipped": "robots_disallow"
+    },
+    {
+      "source": "ebay",
+      "skipped": "robots_disallow"
+    },
+    {
+      "source": "retailer_mx:walmart_mx",
+      "skipped": "challenge_wall"
+    },
+    {
+      "query": "Jumex fresa banana 16.9oz",
+      "category": "MLM1403",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "query": "Jumex fresa banana 16.9oz",
+      "category": "MLM1246",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "mercadolibre",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "mercadolibre",
+      "status": 403,
+      "error": "ml_search_failed"
+    },
+    {
+      "source": "ebay",
+      "skipped": "robots_disallow"
+    },
+    {
+      "source": "ebay",
+      "skipped": "robots_disallow"
+    },
+    {
+      "source": "retailer_mx:walmart_mx",
+      "status": 412,
+      "error": "blocked"
+    },
+    {
+      "source": "retailer_mx:chedraui",
+      "status": 404,
+      "error": "blocked"
+    }
+  ],
+  "blocked_queries": [],
+  "still_missing": [
+    "Electrolit mora azul 625ml",
+    "AMP 365 lemon 500ml",
+    "Jumex fresa banana 16.9oz"
+  ],
+  "text_added": 0,
+  "image_added": 0,
+  "image_pass": {
+    "products": [
+      {
+        "query": "Electrolit mora azul 625ml",
+        "images_fetched": 10,
+        "decodes_attempted": 58,
+        "decodes_succeeded": 0,
+        "vision_attempted": 4,
+        "rejected": [
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/112/518/3454/front_fr.3.full.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/71LfsDSl8HL._AC_SL1254_.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/112/518/3454/front_fr.3.400.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/71wiQY7Zu9L._AC_SL1254_.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/112/519/6102/front_en.3.full.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/71Vw9n54u5L._AC_SL1254_.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/112/519/6102/front_en.3.400.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/719FG+5gghL._AC_SL1254_.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/71pg-FgnXzL._AC_SL1254_.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/71HAoLvgSGL._AC_SL1254_.jpg",
+            "reason": "decode_failed"
+          }
+        ],
+        "resolved": false,
+        "confirm_reason": null
+      },
+      {
+        "query": "AMP 365 lemon 500ml",
+        "images_fetched": 6,
+        "decodes_attempted": 24,
+        "decodes_succeeded": 0,
+        "vision_attempted": 4,
+        "rejected": [
+          {
+            "image": "https://images.openfoodfacts.org/images/products/740/100/591/3594/front_es.3.full.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/740/100/591/3594/front_es.3.400.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/740/100/598/0879/front_es.3.full.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/740/100/598/0879/front_es.3.400.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/740/100/591/0524/front_es.6.full.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/740/100/591/0524/front_es.6.400.jpg",
+            "reason": "decode_failed"
+          }
+        ],
+        "resolved": false,
+        "confirm_reason": null
+      },
+      {
+        "query": "Jumex fresa banana 16.9oz",
+        "images_fetched": 10,
+        "decodes_attempted": 56,
+        "decodes_succeeded": 1,
+        "vision_attempted": 4,
+        "rejected": [
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/101/319/1219/nutrition_es.4.full.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/615aBPQA0qL._AC_SL1500_.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/101/319/1219/front_es.3.full.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/101/319/1219/nutrition_es.4.400.jpg",
+            "reason": "no_vision_key"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/718axfKdUEL._AC_SL1500_.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/101/319/1219/front_es.3.400.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/81hyVBvmXcL._AC_SL1500_.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://images.openfoodfacts.org/images/products/750/101/310/2703/front_es.3.full.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/71lxukkP5TL._AC_SL1500_.jpg",
+            "reason": "decode_failed"
+          },
+          {
+            "image": "https://m.media-amazon.com/images/I/81oji33r89L._AC_SL1500_.jpg",
+            "upc": "5507424577064",
+            "reason": "unconfirmed_single_image"
+          }
+        ],
+        "resolved": false,
+        "confirm_reason": null
+      }
+    ],
+    "resolved": 0,
+    "review": 1,
+    "images_fetched": 26,
+    "decodes_attempted": 138,
+    "decodes_succeeded": 1,
+    "vision_attempted": 12
+  },
+  "threshold": 0.75,
+  "open_catalog_gaps": [],
+  "finished_at": "2026-09-10T03:19:16.709Z",
+  "next_query_index": 0,
+  "done": true,
+  "mexico_central": {
+    "source": "fixture-2000001",
+    "total": 22,
+    "matched": 19,
+    "unmatched": 3,
+    "rate": 0.8636363636363636,
+    "rate_pct": 86.4,
+    "min_rate": 0.827,
+    "pass": true,
+    "misses": [
+      {
+        "name": "ELECTROLIT BEBIDA MORA AZUL 12/625ml",
+        "reason": "expected_match"
+      }
+    ],
+    "unexpected": []
+  },
+  "mexican_grocery_fixture": {
+    "total": 22,
+    "matched": 19,
+    "rate": 0.8636363636363636,
+    "missing": [
+      "JUMEX LATA FRESA/BANANA 12X16.9oz",
+      "ELECTROLIT BEBIDA MORA AZUL 12/625ml",
+      "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)"
+    ]
+  },
+  "names_still_without_gtin": [
+    "JUMEX LATA FRESA/BANANA 12X16.9oz",
+    "ELECTROLIT BEBIDA MORA AZUL 12/625ml",
+    "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)"
+  ],
+  "resolved_text_vs_image": {
+    "text_rows_added": 0,
+    "image_rows_added": 0,
+    "image_products_resolved": 0,
+    "image_products_review": 1,
+    "images_fetched": 26,
+    "decodes_attempted": 138,
+    "decodes_succeeded": 1,
+    "vision_attempted": 12,
+    "gap_products": 3,
+    "note": "Claude Vision skipped: no CLAUDE_API_KEY in this environment. Decoder + OFF/catalog lookup only. Google Image search is never used. Mercado Libre 403 from this datacenter; eBay robots Disallow; Walmart MX 412. OFF Electrolit mora azul 625ml listing exists but only a front photo (no barcode in frame)."
+  }
+}

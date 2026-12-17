@@ -1,0 +1,27 @@
+MEXICAN GTIN HARVEST
+generated_at: 2026-08-24T17:25:31.929Z
+
+Source yields (valid GTINs) vs prompt estimates:
+  ean_search: 0 (expected 500+) [blocked]
+  wikidata: 2 (expected 2000-5000 beverages)
+  mercado_libre: 0 (expected 10000+) [blocked]
+  open_food_facts: 1939 (expected 5000+)
+  walmart: 0 (expected 2000+) [blocked]
+  kaggle: 0 (expected 50000-100000) — no Kaggle API key
+  github: 635 (expected 100000-200000)
+  manufacturer: 0 (expected 300-400)
+
+Unique valid GTINs: 2138
+2+ sources or manufacturer: 148
+Inserted new dual-source: 0
+Inserted new OFF target-brand gaps: 4
+Already in catalog: 549
+
+Blocked / unusable as specified:
+  EAN-Search HTML ?format=json is 403; real API needs a paid token
+  Mercado Libre MLM search is 403 from this IP
+  Walmart.com.mx identity wall
+  Kaggle has no API key in this environment
+  Jumex.com Cloudflare; Electrolit Shopify barcodes are empty
+
+Wikidata note: P600 is not GTIN. P3962 (real GTIN property) has ~2816 items worldwide, 1 for Mexico.

@@ -1,0 +1,54 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: invoice_ocr_db
+      POSTGRES_USER: invoice_user
+      POSTGRES_PASSWORD: invoice_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - invoice_ocr_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invoice_user -d invoice_ocr_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  api:
+    build: ./backend
+    ports:
+      - "3001:3001"
+    env_file:
+      - ./backend/.env
+    environment:
+      DATABASE_URL: postgresql://invoice_user:invoice_pass@postgres:5432/invoice_ocr_db
+      PORT: "3001"
+      FRONTEND_URL: http://127.0.0.1:43123
+      GO_UPC_API_BASE: https://go-upc.com/api/v1/code
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  web:
+    image: node:22-alpine
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0 --port 43123"
+    ports:
+      - "43123:43123"
+    volumes:
+      - ./frontend:/app
+    environment:
+      VITE_API_URL: http://127.0.0.1:3001
+    depends_on:
+      - api
+
+volumes:
+  invoice_ocr_pg:

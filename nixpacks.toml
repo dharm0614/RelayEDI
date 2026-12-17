@@ -1,0 +1,5 @@
+[phases.install]
+cmds = ["npm ci --prefix backend --omit=dev"]
+
+[start]
+cmd = "node backend/server.js"

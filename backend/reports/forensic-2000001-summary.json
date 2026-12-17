@@ -1,0 +1,25 @@
+{
+  "invoice_id": 23,
+  "invoice_number": "2000001",
+  "vendor": "MEXICO CENTRAL FOODS",
+  "pages": "4 JPEGs (pages 1-2 are 2000001; pages 3-4 are a later Mexico Central invoice appended into the same upload)",
+  "started_matched": "49/75 (65.3%)",
+  "final_matched": "62/75 (82.7%)",
+  "remaining_unmatched": 13,
+  "aggregation": {
+    "ocr_miss_barcode_on_image": 1,
+    "catalog_different_size_do_not_convert": 8,
+    "matcher_had_it_or_data_bug": 10,
+    "genuine_public_db_gap": 8,
+    "note": "Counts are over the original ~26 unmatched lines. One OCR miss (Zambos) was a 6-digit SKU, not a GTIN; the real GTIN was found on the web. Size rules already treat 16.9oz as 500ml; 16.9oz is NOT 11.3oz and 16oz is NOT 12.5oz or 16.9oz."
+  },
+  "ocr": {
+    "vision": "Claude Vision extracted every barcode/SKU/numeric identifier. Page 1: 7401000707723 next to Raptor (already matched). Pages 2-3: no product barcodes. Page 4: 610259 / 010259 / 107508946 next to Zambos (invalid as GTIN).",
+    "tesseract_js": "No GTIN-12/13 on unmatched beverage lines. Mexico Central prints names and pack sizes, not UPC-A."
+  },
+  "do_not_add_size_rules": [
+    "16.9oz != 11.3oz (500ml vs 335ml)",
+    "16oz != 12.5oz (473ml vs 370ml)",
+    "16oz != 16.9oz (473ml vs 500ml)"
+  ]
+}

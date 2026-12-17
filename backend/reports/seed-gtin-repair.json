@@ -1,0 +1,872 @@
+{
+  "dry_run": false,
+  "junk_deleted": [],
+  "restored": [
+    {
+      "upc": "4052177799740",
+      "was": "Great Value Fudge Brownie Mix",
+      "name": "Great Value Fudge Brownie Mix",
+      "via": "go_upc"
+    },
+    {
+      "upc": "31341479",
+      "was": "Oscar mayer Beef Bologna",
+      "name": "Oscar mayer Beef Bologna",
+      "via": "open_food_facts"
+    },
+    {
+      "upc": "090030376541",
+      "was": "Monster Mega Energy Ultra Zero",
+      "name": "Monster Mega Energy Ultra Zero",
+      "via": "go_upc"
+    },
+    {
+      "upc": "629071001312",
+      "was": "Red Bull Sugar Free Watermelon Flavoured Energy Drink",
+      "name": "Red Bull Sugar Free Watermelon Flavoured Energy Drink",
+      "via": "go_upc"
+    },
+    {
+      "upc": "064947130213",
+      "was": "Wonder White Bread - 75 G",
+      "name": "Wonder White Bread - 75 G",
+      "via": "go_upc"
+    },
+    {
+      "upc": "068100011289",
+      "was": "Philadelphia Cream Cheese Original",
+      "name": "Philadelphia Cream Cheese Original",
+      "via": "go_upc"
+    },
+    {
+      "upc": "058496352769",
+      "was": "Twix Caramel Cookie Chocolate Candy Bar",
+      "name": "Twix Caramel Cookie Chocolate Candy Bar",
+      "via": "go_upc"
+    },
+    {
+      "upc": "5000159488648",
+      "was": "Snickers, Mars Code Barre EAN",
+      "name": "Snickers, Mars Code Barre EAN",
+      "via": "go_upc"
+    },
+    {
+      "upc": "030000311882",
+      "was": "Quaker Chewy Assorted Granola Bars Variety Pack",
+      "name": "Quaker Chewy Assorted Granola Bars Variety Pack",
+      "via": "go_upc"
+    },
+    {
+      "upc": "028400064057",
+      "was": "Tostitos Chips Bite Size Rounds 12oz Bag",
+      "name": "Tostitos Chips Bite Size Rounds 12oz Bag",
+      "via": "go_upc"
+    },
+    {
+      "upc": "028400090094",
+      "was": "Lay's Salt & Vinegar Flavored, Potato Chips",
+      "name": "Lay's Salt & Vinegar Flavored, Potato Chips",
+      "via": "go_upc"
+    },
+    {
+      "upc": "071567999403",
+      "was": "Jelly Belly BeanBoozled Jumbo Spinner Bean Gift Box - 12.6oz",
+      "name": "Jelly Belly BeanBoozled Jumbo Spinner Bean Gift Box - 12.6oz",
+      "via": "go_upc"
+    },
+    {
+      "upc": "041789002328",
+      "was": "Maruchan Beef Flavor Ramen Noodle Soup 12 Pack",
+      "name": "Maruchan Beef Flavor Ramen Noodle Soup 12 Pack",
+      "via": "go_upc"
+    },
+    {
+      "upc": "7622210416216",
+      "was": "Nabisco Chips Ahoy Cookies 266g",
+      "name": "Nabisco Chips Ahoy Cookies 266g",
+      "via": "go_upc"
+    },
+    {
+      "upc": "8452433000232",
+      "was": "Snickers,Mars Almond",
+      "name": "Snickers,Mars Almond",
+      "via": "go_upc"
+    },
+    {
+      "upc": "034000174140",
+      "was": "Hershey's Special Dark Mildly Sweet Chocolate XL Candy Bar",
+      "name": "Hershey's Special Dark Mildly Sweet Chocolate XL Candy Bar",
+      "via": "go_upc"
+    },
+    {
+      "upc": "6942836723392",
+      "was": "Hershey's Cookies N Creme Bar",
+      "name": "Hershey's Cookies N Creme Bar",
+      "via": "go_upc"
+    },
+    {
+      "upc": "5000159550567",
+      "was": "Mars Milky Way Milk Chocolate Bar 21.5g",
+      "name": "Mars Milky Way Milk Chocolate Bar 21.5g",
+      "via": "go_upc"
+    },
+    {
+      "upc": "044000041038",
+      "was": "Oreo Chocolate Sandwich Cookies - Multipack - 18ct",
+      "name": "Oreo Chocolate Sandwich Cookies - Multipack - 18ct",
+      "via": "go_upc"
+    },
+    {
+      "upc": "043695206203",
+      "was": "Hot Pockets Pepperoni Crispy Crust Frozen Sandwiches",
+      "name": "Hot Pockets Pepperoni Crispy Crust Frozen Sandwiches",
+      "via": "go_upc"
+    },
+    {
+      "upc": "052000102468",
+      "was": "Gatorade Thirst Quencher, Perform, Tropical Cooler",
+      "name": "Gatorade Thirst Quencher, Perform, Tropical Cooler",
+      "via": "go_upc"
+    },
+    {
+      "upc": "8412600047040",
+      "was": "Takis Blue Heat",
+      "name": "Takis Blue Heat",
+      "via": "go_upc"
+    },
+    {
+      "upc": "042800005830",
+      "was": "Totino's Pizza Rolls, Pepperoni",
+      "name": "Totino's Pizza Rolls, Pepperoni",
+      "via": "go_upc"
+    },
+    {
+      "upc": "085239029140",
+      "was": "Jack Link's Original Beef Jerky",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "016000275117",
+      "was": "Nature Valley Crunchy Oats 'n Honey",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "040000422225",
+      "was": "M&M's Peanut",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "040000422218",
+      "was": "M&M's Milk Chocolate",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "034000002293",
+      "was": "Reese's Peanut Butter Cups",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "034000002309",
+      "was": "Hershey's Milk Chocolate Bar",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "034000144108",
+      "was": "Hershey's Cookies 'n' Creme Bar",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "072730011016",
+      "was": "Totino's Pepperoni Pizza Rolls",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "4009900460187",
+      "was": "Skittles Wrigley-Skittles Wild Berry 38g X 1",
+      "name": "Skittles Wrigley-Skittles Wild Berry 38g X 1",
+      "via": "go_upc"
+    },
+    {
+      "upc": "4099100092462",
+      "was": "Pretzel Slims",
+      "name": "Pretzel Slims",
+      "via": "go_upc"
+    },
+    {
+      "upc": "5000159344371",
+      "was": "Mars, Snickers Barres Glacées",
+      "name": "Mars, Snickers Barres Glacées",
+      "via": "go_upc"
+    },
+    {
+      "upc": "5018297012236",
+      "was": "Takis Blue Heat 113.4 G",
+      "name": "Takis Blue Heat 113.4 G",
+      "via": "go_upc"
+    },
+    {
+      "upc": "017082015013",
+      "was": "Jack Link Duos",
+      "name": "Jack Link Duos",
+      "via": "open_food_facts"
+    },
+    {
+      "upc": "6260215500816",
+      "was": "Denokala Aquafina Lemon-Lime No Sugar Sparkling Water",
+      "name": "Denokala Aquafina Lemon-Lime No Sugar Sparkling Water",
+      "via": "go_upc"
+    },
+    {
+      "upc": "74547654",
+      "was": "Celsius Peach Vibe Edition",
+      "name": "Celsius Peach Vibe Edition",
+      "via": "open_food_facts"
+    },
+    {
+      "upc": "052000339970",
+      "was": "Gatorade Orange Thirst Quencher Powder Drink Mix",
+      "name": "Gatorade Orange Thirst Quencher Powder Drink Mix",
+      "via": "go_upc"
+    },
+    {
+      "upc": "613008743888",
+      "was": "Arizona Can 500 Ml Green Tea Honey Flavor",
+      "name": "Arizona Can 500 Ml Green Tea Honey Flavor",
+      "via": "go_upc"
+    },
+    {
+      "upc": "026200101927",
+      "was": "Slim Jim Smoked Snack Stick, Original",
+      "name": "Slim Jim Smoked Snack Stick, Original",
+      "via": "go_upc"
+    },
+    {
+      "upc": "7506174507633",
+      "was": "Mars M&M's",
+      "name": "Mars M&M's",
+      "via": "go_upc"
+    },
+    {
+      "upc": "043695927474",
+      "was": "Hot Pockets Philly Steak And Cheese",
+      "name": "Hot Pockets Philly Steak And Cheese",
+      "via": "go_upc"
+    },
+    {
+      "upc": "044000031152",
+      "was": "Ritz Roasted Vegetable Crackers - 13.3 Ounce",
+      "name": "Ritz Roasted Vegetable Crackers - 13.3 Ounce",
+      "via": "go_upc"
+    },
+    {
+      "upc": "610764181206",
+      "was": "Bang energy Drink 500 Ml Broskyňa Mango",
+      "name": "Bang energy Drink 500 Ml Broskyňa Mango",
+      "via": "go_upc"
+    },
+    {
+      "upc": "040000001058",
+      "was": "Snickers Almond Candy Milk Chocolate Bar, Full Size, 1.76 Oz",
+      "name": "Snickers Almond Candy Milk Chocolate Bar, Full Size, 1.76 Oz",
+      "via": "go_upc"
+    },
+    {
+      "upc": "9300605004122",
+      "was": "Nestle Coffee And Milk Biscuits 385gm",
+      "name": "Nestle Coffee And Milk Biscuits 385gm",
+      "via": "go_upc"
+    },
+    {
+      "upc": "3542104611876",
+      "was": "Maruchan Chicken",
+      "name": "Maruchan Chicken",
+      "via": "go_upc"
+    },
+    {
+      "upc": "7501055301074",
+      "was": "Jumex Néctar Mango 1L",
+      "name": null,
+      "via": "source_reverted"
+    },
+    {
+      "upc": "768395538569",
+      "was": "Galerie Reese's Chocolate Mug Cake Mix, Chocolate",
+      "name": "Galerie Reese's Chocolate Mug Cake Mix, Chocolate",
+      "via": "go_upc"
+    },
+    {
+      "upc": "848819000008",
+      "was": "White Claw Black Cherry",
+      "name": "White Claw Black Cherry",
+      "via": "go_upc"
+    },
+    {
+      "upc": "016000171725",
+      "was": "General Mills Nature Valley Crunchy",
+      "name": "General Mills Nature Valley Crunchy",
+      "via": "go_upc"
+    },
+    {
+      "upc": "043695071436",
+      "was": "Hot Pockets Sandwiches, Garlic Buttery Crust, Pepperoni Pizza",
+      "name": "Hot Pockets Sandwiches, Garlic Buttery Crust, Pepperoni Pizza",
+      "via": "go_upc"
+    },
+    {
+      "upc": "030800518009",
+      "was": "Spangler Candy Company Circus Peanuts Marshmallow, Corn",
+      "name": "Spangler Candy Company Circus Peanuts Marshmallow, Corn",
+      "via": "go_upc"
+    },
+    {
+      "upc": "683855040126",
+      "was": "Timeless Seeds Inc. Eight Wonder, Tinawon White Rice",
+      "name": "Timeless Seeds Inc. Eight Wonder, Tinawon White Rice",
+      "via": "go_upc"
+    },
+    {
+      "upc": "026100005752",
+      "was": "Newport Menthol Box",
+      "name": "Newport Cigarettes, Box",
+      "via": "go_upc"
+    },
+    {
+      "upc": "028200003577",
+      "was": "Marlboro King Box",
+      "name": "Marlboro Filter Cigarettes, Box",
+      "via": "go_upc"
+    },
+    {
+      "upc": "4251097402888",
+      "was": "Jack Link's Beef Jerky 25g – Original",
+      "name": "Jack Link's Beef Jerky 25g – Original",
+      "via": "go_upc"
+    },
+    {
+      "upc": "5000159461412",
+      "was": "Milky Way Chocolate Bars X6 (129g)",
+      "name": "Milky Way Chocolate Bars X6 (129g)",
+      "via": "go_upc"
+    },
+    {
+      "upc": "5000159512664",
+      "was": "Twix,Mars Ginger Cookie Xtra",
+      "name": "Twix,Mars Ginger Cookie Xtra",
+      "via": "go_upc"
+    },
+    {
+      "upc": "028400090087",
+      "was": "Lay's Potato Chips, Classic",
+      "name": "Lay's Potato Chips, Classic",
+      "via": "go_upc"
+    },
+    {
+      "upc": "052000321982",
+      "was": "Gatorade G2 Low Calorie Fruit Punch Thirst Quencher Sports Drink 32 Fl. Oz. Bottle",
+      "name": "Gatorade G2 Low Calorie Fruit Punch Thirst Quencher Sports Drink 32 Fl. Oz. Bottle",
+      "via": "go_upc"
+    },
+    {
+      "upc": "5000159493833",
+      "was": "Mars M&M's Peanut – – 1 Kg E",
+      "name": "Mars M&M's Peanut – – 1 Kg E",
+      "via": "go_upc"
+    },
+    {
+      "upc": "040385032005",
+      "was": "Hot Pockets Ham & Cheese",
+      "name": "Hot Pockets Ham & Cheese",
+      "via": "go_upc"
+    },
+    {
+      "upc": "044000031787",
+      "was": "Nabisco Ritz Crackers Original",
+      "name": "Nabisco Ritz Crackers Original",
+      "via": "go_upc"
+    },
+    {
+      "upc": "067000103568",
+      "was": "Dasani Mineralized Treated Water",
+      "name": "Dasani Mineralized Treated Water",
+      "via": "go_upc"
+    },
+    {
+      "upc": "29400799",
+      "was": "Smoky Pepperoni Pizza Flavour Combo Mix",
+      "name": "Smoky Pepperoni Pizza Flavour Combo Mix",
+      "via": "open_food_facts"
+    },
+    {
+      "upc": "042800473561",
+      "was": "Totino's Pizza Rolls Cheddar Blasted/Pepperoni",
+      "name": "Totino's Pizza Rolls Cheddar Blasted/Pepperoni",
+      "via": "go_upc"
+    },
+    {
+      "upc": "46231741",
+      "was": "Alani Nu Cosmic Stardust",
+      "name": "Alani Nu Cosmic Stardust",
+      "via": "open_food_facts"
+    },
+    {
+      "upc": "044000032197",
+      "was": "Chips Ahoy! Real Chocolate Chip Cookies Original",
+      "name": "Chips Ahoy! Real Chocolate Chip Cookies Original",
+      "via": "go_upc"
+    },
+    {
+      "upc": "041419420089",
+      "was": "Combo's Stuffed Snacks Pepperoni Pizza Baked Cracker Snacks, 6.3 Oz Bag",
+      "name": "Combo's Stuffed Snacks Pepperoni Pizza Baked Cracker Snacks, 6.3 Oz Bag",
+      "via": "go_upc"
+    },
+    {
+      "upc": "073100030369",
+      "was": "Copenhagen Long Cut Mint",
+      "name": "Copenhagen Long Cut Mint",
+      "via": "go_upc"
+    },
+    {
+      "upc": "858176002133",
+      "was": "BodyArmor Fruit Punch Electrolyte Sports Drink 16 Fl Oz Bottle",
+      "name": "BodyArmor Fruit Punch Electrolyte Sports Drink 16 Fl Oz Bottle",
+      "via": "go_upc"
+    },
+    {
+      "upc": "7891991302029",
+      "was": "Michelob Cerveja Ultra Light Lager Lata 350ml",
+      "name": "Michelob Cerveja Ultra Light Lager Lata 350ml",
+      "via": "go_upc"
+    },
+    {
+      "upc": "022000017499",
+      "was": "Juicy Fruit Starburst Strawberry Sugarfree Gum - 15ct",
+      "name": "Juicy Fruit Starburst Strawberry Sugarfree Gum - 15ct",
+      "via": "go_upc"
+    },
+    {
+      "upc": "3859563565931",
+      "was": "Wrigley’s Extra Long Lasting Flavor Spearmint Gum",
+      "name": "Wrigley’s Extra Long Lasting Flavor Spearmint Gum",
+      "via": "go_upc"
+    },
+    {
+      "upc": "032100092746",
+      "was": "Chef Pierre Traditional Fruit Pie 10\" Unbaked Dutch Apple 6ct/37oz",
+      "name": "Chef Pierre Traditional Fruit Pie 10\" Unbaked Dutch Apple 6ct/37oz",
+      "via": "go_upc"
+    },
+    {
+      "upc": "034000380008",
+      "was": "Hershey®'s HERSHEY'S Snack Bites Chocolate - 2.5oz",
+      "name": "Hershey®'s HERSHEY'S Snack Bites Chocolate - 2.5oz",
+      "via": "go_upc"
+    },
+    {
+      "upc": "049000000443",
+      "was": "Coca-Cola Soda Soft Drink 20 Fl Oz, 24 Pack - 480 Fluid Ounce",
+      "name": "Coca-Cola Soda Soft Drink 20 Fl Oz, 24 Pack - 480 Fluid Ounce",
+      "via": "go_upc"
+    },
+    {
+      "upc": "8410076600837",
+      "was": "Nature Valley Crunchy Oats & Honey Cereal Bars Family Pack 10 X 42g",
+      "name": "Nature Valley Crunchy Oats & Honey Cereal Bars Family Pack 10 X 42g",
+      "via": "go_upc"
+    },
+    {
+      "upc": "030000311820",
+      "was": "Quaker Granola Bars, Chewy Chocolate Chip, .84 Oz Bar",
+      "name": "Quaker Granola Bars, Chewy Chocolate Chip, .84 Oz Bar",
+      "via": "go_upc"
+    },
+    {
+      "upc": "034000003341",
+      "was": "Reese's 1.5oz Peanut Butter Cups, White Chocolate",
+      "name": "Reese's 1.5oz Peanut Butter Cups, White Chocolate",
+      "via": "go_upc"
+    },
+    {
+      "upc": "214357005490",
+      "was": "Freshly Baked Chocolate Chip Gourmet Cookies (Hershey’s)",
+      "name": "Freshly Baked Chocolate Chip Gourmet Cookies (Hershey’s)",
+      "via": "go_upc"
+    },
+    {
+      "upc": "9002490279745",
+      "was": "Red Bull Zero 473ml Boks",
+      "name": "Red Bull Zero 473ml Boks",
+      "via": "go_upc"
+    },
+    {
+      "upc": "492715001067",
+      "was": "Tropical Punch Bodyarmor Superdrink",
+      "name": "Tropical Punch Bodyarmor Superdrink",
+      "via": "go_upc"
+    },
+    {
+      "upc": "9002490286767",
+      "was": "Red Bull Bebida Energética Caixa De 24 Unidades Energy Drink Winter Fuji Sem Açúcar 25 Cl Ginger — Gengibre, Apple — Maçã",
+      "name": "Red Bull Bebida Energética Caixa De 24 Unidades Energy Drink Winter Fuji Sem Açúcar 25 Cl Ginger — Gengibre, Apple — Maçã",
+      "via": "go_upc"
+    }
+  ],
+  "coke_12oz": null,
+  "seed_fixes": [
+    {
+      "old": "010700590806",
+      "new": null,
+      "via": "unresolved",
+      "name": "Skittles Original",
+      "action": "left_rejected"
+    },
+    {
+      "old": "012000001289",
+      "new": null,
+      "via": "unresolved",
+      "name": "Pepsi 12pk Cans",
+      "action": "left_rejected"
+    },
+    {
+      "old": "012000005355",
+      "new": null,
+      "via": "unresolved",
+      "name": "Aquafina Water 20oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "012546673695",
+      "new": "028200136800",
+      "via": "go_upc",
+      "name": "Marlboro Red Label King Box",
+      "action": "merged"
+    },
+    {
+      "old": "012546673701",
+      "new": null,
+      "via": "unresolved",
+      "name": "Marlboro Gold Box",
+      "action": "left_rejected"
+    },
+    {
+      "old": "017000012603",
+      "new": null,
+      "via": "unresolved",
+      "name": "Slim Jim Original",
+      "action": "left_rejected"
+    },
+    {
+      "old": "018200000018",
+      "new": null,
+      "via": "unresolved",
+      "name": "Michelob Ultra 12pk Bottles",
+      "action": "left_rejected"
+    },
+    {
+      "old": "018200530300",
+      "new": null,
+      "via": "unresolved",
+      "name": "Budweiser 12pk Cans",
+      "action": "left_rejected"
+    },
+    {
+      "old": "021000028589",
+      "new": null,
+      "via": "unresolved",
+      "name": "Oscar Mayer Beef Hot Dogs 10ct",
+      "action": "left_rejected"
+    },
+    {
+      "old": "022000005620",
+      "new": null,
+      "via": "unresolved",
+      "name": "Starburst Original",
+      "action": "left_rejected"
+    },
+    {
+      "old": "022000123508",
+      "new": null,
+      "via": "unresolved",
+      "name": "Extra Spearmint Gum 15pc",
+      "action": "left_rejected"
+    },
+    {
+      "old": "025500000013",
+      "new": null,
+      "via": "unresolved",
+      "name": "Dutch Apple Pie Single Serve",
+      "action": "left_rejected"
+    },
+    {
+      "old": "026100008640",
+      "new": "026100005721",
+      "via": "go_upc",
+      "name": "Newport Cigarettes, Menthol Gold 100s, Box",
+      "action": "merged"
+    },
+    {
+      "old": "028000299911",
+      "new": null,
+      "via": "unresolved",
+      "name": "Nestle Coffee Mate Original 16oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "030000010407",
+      "new": null,
+      "via": "unresolved",
+      "name": "Quaker Chewy Chocolate Chip Granola Bar",
+      "action": "left_rejected"
+    },
+    {
+      "old": "035751147016",
+      "new": null,
+      "via": "unresolved",
+      "name": "Bang Energy Peach Mango 16oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "040000422249",
+      "new": null,
+      "via": "unresolved",
+      "name": "Snickers Bar",
+      "action": "left_rejected"
+    },
+    {
+      "old": "040000422263",
+      "new": null,
+      "via": "unresolved",
+      "name": "Milky Way Bar",
+      "action": "left_rejected"
+    },
+    {
+      "old": "040000422287",
+      "new": null,
+      "via": "unresolved",
+      "name": "Twix Caramel Cookie Bar",
+      "action": "left_rejected"
+    },
+    {
+      "old": "040000504631",
+      "new": null,
+      "via": "unresolved",
+      "name": "Snickers 6pk",
+      "action": "left_rejected"
+    },
+    {
+      "old": "040000504655",
+      "new": null,
+      "via": "unresolved",
+      "name": "Snickers Almond Bar",
+      "action": "left_rejected"
+    },
+    {
+      "old": "041196010516",
+      "new": null,
+      "via": "unresolved",
+      "name": "Maruchan Beef Ramen 12pk",
+      "action": "left_rejected"
+    },
+    {
+      "old": "041196910519",
+      "new": null,
+      "via": "unresolved",
+      "name": "Maruchan Chicken Ramen 12pk",
+      "action": "left_rejected"
+    },
+    {
+      "old": "041387427505",
+      "new": null,
+      "via": "unresolved",
+      "name": "Arizona Green Tea 23oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "041419427013",
+      "new": null,
+      "via": "unresolved",
+      "name": "Hot Pockets Pepperoni Pizza",
+      "action": "left_rejected"
+    },
+    {
+      "old": "041419427051",
+      "new": null,
+      "via": "unresolved",
+      "name": "Hot Pockets Ham & Cheese",
+      "action": "left_rejected"
+    },
+    {
+      "old": "041800341007",
+      "new": null,
+      "via": "unresolved",
+      "name": "Bud Light 12pk Cans",
+      "action": "left_rejected"
+    },
+    {
+      "old": "043000054301",
+      "new": null,
+      "via": "unresolved",
+      "name": "Philadelphia Cream Cheese 8oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "044000007111",
+      "new": null,
+      "via": "unresolved",
+      "name": "Ritz Crackers Original",
+      "action": "left_rejected"
+    },
+    {
+      "old": "044000032519",
+      "new": null,
+      "via": "unresolved",
+      "name": "Oreo Cookies Family Size",
+      "action": "left_rejected"
+    },
+    {
+      "old": "044000032526",
+      "new": null,
+      "via": "unresolved",
+      "name": "Chips Ahoy Original",
+      "action": "left_rejected"
+    },
+    {
+      "old": "052000135052",
+      "new": null,
+      "via": "unresolved",
+      "name": "Dasani Water 20oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "052000323977",
+      "new": null,
+      "via": "unresolved",
+      "name": "LIFEWTR Purified Water 1L",
+      "action": "left_rejected"
+    },
+    {
+      "old": "070038590508",
+      "new": null,
+      "via": "unresolved",
+      "name": "Great Value Whole Milk Gallon",
+      "action": "left_rejected"
+    },
+    {
+      "old": "070038611722",
+      "new": null,
+      "via": "unresolved",
+      "name": "Wonder Classic White Bread",
+      "action": "left_rejected"
+    },
+    {
+      "old": "070221007116",
+      "new": null,
+      "via": "unresolved",
+      "name": "Combos Pepperoni Pizza",
+      "action": "left_rejected"
+    },
+    {
+      "old": "070847811461",
+      "new": "611269991000",
+      "via": "go_upc",
+      "name": "Red Bull Energy Drink, Original Flavor, 8.4 Oz Can, 24/Carton",
+      "action": "merged"
+    },
+    {
+      "old": "070847811485",
+      "new": null,
+      "via": "unresolved",
+      "name": "Red Bull Sugar Free 8.4oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "070847813250",
+      "new": null,
+      "via": "unresolved",
+      "name": "Red Bull Watermelon 12oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "070852010084",
+      "new": null,
+      "via": "unresolved",
+      "name": "Takis Blue Heat",
+      "action": "left_rejected"
+    },
+    {
+      "old": "078000053405",
+      "new": null,
+      "via": "unresolved",
+      "name": "Gatorade Fruit Punch 28oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "078000053429",
+      "new": null,
+      "via": "unresolved",
+      "name": "Gatorade Cool Blue 28oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "083085800016",
+      "new": null,
+      "via": "unresolved",
+      "name": "White Claw Black Cherry 12pk",
+      "action": "left_rejected"
+    },
+    {
+      "old": "098200015043",
+      "new": null,
+      "via": "unresolved",
+      "name": "Copenhagen Long Cut",
+      "action": "left_rejected"
+    },
+    {
+      "old": "613008737203",
+      "new": null,
+      "via": "unresolved",
+      "name": "BodyArmor SuperDrink Fruit Punch",
+      "action": "left_rejected"
+    },
+    {
+      "old": "811310003026",
+      "new": null,
+      "via": "unresolved",
+      "name": "Celsius Peach Vibe 12oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "818094000016",
+      "new": null,
+      "via": "unresolved",
+      "name": "Monster Energy Original 16oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "818094003703",
+      "new": null,
+      "via": "unresolved",
+      "name": "Monster Energy Zero Ultra 16oz",
+      "action": "left_rejected"
+    },
+    {
+      "old": "850015762153",
+      "new": null,
+      "via": "unresolved",
+      "name": "Alani Nu Cosmic Stardust 12oz",
+      "action": "left_rejected"
+    }
+  ],
+  "seed_resolved": 3,
+  "seed_unresolved": 46,
+  "seed_invalid_remaining": 46,
+  "junk_remaining": 0
+}

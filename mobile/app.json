@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Relay",
+    "slug": "invoice-ocr",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1e2a3a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.invoiceocr.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Relay photographs supplier invoices so it can extract line items.",
+        "NSPhotoLibraryUsageDescription": "Choose an existing invoice photo to extract line items."
+      }
+    },
+    "android": {
+      "package": "app.invoiceocr.mobile",
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Relay photographs supplier invoices so it can extract line items."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose an existing invoice photo to extract line items."
+        }
+      ],
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "invoice-ocr-mobile"
+      }
+    }
+  }
+}

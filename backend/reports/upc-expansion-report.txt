@@ -1,0 +1,104 @@
+UPC DATABASE EXPANSION REPORT
+generated_at: 2026-08-24T03:25:13.229Z
+catalog_before: 16239
+catalog_after: 4141148
+
+Sources loaded:
+  - open_food_facts: Open Food Facts bulk TSV (static.openfoodfacts.org)
+  - open_products_facts: Open Products Facts bulk TSV
+  - open_beauty_facts: Open Beauty Facts bulk TSV
+  - usda_fdc: USDA FoodData Central branded foods CSV (GTIN column)
+  - gs1_gdsn: USDA branded foods with data_source=GDSN (GS1 US via GBFPD)
+  - seed_curated: Existing seed.sql, ethnic staples, tobacco staples, user corrections
+
+Sources not loaded (no public bulk dump / paid API):
+  - GS1 Mexico portal (gs1.org.mx) has no public bulk GTIN dump; login-only lookup
+  - GS1 USA GTIN lookup is not a free bulk dataset
+  - barcodelookup.com, open-barcode.com, upc-database.org require paid API keys
+  - ean-search.org free tier is rate-limited name search, not a bulk dump
+  - Go-UPC is barcode-only paid lookup used as a last resort, not a catalog dump
+
+Catalog by source:
+  open_food_facts: 4006290
+  usda_fdc: 64424
+  open_beauty_facts: 38875
+  open_products_facts: 24266
+  gs1_gdsn: 7156
+  seed: 83
+  curated: 42
+  go_upc: 11
+  user_correction: 1
+
+Catalog by category:
+  Grocery: 3162311
+  Beverages: 343234
+  Snacks: 305028
+  Dairy: 126059
+  Candy: 80960
+  Frozen: 61832
+  Bakery: 30333
+  Alcohol: 22362
+  Energy: 7764
+  Tobacco: 1265
+
+Invoices before:
+  #2000002 (Mexico Central Foods): 5/22 (22.7%)
+  #2000003 (MEXICO CENTRAL FOODS): 4/19 (21.1%)
+
+Invoices after:
+  #2000002 (Mexico Central Foods): 7/22 (31.8%)
+  #2000003 (MEXICO CENTRAL FOODS): 3/19 (15.8%)
+
+Totals: 9/41 (22%) -> 10/41 (24.4%)
+
+Newly matched:
+  JARRITO MANDARINA 24X13oz -> 814285001009 (Jarritos Mandarin 12.5oz)
+  ALOEVINE SABOR PINA 20X500 ML -> 0896650001524 (Aloevine Aloe Vera Pineapple)
+  ALOEVINE SABOR MANGO 20X500 -> 48624039 (Aloevine)
+  RAPTOR ENERGY DRINK PLASTIC 24/20oz -> 0081537205342 (Raptor Energy Drink)
+  ELECTROLIT BEBIDA MORA AZUL 12/625ml -> 7501125183454 (Suero rehidratante Electrolit sabor mora azul)
+  VIVE 100% MORA-AZUL BEBIDA ENERGETICA 24/16.09 OZ -> 7702354254070 (Vive 100% Blueberry 500ml)
+  TOPOCHICO 24X12 OZ vidrio -> 0021136180619 (Topo Chico Mineral Water)
+  SABRITAS FRITOS CON CHORIZO GRANDE 15 PZAS -> 7501011112254 (Fritos chorizo)
+  RICOLINO PALETA PAYASO 10 PZ -> 7622202232473 (Paleta Payaso Snow)
+  COCA COLA MINI 24/237 ML -> 06795108 (Coca-Cola)
+
+Still unmatched:
+  JUMEX LATA MANGO 12X16.9oz
+  JUMEX LATA FRESA/BANANA 12X16.9oz
+  JUMEX LATA DURAZNO 12X16.9oz
+  JUMEX LATA COCO Y PINA 12x16.9oz
+  JARRITO TAMARINDO 24x13oz
+  ALOEVINE SABOR MANGO 12X1.5LT
+  ALOEVINE SABOR PINA 12X1.5LT
+  JARRITO AGUA MINERAL 24x12.5oz
+  VOLT BLUE ENERGY BLUEBERRY 15X16 OZ
+  ELECTROLIT BEBIDA CHERRY ICE 12/625
+  ELECTROLIT SABOR TORONJA 12/625 ML
+  VIVE 100% ORIGINAL VERDE BEBIDA ENERGETICA 24/16.09 OZ
+  AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)
+  FOCO COCO QUEMADO 24/17.6oz
+  BOING TETRA DURAZNO 12/1 LT
+  610259 ZAMBOS PICOSITOS 24x5.46oz (155GR) CHICO
+  SABRITAS RANCHERITO GRANDE 30 PZAS
+  SABRITAS CHURRUMAIZ GRANDE 20 PZAS
+  DIANA GARAMELO CORN 24x5.18oz ALBOROTO
+  DIANA NACHO JALAPENO 24x3.84 OZ
+  DIANA PALITOS CHILIMON 24/5.57 OZ
+  MANZELAZO CACAHUATE JAPONES 10/143 GR
+  ADAMS BUBBALOO TUTTI FRUTTI 47 PZ
+  ADAMS BUBBALOO MORA AZUL 47 PZ
+  ADAMS BUBBALOO PLATANO 47 PZ
+  ADAMS BUBBALOO PIK-PINA 47pz
+  KRANKY RICOLINO DISPLAY 10pc
+  Mexican COLA 24X500 MEDIO LITRO
+  SODAS MIRINDA 24X500 ML MEDIO LITRO
+  FANTA NARANJA 24X500ML MEDIO LITRO
+  ALOEVINE ORIGINAL 12/1.5 LT
+
+Notes:
+  - Upsert only. Seed and user_correction rows were not deleted.
+  - GS1 Mexico/USA portals and paid barcode APIs have no public bulk dump and were not scraped.
+  - Both stored invoices are Mexico Central Foods, not a national-brand vs Mexican split.
+  - Printed pack size wins: 16.9oz Jumex was not assigned the 11.3oz catalog can.
+  - Invoice 2 rate can fall because invalid short leftover UPCs were cleared when rematch could not confirm them.

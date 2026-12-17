@@ -1,0 +1,1949 @@
+════════════════════════════════════════════════════
+           MEXICAN PRODUCTS AUDIT REPORT
+════════════════════════════════════════════════════
+generated_at: 2026-08-24T18:48:10.851Z
+
+Catalog column is upc (reported as gtin). Fuse.js 0.4 self-match
+over the audit set, keys item_name+brand, minMatchCharLength 2.
+
+NAIVE PROMPT SQL would scan 2563 rows (Postgres LIKE is case-sensitive).
+ILIKE '%AMP%' would instead hit Campbell's / Champagne / Alcampo (11715)
+and ILIKE '%Vive%' would hit Vivera / Elvive / Revive (906).
+Those wildcard brands are not audited.
+
+SCOPED COUNTS IN CATALOG:
+  Jumex 292  Jarrito 167  Electrolit 103
+  Aloevine 14  Boing 33  Topo Chico 67
+  Paketazo 0  AMP energy 29  Vive juice 148
+
+PRODUCTS SCANNED: 859
+  target Mexican brands: 853
+  Mexico-prefix (750*) Beverages with mango/fresa: 6
+  (all-country Beverages mango/fresa in catalog: 4679; not Fuse-indexed)
+
+CRITICAL ISSUES (Blocks matching): 211
+- Products that don't match themselves
+- Missing size information
+
+WARNING ISSUES (Reduces accuracy): 40
+- Spanish flavor names without English translation
+- Duplicate sizes (fuzzer picks wrong one)
+
+INFO ISSUES (Optimization opportunities): 4
+- Brand not in product name (easy fix)
+
+ISSUE BREAKDOWN:
+  MISSING_SIZE: 211
+  SIZE_VARIANT_EXISTS: 39
+  BRAND_NOT_IN_NAME: 4
+  TRANSLATION_MISSING: 1
+
+FINDINGS (catalog was not changed):
+  1. SELF_MATCH_FAILED (0): 0 are generic duplicate names
+     (item_name is just Jumex / Electrolit / Jarritos). Fuse top-3 is another GTIN with the same name.
+  2. MISSING_SIZE (211 of 859 scanned). Top brands:
+     Vive 62, Jumex 39, Jarritos 29, Electrolit 25, Topo Chico 13, Vive+ 9.
+     Size-aware matching cannot prefer 16.9oz vs 11.3oz when size is empty.
+  3. TRANSLATION_MISSING (1): Spanish fresa/durazno/piña/toronja
+     without strawberry/peach/pineapple/grapefruit in item_name.
+  4. SIZE_VARIANT_EXISTS (39): same flavor, different pack sizes.
+  5. BRAND_NOT_IN_NAME (4): USDA-style titles omit the brand token.
+  6. Paketazo: 0 rows in upc_database.
+
+EXAMPLES OF EACH:
+
+CRITICAL:
+  - Electrolit 887725001532 (GTIN: 887725001532): Size field is NULL or empty
+  - Electrolit 887725001846 (GTIN: 887725001846): Size field is NULL or empty
+  - Electrolit Blue Raspberry 887725001563 (GTIN: 887725001563): Size field is NULL or empty
+
+WARNING:
+  - Electrolit - Grape (GTIN: 887725000917): Fuzzy matcher might pick wrong size
+  - Electrolit Grape (GTIN: 887725001488): Fuzzy matcher might pick wrong size
+  - Electrolit Strawberry Kiwi Electrolyte Beverage (GTIN: 887725002065): Fuzzy matcher might pick wrong size
+
+INFO:
+  - Cargando… (GTIN: 7501013110371): Jumex Cargando…
+  - Boing de Mango (GTIN: 7501039400449): Cooperativa Pascual Boing de Mango
+  - Bebida de mango adicionada con vitaminas (GTIN: 7501055335961): Del Valle Bebida de mango adicionada con vitaminas
+
+Paketazo rows in catalog: 0 (invoice line remains unmatched if zero).
+════════════════════════════════════════════════════
+
+
+## SELF_MATCH_FAILED
+(none)
+
+## MISSING_SIZE (211)
+
+MISSING_SIZE
+GTIN: 048107170905
+Product: AMP protein
+Brand: AMP
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7421601106206
+Product: Amp 7421601106206
+Brand: Amp
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7436005000135
+Product: Amp grande
+Brand: Amp
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 040594615624
+Product: Boing 040594615624
+Brand: Boing
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8000735005556
+Product: Boing 8000735005556
+Brand: Boing
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8001205519108
+Product: Boing 8001205519108
+Brand: Boing
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8000735006096
+Product: Boing caramelle
+Brand: Boing
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501039400470
+Product: Boing! Bebida con 12% de pulpa de guayaba
+Brand: Boing!
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001532
+Product: Electrolit 887725001532
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001846
+Product: Electrolit 887725001846
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001563
+Product: Electrolit Blue Raspberry 887725001563
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725002522
+Product: Electrolit Cherry Ice
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 821125001815
+Product: Electrolit Electrolyte Beverage 821125001815
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001396
+Product: Electrolit Electrolyte Beverage 887725001396
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001495
+Product: Electrolit Electrolyte Beverage 887725001495
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 99668877
+Product: Electrolit Electrolyte Beverage 99668877
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001303
+Product: Electrolit Electrolyte Beverage Blue Raspberry
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001426
+Product: Electrolit Electrolyte Drink Mix Fruit Punch
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725002416
+Product: Electrolit Electrolyte Drink, Cherry Ice
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001525
+Product: Electrolit Fruit Punch
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001488
+Product: Electrolit Grape
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 821125001723
+Product: Electrolit Lemon Breeze Electrolyte Beverage Zero
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001877
+Product: Electrolit Lemon Lime Electrolyte Drink Mix
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001419
+Product: Electrolit Powder - Grape
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725002065
+Product: Electrolit Strawberry Kiwi Electrolyte Beverage
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001822
+Product: Electrolit Strawberry Kiwi Mix
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001402
+Product: Electrolit Strawberry-Kiwi Electrolyte Drink Mix
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7503046131224
+Product: Electrolit Suero Ponche De Frutas
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725002102
+Product: Electrolit Zero
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 088772500065
+Product: Electrolit Zero Electrolyte Beverage Fruit Punch Splash 088772500065
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 821125000702
+Product: Electrolit Zero Electrolyte Beverage Lemon Breeze
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 887725001327
+Product: Electrolit Zero Fruit Punch Splash 887725001327
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7502316492522
+Product: Electrolit Zero To Go
+Brand: Electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 797776159550
+Product: Electrolite
+Brand: Electrolite
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 052738000012
+Product: Electrolite drink
+Brand: Electrolite
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 2548013174038
+Product: JUMEX mango 2548013174038
+Brand: JUMEX
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 75078904
+Product: Jumex de mango
+Brand: JUMEX
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 547644604213
+Product: Jarrito tamarindo/tamarind
+Brand: Jarrito
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478001937
+Product: Jarritos 090478001937
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478008301
+Product: Jarritos 090478008301
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478415161
+Product: Jarritos 090478415161
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 17823388
+Product: Jarritos 17823388
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478002644
+Product: Jarritos Boisson gazeuse Hibiscus
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 018200263934
+Product: Jarritos Cantaritos
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 04782162
+Product: Jarritos Grapefruit 04782162
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478006963
+Product: Jarritos Grapefruit Soda 090478006963
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478005614
+Product: Jarritos Lime 090478005614
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 1230000096027
+Product: Jarritos Lime 1230000096027
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478232089
+Product: Jarritos Mandarin 090478232089
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478214139
+Product: Jarritos Mandarin Soda 090478214139
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478001807
+Product: Jarritos Mango 090478001807
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478002323
+Product: Jarritos Mexican cola 090478002323
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478007885
+Product: Jarritos Mexican cola 090478007885
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 099000004002
+Product: Jarritos Natural Flavour Soda Guava
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090007244637
+Product: Jarritos Passion Fruit Soda
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478004600
+Product: Jarritos Pineapple 090478004600
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478005829
+Product: Jarritos Pineapple Flavor Soda
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478214108
+Product: Jarritos Pineapple Natural Flavor Soda
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478000961
+Product: Jarritos Pineapple soda
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 9836654056565
+Product: Jarritos Raspados Ice Bars
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478009087
+Product: Jarritos Sana Sana Guava
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 19960098
+Product: Jarritos Strawberry Soda
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478000589
+Product: Jarritos lime 090478000589
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478002361
+Product: Jarritos mandarin soda 090478002361
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 018804060144
+Product: Jarritos sour gummies 018804060144
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478007106
+Product: Tamarindo/tamarind Jarrito
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478008288
+Product: jarritos zero
+Brand: Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478232485
+Product: Jarritos Inc. Sidral Mundet, Caffeine Free Soda, Apple
+Brand: Jarritos  Inc.
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478230634
+Product: Mineragua, Jarritos, Club Soda
+Brand: Jarritos  Inc.
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 009047414481
+Product: Jarritos370
+Brand: Jarritos370
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406021093
+Product: Jumex 076406021093
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406061433
+Product: Jumex 076406061433
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 499006604570
+Product: Jumex 499006604570
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013103151
+Product: Jumex 7501013103151
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 75044466
+Product: Jumex Chupi frut
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 1110136105537
+Product: Jumex Durazno/peach 1110136105537
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 74449637
+Product: Jumex Guanabana/soursop nectar 74449637
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406120215
+Product: Jumex HYDRAL
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 613008771959
+Product: Jumex Hard Nectar Strawberry
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406020249
+Product: Jumex Hydrlit
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406668625
+Product: Jumex Hydrolit 076406668625
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406022007
+Product: Jumex Jumes pear nectar ounces
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013102154
+Product: Jumex Junex
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406025800
+Product: Jumex Mango 076406025800
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406021864
+Product: Jumex Mango Nectar 076406021864
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 92018723
+Product: Jumex Mango Nectar 92018723
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 33260310
+Product: Jumex Mango nectar 33260310
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 75075385
+Product: Jumex Manzana 75075385
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013103335
+Product: Jumex Manzana Juice
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013101508
+Product: Jumex Nectar de durazno/peach 7501013101508
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013122107
+Product: Jumex Néctar de toronja/grapefruit
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406030002
+Product: Jumex Orange-Carrot Juice
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013154184
+Product: Jumex PauPau 7501013154184
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013101621
+Product: Jumex Paupau 7501013101621
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406061419
+Product: Jumex Peach Nectar 076406061419
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013106565
+Product: Jumex Pica Mango
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 613008771928
+Product: Jumex Pineapple Coconut Hard Nectar
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406633005
+Product: Jumex Strawberry-banana Nectar 076406633005
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076403333205
+Product: Jumex Strawberry-banana nectar 076403333205
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013105087
+Product: Jumex Unico Fresco Fusiones
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013104479
+Product: Jumex Unico fresco granada 7501013104479
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406020409
+Product: Jumex Xot Energy Tangerine Flavor Energy Drink
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4501473102216
+Product: Jumex ananas kokos
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5501213105766
+Product: Jumex durazno/peach 0% 5501213105766
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013700435
+Product: Jumex hydrolit 7501013700435
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 33268354
+Product: Jumex strawberry-banana nectar 33268354
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013100655
+Product: Jumex vita C unico fresco
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013106916
+Product: Unico fresco jugo de manzana - Jumex - Jumex
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013104080
+Product: jumex 7501013104080
+Brand: Jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 613008774677
+Product: Jumex Energy Mango Nectar Energy
+Brand: Jumex Energy
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501013102116
+Product: jumex uva y arandano
+Brand: Jumex.
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 6704412051844
+Product: La Michoacana Jarritos Fruit Ice Bars
+Brand: La Michoacana Jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5449000294708
+Product: Topo Chico Hard Seltzer 5449000294708
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 810078781370
+Product: Topo Chico Hard Seltzer: Oasis Cherry
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7501055379866
+Product: Topo Chico Hard seltzer strawberry guava
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 021136181623
+Product: Topo Chico Lime With Mint
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 810078782193
+Product: Topo Chico Margarita Flavored Alcohol Beverage
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 810078782186
+Product: Topo Chico Margarita Flavored Alcohol Beverage Prickly Pear
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 021136180619
+Product: Topo Chico Mineral Water 021136180619
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 810078780014
+Product: Topo Chico Ranch Water Hard Seltzer Signature Lime
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 021266181371
+Product: Topo Chico Sabores - Lime with Mint Extract
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 03118153
+Product: Topo Chico Sabores Lime with Mint
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5449000294746
+Product: Topo Chico TANGY LEMOM LIME
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 810078781035
+Product: Topo Chico Tequila & Lime
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 021136180657
+Product: Topo Chico Twist of Lime
+Brand: Topo Chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 021136181371
+Product: Topo Chico Sabores Lime with Mint Extract Flavored Sparkling Water
+Brand: Topo Chico Sabores
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 01219258
+Product: Topo Chico Sabores Raspberry with Lemon Flavored Sparkling Water 01219258
+Brand: Topo Chico Sabores
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5449000300904
+Product: Topo Chico Hard seltzer 5449000300904
+Brand: Topo chico
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4061461151201
+Product: Story of Serenity Vive Professor Peppy zero sugar
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7862106704472
+Product: Vive 100 CERo
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7702354253585
+Product: Vive 100 Zero
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 3837856243445
+Product: Vive 100 energy
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 227760113140
+Product: Vive 100 ultra 227760113140
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 2749354954635
+Product: Vive 100 ultra 2749354954635
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 31285032
+Product: Vive 100 ultra 31285032
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437011286031
+Product: Vive Alcachofa
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948028
+Product: Vive Alcachofa forte
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600373973
+Product: Vive American style grape soda
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 197644021062
+Product: Vive Apple Cinamon Almond Om Bar
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 197644675357
+Product: Vive Apricot Cherry Cashew
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020414
+Product: Vive Better Brownie Cherry Bakewell 5060594020414
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020421
+Product: Vive Better Brownie Cherry Bakewell 5060594020421
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4061462854606
+Product: Vive Blue Raspberry
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020438
+Product: Vive Caramelised Hazelnut Superchoc
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 25284423
+Product: Vive Cherry Cola Zero Sugar
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4061462845864
+Product: Vive Cherry Flavoured Soda
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600413518
+Product: Vive Cloudy Lemonade
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600276229
+Product: Vive Cola original
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020537
+Product: Vive Creamy Coconut Belgian Chocolate Bite
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948165
+Product: Vive Cúrcuma con Silicio + pimienta y zinc
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600413549
+Product: Vive Dandelion and Burdock
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600274072
+Product: Vive Diet Lemonade
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600435008
+Product: Vive Dry ginger ale
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600577623
+Product: Vive Gonger Ale
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020452
+Product: Vive Gooey Caramel Superchoc
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4061461934385
+Product: Vive Grape & Raspberry Zero Sugar Sparkling Drink
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020056
+Product: Vive Hazelnut snack bar
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020315
+Product: Vive Jaffa Orange Fruity Nutta
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948363
+Product: Vive Jengibre
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 126600865341
+Product: Vive LOW CALORIE INDIAN TONIC WATER NO ARTIFICIAL
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 25198232
+Product: Vive Low Calorie Tonic Water
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948394
+Product: Vive Maca
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5940200030030
+Product: Vive Mini Egg Bar
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020049
+Product: Vive Natural Protein
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020278
+Product: Vive Natural Protein, Peanut Butter Jelly
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020063
+Product: Vive Nature protein
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600402468
+Product: Vive On the beach
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4061459884586
+Product: Vive Orange Zero Sugar Made with Fruit Juice no ar
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7708304454279
+Product: Vive Pan Tajado Integral
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600327358
+Product: Vive Pineapple cubes
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948424
+Product: Vive Propolis y jalea real +equinacea
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 01125283
+Product: Vive Protein Bite 01125283
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020490
+Product: Vive Protein Mini, Peanut Butter Jelly
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020131
+Product: Vive Protein bite 5060594020131
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4061459556612
+Product: Vive Retro Soda Dandelion & Burdock
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 20647681
+Product: Vive Soy
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8410128651244
+Product: Vive Soy Melocotón
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600474076
+Product: Vive Sparkling orange
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 11020257
+Product: Vive Tosh
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 4088600553269
+Product: Vive Vanilla Diet Cola
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 732030844919
+Product: Vive amandes et noix de coco/coconut protein energy snack
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 732030844971
+Product: Vive citron protein energy snack
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5060594020322
+Product: Vive jammy cherry
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437010377693
+Product: Vive la vida dulce y apasionadamente
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 3263280117555
+Product: Vive la vie Pinot noir
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 2704960001012
+Product: Vive le thé Thé vert parfumé
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 3700256730900
+Product: Vive les fêtes
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 856502006848
+Product: Vive organic
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 3614511245132
+Product: Vive pâque
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 5449000218919
+Product: Vive tropical
+Brand: Vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948387
+Product: Vive+ Cardo mariano
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948226
+Product: Vive+ Colágeno hidrolizado con cúrcuma
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948004
+Product: Vive+ Jalea real + vitamina C
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437011286314
+Product: Vive+ Lecitina de soja
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948332
+Product: Vive+ Magnesio Vit.+B6 Sport
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948011
+Product: Vive+ Própolis y jalea real + equinacea
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437011286444
+Product: Vive+ Vigor x2 plus
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948325
+Product: Vive+ Vitamina C 500mg + zinc
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437011286109
+Product: Vive+ Vitaminas Plus
+Brand: Vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 06208172
+Product: amp 06208172
+Brand: amp
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 88710013
+Product: electrolit 88710013
+Brand: electrolit
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 090478007236
+Product: jarritos mexico
+Brand: jarritos
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 673206021270
+Product: jumex guava nectar 673206021270
+Brand: jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 076406064106
+Product: jumex tomato n clam
+Brand: jumex
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7702354253905
+Product: vive 100 7702354253905
+Brand: vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7702354254544
+Product: vive 100 7702354254544
+Brand: vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 7702354254551
+Product: vive 100 7702354254551
+Brand: vive
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948066
+Product: vive+ Colageno+Magnesio
+Brand: vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437011286307
+Product: vive+ Levadura de Cerveza
+Brand: vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437014948417
+Product: vive+ Levadura roja de arroz
+Brand: vive+
+Size field is NULL or empty
+---
+
+MISSING_SIZE
+GTIN: 8437011286338
+Product: vive+ Omega3
+Brand: vive+
+Size field is NULL or empty
+---
+
+## TRANSLATION_MISSING (1)
+
+TRANSLATION_MISSING
+GTIN: 7501791605014
+Product: Aurrera Nectar de Fresa
+Brand: aurrera
+Size: 200ml
+Aurrera Nectar de strawberry
+fresa → strawberry
+---
+
+## SIZE_VARIANT_EXISTS (39)
+
+SIZE_VARIANT_EXISTS
+GTIN: 0896650001623
+Product: Aloevine Aloe Vera Drink
+Brand: Aloevine
+Size: 500ml
+Fuzzy matcher might pick wrong size
+Variants: 0818645010564 1.5L Aloevine Aloe Vera Drink 1.5L
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 0818645010564
+Product: Aloevine Aloe Vera Drink 1.5L
+Brand: Aloevine
+Size: 1.5L
+Fuzzy matcher might pick wrong size
+Variants: 0896650001623 500ml Aloevine Aloe Vera Drink
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 887725000917
+Product: Electrolit - Grape
+Brand: Electrolit
+Size: 625ml
+Fuzzy matcher might pick wrong size
+Variants: 887725001488 ? Electrolit Grape
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 887725001488
+Product: Electrolit Grape
+Brand: Electrolit
+Fuzzy matcher might pick wrong size
+Variants: 887725000917 625ml Electrolit - Grape
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 887725002065
+Product: Electrolit Strawberry Kiwi Electrolyte Beverage
+Brand: Electrolit
+Fuzzy matcher might pick wrong size
+Variants: 887725000887 625ml Electrolit Strawberry-Kiwi Electrolyte Beverage
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 887725000887
+Product: Electrolit Strawberry-Kiwi Electrolyte Beverage
+Brand: Electrolit
+Size: 625ml
+Fuzzy matcher might pick wrong size
+Variants: 887725002065 ? Electrolit Strawberry Kiwi Electrolyte Beverage
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 090478216225
+Product: JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 1.5L
+Brand: Jarritos
+Size: 1.5L
+Fuzzy matcher might pick wrong size
+Variants: 090478232096 8oz JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 8oz
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 090478232096
+Product: JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 8oz
+Brand: Jarritos
+Size: 8oz
+Fuzzy matcher might pick wrong size
+Variants: 090478216225 1.5L JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 1.5L
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 090478415048
+Product: Jarritos pineapple plastic 500ml
+Brand: Jarritos
+Size: 500ml
+Fuzzy matcher might pick wrong size
+Variants: 090478341323 750ml Jarritos pineapple plastic 750ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 090478341323
+Product: Jarritos pineapple plastic 750ml
+Brand: Jarritos
+Size: 750ml
+Fuzzy matcher might pick wrong size
+Variants: 090478415048 500ml Jarritos pineapple plastic 500ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013100846
+Product: Jumex Bida Uva 250ml
+Brand: Jumex
+Size: 250ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013191141 500ml Jumex Bida uva 500ml | 7501013104806 946ml Jumex Bida uva 946ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013191141
+Product: Jumex Bida uva 500ml
+Brand: Jumex
+Size: 500ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013100846 250ml Jumex Bida Uva 250ml | 7501013104806 946ml Jumex Bida uva 946ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013104806
+Product: Jumex Bida uva 946ml
+Brand: Jumex
+Size: 946ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013100846 250ml Jumex Bida Uva 250ml | 7501013191141 500ml Jumex Bida uva 500ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013103359
+Product: Jumex Durazno/peach 450ml
+Brand: Jumex
+Size: 450ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013104714 475ml Jumex durazno/peach 475ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501031307241
+Product: Jumex Fresh Conga 600ml
+Brand: Jumex
+Size: 600ml
+Fuzzy matcher might pick wrong size
+Variants: 7501022009079 1.5L Jumex fresh conga 1.5L
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501031307272
+Product: Jumex Fresh Manzana 2L
+Brand: Jumex
+Size: 2L
+Fuzzy matcher might pick wrong size
+Variants: 7501031307234 600ml Jumex Fresh Manzana 600ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501031307234
+Product: Jumex Fresh Manzana 600ml
+Brand: Jumex
+Size: 600ml
+Fuzzy matcher might pick wrong size
+Variants: 7501031307272 2L Jumex Fresh Manzana 2L
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 076406021802
+Product: Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 11.3oz
+Brand: Jumex
+Size: 11.3oz
+Fuzzy matcher might pick wrong size
+Variants: 076406061808 33.8oz Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 33.8oz | 076406065509 64oz Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 64oz
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 076406061808
+Product: Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 33.8oz
+Brand: Jumex
+Size: 33.8oz
+Fuzzy matcher might pick wrong size
+Variants: 076406021802 11.3oz Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 11.3oz | 076406065509 64oz Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 64oz
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 076406065509
+Product: Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 64oz
+Brand: Jumex
+Size: 64oz
+Fuzzy matcher might pick wrong size
+Variants: 076406021802 11.3oz Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 11.3oz | 076406061808 33.8oz Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 33.8oz
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 076406218066
+Product: Jumex NECTAR, MANGO
+Brand: Jumex
+Fuzzy matcher might pick wrong size
+Variants: 7501055301074 1L Jumex Néctar Mango 1L
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 75010898
+Product: Jumex Nectar de Uva 200ml
+Brand: Jumex
+Size: 200ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013174144 450ml Jumex Néctar de uva 450ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501055301074
+Product: Jumex Néctar Mango 1L
+Brand: Jumex
+Size: 1L
+Fuzzy matcher might pick wrong size
+Variants: 076406218066 ? Jumex NECTAR, MANGO
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 75042998
+Product: Jumex Néctar de manzana 125ml
+Brand: Jumex
+Size: 125ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013110425 250ml Jumex Néctar de manzana 250ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013110425
+Product: Jumex Néctar de manzana 250ml
+Brand: Jumex
+Size: 250ml
+Fuzzy matcher might pick wrong size
+Variants: 75042998 125ml Jumex Néctar de manzana 125ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013174144
+Product: Jumex Néctar de uva 450ml
+Brand: Jumex
+Size: 450ml
+Fuzzy matcher might pick wrong size
+Variants: 75010898 200ml Jumex Nectar de Uva 200ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013104653
+Product: Jumex Piña/pineapple - Coco/coconut
+Brand: Jumex
+Size: 475ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013101362 473ml Jumex Piña/pineapple-Coco/coconut | 7501013105483 1L Jumex piña/pineapple coco/coconut 1lt.
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013101362
+Product: Jumex Piña/pineapple-Coco/coconut
+Brand: Jumex
+Size: 473ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013104653 475ml Jumex Piña/pineapple - Coco/coconut | 7501013105483 1L Jumex piña/pineapple coco/coconut 1lt.
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 076406668205
+Product: Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 16oz
+Brand: Jumex
+Size: 16oz
+Fuzzy matcher might pick wrong size
+Variants: 076406065608 64oz Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 64oz
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 076406065608
+Product: Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 64oz
+Brand: Jumex
+Size: 64oz
+Fuzzy matcher might pick wrong size
+Variants: 076406668205 16oz Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 16oz
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013104493
+Product: Jumex Unico Fresco 475ml
+Brand: Jumex
+Size: 475ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013122510 1L Jumex Unico fresco 1L | 7501013117509 200ml Jumex Único Fresco 200ml | 7501013101416 473ml Jumex Único Fresco 473ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013122510
+Product: Jumex Unico fresco 1L
+Brand: Jumex
+Size: 1L
+Fuzzy matcher might pick wrong size
+Variants: 7501013104493 475ml Jumex Unico Fresco 475ml | 7501013117509 200ml Jumex Único Fresco 200ml | 7501013101416 473ml Jumex Único Fresco 473ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013104714
+Product: Jumex durazno/peach 475ml
+Brand: Jumex
+Size: 475ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013103359 450ml Jumex Durazno/peach 450ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501022009079
+Product: Jumex fresh conga 1.5L
+Brand: Jumex
+Size: 1.5L
+Fuzzy matcher might pick wrong size
+Variants: 7501031307241 600ml Jumex Fresh Conga 600ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013109702
+Product: Jumex piña/pineapple
+Brand: Jumex
+Size: 1L
+Fuzzy matcher might pick wrong size
+Variants: 7501013106978 475ml Jumex piña/pineapple 475ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013106978
+Product: Jumex piña/pineapple 475ml
+Brand: Jumex
+Size: 475ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013109702 1L Jumex piña/pineapple
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013105483
+Product: Jumex piña/pineapple coco/coconut 1lt.
+Brand: Jumex
+Size: 1L
+Fuzzy matcher might pick wrong size
+Variants: 7501013104653 475ml Jumex Piña/pineapple - Coco/coconut | 7501013101362 473ml Jumex Piña/pineapple-Coco/coconut
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013117509
+Product: Jumex Único Fresco 200ml
+Brand: Jumex
+Size: 200ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013104493 475ml Jumex Unico Fresco 475ml | 7501013122510 1L Jumex Unico fresco 1L | 7501013101416 473ml Jumex Único Fresco 473ml
+---
+
+SIZE_VARIANT_EXISTS
+GTIN: 7501013101416
+Product: Jumex Único Fresco 473ml
+Brand: Jumex
+Size: 473ml
+Fuzzy matcher might pick wrong size
+Variants: 7501013104493 475ml Jumex Unico Fresco 475ml | 7501013122510 1L Jumex Unico fresco 1L | 7501013117509 200ml Jumex Único Fresco 200ml
+---
+
+## BRAND_NOT_IN_NAME (4)
+
+BRAND_NOT_IN_NAME
+GTIN: 7501039400449
+Product: Boing de Mango
+Brand: Cooperativa Pascual
+Size: 1L
+Cooperativa Pascual Boing de Mango
+---
+
+BRAND_NOT_IN_NAME
+GTIN: 7501055335961
+Product: Bebida de mango adicionada con vitaminas
+Brand: Del Valle
+Size: 200ml
+Del Valle Bebida de mango adicionada con vitaminas
+---
+
+BRAND_NOT_IN_NAME
+GTIN: 7501013110371
+Product: Cargando…
+Brand: Jumex
+Size: 250ml
+Jumex Cargando…
+---
+
+BRAND_NOT_IN_NAME
+GTIN: 7506495007102
+Product: Jugo De Naranja Y Mango
+Brand: Marketside
+Size: 1.89L
+Marketside Jugo De Naranja Y Mango
+---

@@ -1,0 +1,81 @@
+# Production deploys for Relay (RelayEDI).
+#
+# Why this file exists:
+# This repo's git remote is Cursor Origin (origin.cursor.com), not GitHub.
+# Vercel/Railway git auto-deploy only fires if they are subscribed to the
+# remote that actually received the push. Pushing 6bcd1e3 to Origin did not
+# notify GitHub-connected Vercel/Railway, so production stayed on 138 lines.
+#
+# This workflow is the Railway path (Railway has no Origin git app).
+# Vercel should also be connected natively: Origin repo → Settings → Apps → Vercel
+# (or Vercel → New Project → Continue with Origin). That connection deploys
+# Origin pushes without this job.
+#
+# Required GitHub / Depot / Buildkite secrets (Railway job):
+#   RAILWAY_TOKEN       — Railway project token (Project → Settings → Tokens)
+#
+# Optional Vercel job (if Origin↔Vercel app is not connected):
+#   VERCEL_TOKEN
+#   VERCEL_ORG_ID
+#   VERCEL_PROJECT_ID
+#
+# Origin does not run GitHub Actions by itself. Attach Depot or Buildkite on
+# the Origin repo Apps tab and point it at this workflow, OR push the same
+# commits to a GitHub remote that already has Actions enabled.
+
+name: Deploy production
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  railway:
+    name: Railway API
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Deploy backend to Railway
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+        run: |
+          if [ -z "${RAILWAY_TOKEN}" ]; then
+            echo "::notice::RAILWAY_TOKEN not set — skipping the Actions-based Railway deploy. Add it in repo Settings → Secrets and variables → Actions to guarantee a deploy on every push. (Railway's own GitHub integration may still deploy.)"
+            exit 0
+          fi
+          npm install -g @railway/cli
+          railway up --ci --detach
+
+  vercel:
+    name: Vercel web
+    runs-on: ubuntu-latest
+    if: ${{ vars.VERCEL_DEPLOY_VIA_CI == 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Deploy frontend to Vercel
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          if [ -z "${VERCEL_TOKEN}" ] || [ -z "${VERCEL_ORG_ID}" ] || [ -z "${VERCEL_PROJECT_ID}" ]; then
+            echo "::error::Vercel CI secrets missing. Prefer Origin → Settings → Apps → Vercel (no secrets). Or set VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID and repo variable VERCEL_DEPLOY_VIA_CI=true."
+            exit 1
+          fi
+          npx vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN"
+          npx vercel@latest build --prod --token="$VERCEL_TOKEN"
+          npx vercel@latest deploy --prebuilt --prod --token="$VERCEL_TOKEN"

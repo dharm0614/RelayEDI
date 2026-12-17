@@ -1,0 +1,44 @@
+{
+  "profile": "cmark",
+  "display_name": "Core-Mark (ABC format)",
+  "note": "One vendor profile within the shared ABC format. The layout is not vendor specific; the vendor tag, department codes and store reference are.",
+  "vendor_tag": "CMARK",
+  "record_widths": { "A": 39, "B": 70, "C": 38 },
+  "pad": { "numeric": "zero", "text": "space" },
+  "gtin": { "written": 11, "check_digit": "stripped" },
+  "uom_vocabulary": ["BX", "EA", "CS", "CT", "PK", "DL", "RL"],
+  "layout": {
+    "A": {
+      "record_type": { "start": 1, "width": 1, "status": "confirmed" },
+      "vendor_name": { "start": 2, "width": 6, "status": "confirmed", "evidence": "series2k published layout note" },
+      "invoice_number": { "start": 8, "width": 7, "status": "confirmed" },
+      "unknown_15_17": { "start": 15, "width": 3, "status": "unvalidated", "evidence": "spaces in 1000001, '058' in the series2k 2008 sample" },
+      "invoice_date": { "start": 18, "width": 6, "format": "MMDDYY", "status": "confirmed", "evidence": "011808 in series2k sample, 011526 in 1000001" },
+      "invoice_total": { "start": 24, "width": 10, "implied_decimals": 2, "signed": true, "status": "confirmed", "evidence": "reconciles to the cent; series2k sample carries a leading minus for a credit" },
+      "store_ref": { "start": 34, "width": 6, "status": "confirmed", "evidence": "series2k published layout note" }
+    },
+    "B": {
+      "record_type": { "start": 1, "width": 1, "status": "confirmed" },
+      "upc_body": { "start": 2, "width": 11, "status": "confirmed", "evidence": "155/155 on OCR-matched rows of invoice 1000001 after RL was added to the extract allowlist" },
+      "description": { "start": 13, "width": 25, "status": "confirmed" },
+      "vendor_item_no": { "start": 38, "width": 6, "status": "confirmed" },
+      "case_cost": { "start": 44, "width": 6, "implied_decimals": 2, "status": "confirmed", "evidence": "invoice total reconciles exactly" },
+      "uom": { "start": 50, "width": 2, "status": "plausible" },
+      "pack_size": { "start": 52, "width": 7, "implied_decimals": 1, "status": "unvalidated", "evidence": "does not enter the total; corroborated only by the petrosoft 'item unit in case' parser parameter" },
+      "qty_cases": { "start": 59, "width": 4, "implied_decimals": 0, "status": "confirmed", "evidence": "invoice total reconciles exactly" },
+      "retail_price": { "start": 63, "width": 5, "implied_decimals": 2, "status": "plausible", "evidence": "corroborated by petrosoft 'apply EDI suggested retail' vendor setting; out of scope for OCR-sourced export — store sets its own prices" },
+      "dept_code": { "start": 68, "width": 3, "status": "unvalidated", "evidence": "vendor assigned; 001 general, 010 cigarettes, 000 where retail is absent. Pairing holds on both invoices: 1000001 has 9 retail-00000 lines and they are exactly the 9 with dept 000; 1000003 has no absent-retail lines (4x $4.00/001) and zero contradictions. Absence encoding is the pair 00000+000, never 00000 with 001 or 010." }
+    },
+    "C": {
+      "record_type": { "start": 1, "width": 4, "status": "confirmed", "literal": "CSER" },
+      "description": { "start": 5, "width": 25, "status": "confirmed" },
+      "amount": { "start": 30, "width": 9, "implied_decimals": 2, "status": "confirmed", "evidence": "tech fee and fuel charge close the total exactly" }
+    }
+  },
+  "unvalidated_fields": ["pack_size", "dept_code"],
+  "dept_codes": {
+    "001": "general merchandise",
+    "010": "cigarettes",
+    "000": "no suggested retail"
+  }
+}

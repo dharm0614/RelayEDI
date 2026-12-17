@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-08-24T17:56:00Z",
+  "note": "Did not invent pack sizes or GTINs.",
+  "updates": {
+    "sizes_filled": 7,
+    "brands_prefixed": 481,
+    "flavors_aliased": 84,
+    "duplicates_disambiguated": 268
+  },
+  "audit": {
+    "before": {
+      "critical": 507,
+      "warning": 164,
+      "info": 506,
+      "self_match_failed": 53,
+      "missing_size": 454,
+      "translation_missing": 47,
+      "brand_not_in_name": 506
+    },
+    "after": {
+      "critical": 454,
+      "warning": 38,
+      "info": 4,
+      "self_match_failed": 0,
+      "missing_size": 454,
+      "translation_missing": 1,
+      "size_variant_exists": 37,
+      "brand_not_in_name": 4
+    }
+  },
+  "invoice_replay_local": {
+    "note": "Production invoices 2000001/2000002 are not in this VM. Replayed printed lines against the local catalog.",
+    "after": {
+      "2000001": "13/22",
+      "2000002": "4/5",
+      "overall": "17/27"
+    },
+    "previous_production": {
+      "2000001": "13/22",
+      "2000002": "4/5",
+      "overall": "17/27"
+    },
+    "still_unmatched": [
+      {
+        "invoice": "2000001",
+        "item_name": "JUMEX LATA MANGO 12X16.9oz",
+        "size": "16.9oz",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "JUMEX LATA FRESA/BANANA 12X16.9oz",
+        "size": "16.9oz",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "JUMEX LATA DURAZNO 12X16.9oz",
+        "size": "16.9oz",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "JUMEX LATA COCO Y PINA 12x16.9oz",
+        "size": "16.9oz",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "ALOEVINE SABOR MANGO 20X500",
+        "size": "500ml",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "ALOEVINE SABOR MANGO 12X1.5LT",
+        "size": "1.5L",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "ALOEVINE SABOR PINA 12X1.5LT",
+        "size": "1.5L",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)",
+        "size": "500ml",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000001",
+        "item_name": "BOING TETRA DURAZNO 12/1 LT",
+        "size": "1L",
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      },
+      {
+        "invoice": "2000002",
+        "item_name": "PAKETAZO VERDE GRANDE",
+        "size": null,
+        "upc": null,
+        "matched_name": null,
+        "method": "none",
+        "confidence": 0
+      }
+    ]
+  }
+}

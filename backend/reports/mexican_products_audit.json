@@ -1,0 +1,2524 @@
+{
+  "generated_at": "2026-08-24T18:48:10.851Z",
+  "products_scanned": 859,
+  "naive_prompt_sql_rows": 2563,
+  "findings": [
+    "Most SELF_MATCH_FAILED rows are duplicate generic names (Jumex, Electrolit, Jarritos) so Fuse top-3 is a different GTIN.",
+    "About half of scanned Mexican-brand rows have empty size/pack_size.",
+    "Spanish flavor tokens (fresa, durazno, piña) are stored without English aliases in item_name.",
+    "Paketazo is absent from upc_database."
+  ],
+  "naive_sql_note": "Prompt SQL uses LIKE (case-sensitive) and brand LIKE '%AMP%'/'%Vive%'. ILIKE '%AMP%' would pull Campbell's. Audit uses scoped AMP energy + Vive juice, Jumex/Jarrito/Electrolit/Aloevine/Boing/Paketazo/Topo Chico, and Mexico-prefix (750*) Beverages with mango/fresa. Unprefixed global mango drinks are excluded so Fuse is a Mexican catalog test, not a 5k-row world juice index.",
+  "brand_counts": {
+    "jumex": 292,
+    "jarrito": 167,
+    "electrolit": 103,
+    "aloevine": 14,
+    "boing": 33,
+    "paketazo": 0,
+    "topo_chico": 67,
+    "amp_naive": 11715,
+    "vive_naive": 906,
+    "amp_scoped": 29,
+    "vive_scoped": 148,
+    "bev_mango_fresa_mx": 54,
+    "bev_mango_fresa_all": 4679
+  },
+  "issue_count": 255,
+  "issues_by_type": {
+    "MISSING_SIZE": 211,
+    "SIZE_VARIANT_EXISTS": 39,
+    "BRAND_NOT_IN_NAME": 4,
+    "TRANSLATION_MISSING": 1
+  },
+  "severity": {
+    "critical": 211,
+    "warning": 40,
+    "info": 4
+  },
+  "issues": [
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "048107170905",
+      "product_name": "AMP protein",
+      "brand": "AMP",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "0896650001623",
+      "product_name": "Aloevine Aloe Vera Drink",
+      "brand": "Aloevine",
+      "size": "500ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "0818645010564",
+          "size": "1.5L",
+          "name": "Aloevine Aloe Vera Drink 1.5L"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "0818645010564",
+      "product_name": "Aloevine Aloe Vera Drink 1.5L",
+      "brand": "Aloevine",
+      "size": "1.5L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "0896650001623",
+          "size": "500ml",
+          "name": "Aloevine Aloe Vera Drink"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7421601106206",
+      "product_name": "Amp 7421601106206",
+      "brand": "Amp",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7436005000135",
+      "product_name": "Amp grande",
+      "brand": "Amp",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "040594615624",
+      "product_name": "Boing 040594615624",
+      "brand": "Boing",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8000735005556",
+      "product_name": "Boing 8000735005556",
+      "brand": "Boing",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8001205519108",
+      "product_name": "Boing 8001205519108",
+      "brand": "Boing",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8000735006096",
+      "product_name": "Boing caramelle",
+      "brand": "Boing",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501039400470",
+      "product_name": "Boing! Bebida con 12% de pulpa de guayaba",
+      "brand": "Boing!",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "BRAND_NOT_IN_NAME",
+      "gtin": "7501039400449",
+      "product_name": "Boing de Mango",
+      "brand": "Cooperativa Pascual",
+      "size": "1L",
+      "audit_set": "mango_fresa_beverage",
+      "suggestion": "Cooperativa Pascual Boing de Mango"
+    },
+    {
+      "type": "BRAND_NOT_IN_NAME",
+      "gtin": "7501055335961",
+      "product_name": "Bebida de mango adicionada con vitaminas",
+      "brand": "Del Valle",
+      "size": "200ml",
+      "audit_set": "mango_fresa_beverage",
+      "suggestion": "Del Valle Bebida de mango adicionada con vitaminas"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "887725000917",
+      "product_name": "Electrolit - Grape",
+      "brand": "Electrolit",
+      "size": "625ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "887725001488",
+          "size": "",
+          "name": "Electrolit Grape"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001532",
+      "product_name": "Electrolit 887725001532",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001846",
+      "product_name": "Electrolit 887725001846",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001563",
+      "product_name": "Electrolit Blue Raspberry 887725001563",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725002522",
+      "product_name": "Electrolit Cherry Ice",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "821125001815",
+      "product_name": "Electrolit Electrolyte Beverage 821125001815",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001396",
+      "product_name": "Electrolit Electrolyte Beverage 887725001396",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001495",
+      "product_name": "Electrolit Electrolyte Beverage 887725001495",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "99668877",
+      "product_name": "Electrolit Electrolyte Beverage 99668877",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001303",
+      "product_name": "Electrolit Electrolyte Beverage Blue Raspberry",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001426",
+      "product_name": "Electrolit Electrolyte Drink Mix Fruit Punch",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725002416",
+      "product_name": "Electrolit Electrolyte Drink, Cherry Ice",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001525",
+      "product_name": "Electrolit Fruit Punch",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001488",
+      "product_name": "Electrolit Grape",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "887725001488",
+      "product_name": "Electrolit Grape",
+      "brand": "Electrolit",
+      "size": "",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "887725000917",
+          "size": "625ml",
+          "name": "Electrolit - Grape"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "821125001723",
+      "product_name": "Electrolit Lemon Breeze Electrolyte Beverage Zero",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001877",
+      "product_name": "Electrolit Lemon Lime Electrolyte Drink Mix",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001419",
+      "product_name": "Electrolit Powder - Grape",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725002065",
+      "product_name": "Electrolit Strawberry Kiwi Electrolyte Beverage",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "887725002065",
+      "product_name": "Electrolit Strawberry Kiwi Electrolyte Beverage",
+      "brand": "Electrolit",
+      "size": "",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "887725000887",
+          "size": "625ml",
+          "name": "Electrolit Strawberry-Kiwi Electrolyte Beverage"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001822",
+      "product_name": "Electrolit Strawberry Kiwi Mix",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "887725000887",
+      "product_name": "Electrolit Strawberry-Kiwi Electrolyte Beverage",
+      "brand": "Electrolit",
+      "size": "625ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "887725002065",
+          "size": "",
+          "name": "Electrolit Strawberry Kiwi Electrolyte Beverage"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001402",
+      "product_name": "Electrolit Strawberry-Kiwi Electrolyte Drink Mix",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7503046131224",
+      "product_name": "Electrolit Suero Ponche De Frutas",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725002102",
+      "product_name": "Electrolit Zero",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "088772500065",
+      "product_name": "Electrolit Zero Electrolyte Beverage Fruit Punch Splash 088772500065",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "821125000702",
+      "product_name": "Electrolit Zero Electrolyte Beverage Lemon Breeze",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "887725001327",
+      "product_name": "Electrolit Zero Fruit Punch Splash 887725001327",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7502316492522",
+      "product_name": "Electrolit Zero To Go",
+      "brand": "Electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "797776159550",
+      "product_name": "Electrolite",
+      "brand": "Electrolite",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "052738000012",
+      "product_name": "Electrolite drink",
+      "brand": "Electrolite",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "2548013174038",
+      "product_name": "JUMEX mango 2548013174038",
+      "brand": "JUMEX",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "75078904",
+      "product_name": "Jumex de mango",
+      "brand": "JUMEX",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "547644604213",
+      "product_name": "Jarrito tamarindo/tamarind",
+      "brand": "Jarrito",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "090478216225",
+      "product_name": "JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 1.5L",
+      "brand": "Jarritos",
+      "size": "1.5L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "090478232096",
+          "size": "8oz",
+          "name": "JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 8oz"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "090478232096",
+      "product_name": "JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 8oz",
+      "brand": "Jarritos",
+      "size": "8oz",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "090478216225",
+          "size": "1.5L",
+          "name": "JARRITOS, NATURAL FLAVOR SODA, TAMARIND, TAMARIND 1.5L"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478001937",
+      "product_name": "Jarritos 090478001937",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478008301",
+      "product_name": "Jarritos 090478008301",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478415161",
+      "product_name": "Jarritos 090478415161",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "17823388",
+      "product_name": "Jarritos 17823388",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478002644",
+      "product_name": "Jarritos Boisson gazeuse Hibiscus",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "018200263934",
+      "product_name": "Jarritos Cantaritos",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "04782162",
+      "product_name": "Jarritos Grapefruit 04782162",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478006963",
+      "product_name": "Jarritos Grapefruit Soda 090478006963",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478005614",
+      "product_name": "Jarritos Lime 090478005614",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "1230000096027",
+      "product_name": "Jarritos Lime 1230000096027",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478232089",
+      "product_name": "Jarritos Mandarin 090478232089",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478214139",
+      "product_name": "Jarritos Mandarin Soda 090478214139",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478001807",
+      "product_name": "Jarritos Mango 090478001807",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478002323",
+      "product_name": "Jarritos Mexican cola 090478002323",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478007885",
+      "product_name": "Jarritos Mexican cola 090478007885",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "099000004002",
+      "product_name": "Jarritos Natural Flavour Soda Guava",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090007244637",
+      "product_name": "Jarritos Passion Fruit Soda",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478004600",
+      "product_name": "Jarritos Pineapple 090478004600",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478005829",
+      "product_name": "Jarritos Pineapple Flavor Soda",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478214108",
+      "product_name": "Jarritos Pineapple Natural Flavor Soda",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478000961",
+      "product_name": "Jarritos Pineapple soda",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "9836654056565",
+      "product_name": "Jarritos Raspados Ice Bars",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478009087",
+      "product_name": "Jarritos Sana Sana Guava",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "19960098",
+      "product_name": "Jarritos Strawberry Soda",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478000589",
+      "product_name": "Jarritos lime 090478000589",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478002361",
+      "product_name": "Jarritos mandarin soda 090478002361",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "090478415048",
+      "product_name": "Jarritos pineapple plastic 500ml",
+      "brand": "Jarritos",
+      "size": "500ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "090478341323",
+          "size": "750ml",
+          "name": "Jarritos pineapple plastic 750ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "090478341323",
+      "product_name": "Jarritos pineapple plastic 750ml",
+      "brand": "Jarritos",
+      "size": "750ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "090478415048",
+          "size": "500ml",
+          "name": "Jarritos pineapple plastic 500ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "018804060144",
+      "product_name": "Jarritos sour gummies 018804060144",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478007106",
+      "product_name": "Tamarindo/tamarind Jarrito",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478008288",
+      "product_name": "jarritos zero",
+      "brand": "Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478232485",
+      "product_name": "Jarritos Inc. Sidral Mundet, Caffeine Free Soda, Apple",
+      "brand": "Jarritos  Inc.",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478230634",
+      "product_name": "Mineragua, Jarritos, Club Soda",
+      "brand": "Jarritos  Inc.",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "009047414481",
+      "product_name": "Jarritos370",
+      "brand": "Jarritos370",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "BRAND_NOT_IN_NAME",
+      "gtin": "7501013110371",
+      "product_name": "Cargando…",
+      "brand": "Jumex",
+      "size": "250ml",
+      "audit_set": "target_brand",
+      "suggestion": "Jumex Cargando…"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406021093",
+      "product_name": "Jumex 076406021093",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406061433",
+      "product_name": "Jumex 076406061433",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "499006604570",
+      "product_name": "Jumex 499006604570",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013103151",
+      "product_name": "Jumex 7501013103151",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013100846",
+      "product_name": "Jumex Bida Uva 250ml",
+      "brand": "Jumex",
+      "size": "250ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013191141",
+          "size": "500ml",
+          "name": "Jumex Bida uva 500ml"
+        },
+        {
+          "gtin": "7501013104806",
+          "size": "946ml",
+          "name": "Jumex Bida uva 946ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013191141",
+      "product_name": "Jumex Bida uva 500ml",
+      "brand": "Jumex",
+      "size": "500ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013100846",
+          "size": "250ml",
+          "name": "Jumex Bida Uva 250ml"
+        },
+        {
+          "gtin": "7501013104806",
+          "size": "946ml",
+          "name": "Jumex Bida uva 946ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013104806",
+      "product_name": "Jumex Bida uva 946ml",
+      "brand": "Jumex",
+      "size": "946ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013100846",
+          "size": "250ml",
+          "name": "Jumex Bida Uva 250ml"
+        },
+        {
+          "gtin": "7501013191141",
+          "size": "500ml",
+          "name": "Jumex Bida uva 500ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "75044466",
+      "product_name": "Jumex Chupi frut",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "1110136105537",
+      "product_name": "Jumex Durazno/peach 1110136105537",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013103359",
+      "product_name": "Jumex Durazno/peach 450ml",
+      "brand": "Jumex",
+      "size": "450ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013104714",
+          "size": "475ml",
+          "name": "Jumex durazno/peach 475ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501031307241",
+      "product_name": "Jumex Fresh Conga 600ml",
+      "brand": "Jumex",
+      "size": "600ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501022009079",
+          "size": "1.5L",
+          "name": "Jumex fresh conga 1.5L"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501031307272",
+      "product_name": "Jumex Fresh Manzana 2L",
+      "brand": "Jumex",
+      "size": "2L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501031307234",
+          "size": "600ml",
+          "name": "Jumex Fresh Manzana 600ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501031307234",
+      "product_name": "Jumex Fresh Manzana 600ml",
+      "brand": "Jumex",
+      "size": "600ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501031307272",
+          "size": "2L",
+          "name": "Jumex Fresh Manzana 2L"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "74449637",
+      "product_name": "Jumex Guanabana/soursop nectar 74449637",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406120215",
+      "product_name": "Jumex HYDRAL",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "613008771959",
+      "product_name": "Jumex Hard Nectar Strawberry",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406020249",
+      "product_name": "Jumex Hydrlit",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406668625",
+      "product_name": "Jumex Hydrolit 076406668625",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406022007",
+      "product_name": "Jumex Jumes pear nectar ounces",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013102154",
+      "product_name": "Jumex Junex",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "076406021802",
+      "product_name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 11.3oz",
+      "brand": "Jumex",
+      "size": "11.3oz",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "076406061808",
+          "size": "33.8oz",
+          "name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 33.8oz"
+        },
+        {
+          "gtin": "076406065509",
+          "size": "64oz",
+          "name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 64oz"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "076406061808",
+      "product_name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 33.8oz",
+      "brand": "Jumex",
+      "size": "33.8oz",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "076406021802",
+          "size": "11.3oz",
+          "name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 11.3oz"
+        },
+        {
+          "gtin": "076406065509",
+          "size": "64oz",
+          "name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 64oz"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "076406065509",
+      "product_name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 64oz",
+      "brand": "Jumex",
+      "size": "64oz",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "076406021802",
+          "size": "11.3oz",
+          "name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 11.3oz"
+        },
+        {
+          "gtin": "076406061808",
+          "size": "33.8oz",
+          "name": "Jumex MANGO NECTAR FROM CONCENTRATE, MANGO NECTAR 33.8oz"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406025800",
+      "product_name": "Jumex Mango 076406025800",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406021864",
+      "product_name": "Jumex Mango Nectar 076406021864",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "92018723",
+      "product_name": "Jumex Mango Nectar 92018723",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "33260310",
+      "product_name": "Jumex Mango nectar 33260310",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "75075385",
+      "product_name": "Jumex Manzana 75075385",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013103335",
+      "product_name": "Jumex Manzana Juice",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "076406218066",
+      "product_name": "Jumex NECTAR, MANGO",
+      "brand": "Jumex",
+      "size": "",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501055301074",
+          "size": "1L",
+          "name": "Jumex Néctar Mango 1L"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "75010898",
+      "product_name": "Jumex Nectar de Uva 200ml",
+      "brand": "Jumex",
+      "size": "200ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013174144",
+          "size": "450ml",
+          "name": "Jumex Néctar de uva 450ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013101508",
+      "product_name": "Jumex Nectar de durazno/peach 7501013101508",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501055301074",
+      "product_name": "Jumex Néctar Mango 1L",
+      "brand": "Jumex",
+      "size": "1L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "076406218066",
+          "size": "",
+          "name": "Jumex NECTAR, MANGO"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "75042998",
+      "product_name": "Jumex Néctar de manzana 125ml",
+      "brand": "Jumex",
+      "size": "125ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013110425",
+          "size": "250ml",
+          "name": "Jumex Néctar de manzana 250ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013110425",
+      "product_name": "Jumex Néctar de manzana 250ml",
+      "brand": "Jumex",
+      "size": "250ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "75042998",
+          "size": "125ml",
+          "name": "Jumex Néctar de manzana 125ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013122107",
+      "product_name": "Jumex Néctar de toronja/grapefruit",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013174144",
+      "product_name": "Jumex Néctar de uva 450ml",
+      "brand": "Jumex",
+      "size": "450ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "75010898",
+          "size": "200ml",
+          "name": "Jumex Nectar de Uva 200ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406030002",
+      "product_name": "Jumex Orange-Carrot Juice",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013154184",
+      "product_name": "Jumex PauPau 7501013154184",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013101621",
+      "product_name": "Jumex Paupau 7501013101621",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406061419",
+      "product_name": "Jumex Peach Nectar 076406061419",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013106565",
+      "product_name": "Jumex Pica Mango",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "613008771928",
+      "product_name": "Jumex Pineapple Coconut Hard Nectar",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013104653",
+      "product_name": "Jumex Piña/pineapple - Coco/coconut",
+      "brand": "Jumex",
+      "size": "475ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013101362",
+          "size": "473ml",
+          "name": "Jumex Piña/pineapple-Coco/coconut"
+        },
+        {
+          "gtin": "7501013105483",
+          "size": "1L",
+          "name": "Jumex piña/pineapple coco/coconut 1lt."
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013101362",
+      "product_name": "Jumex Piña/pineapple-Coco/coconut",
+      "brand": "Jumex",
+      "size": "473ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013104653",
+          "size": "475ml",
+          "name": "Jumex Piña/pineapple - Coco/coconut"
+        },
+        {
+          "gtin": "7501013105483",
+          "size": "1L",
+          "name": "Jumex piña/pineapple coco/coconut 1lt."
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "076406668205",
+      "product_name": "Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 16oz",
+      "brand": "Jumex",
+      "size": "16oz",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "076406065608",
+          "size": "64oz",
+          "name": "Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 64oz"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "076406065608",
+      "product_name": "Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 64oz",
+      "brand": "Jumex",
+      "size": "64oz",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "076406668205",
+          "size": "16oz",
+          "name": "Jumex STRAWBERRY-BANANA NECTAR FROM CONCENTRATE, STRAWBERRY-BANANA NECTAR 16oz"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406633005",
+      "product_name": "Jumex Strawberry-banana Nectar 076406633005",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076403333205",
+      "product_name": "Jumex Strawberry-banana nectar 076403333205",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013104493",
+      "product_name": "Jumex Unico Fresco 475ml",
+      "brand": "Jumex",
+      "size": "475ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013122510",
+          "size": "1L",
+          "name": "Jumex Unico fresco 1L"
+        },
+        {
+          "gtin": "7501013117509",
+          "size": "200ml",
+          "name": "Jumex Único Fresco 200ml"
+        },
+        {
+          "gtin": "7501013101416",
+          "size": "473ml",
+          "name": "Jumex Único Fresco 473ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013105087",
+      "product_name": "Jumex Unico Fresco Fusiones",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013122510",
+      "product_name": "Jumex Unico fresco 1L",
+      "brand": "Jumex",
+      "size": "1L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013104493",
+          "size": "475ml",
+          "name": "Jumex Unico Fresco 475ml"
+        },
+        {
+          "gtin": "7501013117509",
+          "size": "200ml",
+          "name": "Jumex Único Fresco 200ml"
+        },
+        {
+          "gtin": "7501013101416",
+          "size": "473ml",
+          "name": "Jumex Único Fresco 473ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013104479",
+      "product_name": "Jumex Unico fresco granada 7501013104479",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406020409",
+      "product_name": "Jumex Xot Energy Tangerine Flavor Energy Drink",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4501473102216",
+      "product_name": "Jumex ananas kokos",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5501213105766",
+      "product_name": "Jumex durazno/peach 0% 5501213105766",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013104714",
+      "product_name": "Jumex durazno/peach 475ml",
+      "brand": "Jumex",
+      "size": "475ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013103359",
+          "size": "450ml",
+          "name": "Jumex Durazno/peach 450ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501022009079",
+      "product_name": "Jumex fresh conga 1.5L",
+      "brand": "Jumex",
+      "size": "1.5L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501031307241",
+          "size": "600ml",
+          "name": "Jumex Fresh Conga 600ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013700435",
+      "product_name": "Jumex hydrolit 7501013700435",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013109702",
+      "product_name": "Jumex piña/pineapple",
+      "brand": "Jumex",
+      "size": "1L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013106978",
+          "size": "475ml",
+          "name": "Jumex piña/pineapple 475ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013106978",
+      "product_name": "Jumex piña/pineapple 475ml",
+      "brand": "Jumex",
+      "size": "475ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013109702",
+          "size": "1L",
+          "name": "Jumex piña/pineapple"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013105483",
+      "product_name": "Jumex piña/pineapple coco/coconut 1lt.",
+      "brand": "Jumex",
+      "size": "1L",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013104653",
+          "size": "475ml",
+          "name": "Jumex Piña/pineapple - Coco/coconut"
+        },
+        {
+          "gtin": "7501013101362",
+          "size": "473ml",
+          "name": "Jumex Piña/pineapple-Coco/coconut"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "33268354",
+      "product_name": "Jumex strawberry-banana nectar 33268354",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013100655",
+      "product_name": "Jumex vita C unico fresco",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013117509",
+      "product_name": "Jumex Único Fresco 200ml",
+      "brand": "Jumex",
+      "size": "200ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013104493",
+          "size": "475ml",
+          "name": "Jumex Unico Fresco 475ml"
+        },
+        {
+          "gtin": "7501013122510",
+          "size": "1L",
+          "name": "Jumex Unico fresco 1L"
+        },
+        {
+          "gtin": "7501013101416",
+          "size": "473ml",
+          "name": "Jumex Único Fresco 473ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "SIZE_VARIANT_EXISTS",
+      "gtin": "7501013101416",
+      "product_name": "Jumex Único Fresco 473ml",
+      "brand": "Jumex",
+      "size": "473ml",
+      "audit_set": "target_brand",
+      "variants": [
+        {
+          "gtin": "7501013104493",
+          "size": "475ml",
+          "name": "Jumex Unico Fresco 475ml"
+        },
+        {
+          "gtin": "7501013122510",
+          "size": "1L",
+          "name": "Jumex Unico fresco 1L"
+        },
+        {
+          "gtin": "7501013117509",
+          "size": "200ml",
+          "name": "Jumex Único Fresco 200ml"
+        }
+      ],
+      "risk": "Fuzzy matcher might pick wrong size",
+      "detection": "normalized_flavor"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013106916",
+      "product_name": "Unico fresco jugo de manzana - Jumex - Jumex",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013104080",
+      "product_name": "jumex 7501013104080",
+      "brand": "Jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "613008774677",
+      "product_name": "Jumex Energy Mango Nectar Energy",
+      "brand": "Jumex Energy",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501013102116",
+      "product_name": "jumex uva y arandano",
+      "brand": "Jumex.",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "6704412051844",
+      "product_name": "La Michoacana Jarritos Fruit Ice Bars",
+      "brand": "La Michoacana Jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "BRAND_NOT_IN_NAME",
+      "gtin": "7506495007102",
+      "product_name": "Jugo De Naranja Y Mango",
+      "brand": "Marketside",
+      "size": "1.89L",
+      "audit_set": "mango_fresa_beverage",
+      "suggestion": "Marketside Jugo De Naranja Y Mango"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5449000294708",
+      "product_name": "Topo Chico Hard Seltzer 5449000294708",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "810078781370",
+      "product_name": "Topo Chico Hard Seltzer: Oasis Cherry",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7501055379866",
+      "product_name": "Topo Chico Hard seltzer strawberry guava",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "021136181623",
+      "product_name": "Topo Chico Lime With Mint",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "810078782193",
+      "product_name": "Topo Chico Margarita Flavored Alcohol Beverage",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "810078782186",
+      "product_name": "Topo Chico Margarita Flavored Alcohol Beverage Prickly Pear",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "021136180619",
+      "product_name": "Topo Chico Mineral Water 021136180619",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "810078780014",
+      "product_name": "Topo Chico Ranch Water Hard Seltzer Signature Lime",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "021266181371",
+      "product_name": "Topo Chico Sabores - Lime with Mint Extract",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "03118153",
+      "product_name": "Topo Chico Sabores Lime with Mint",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5449000294746",
+      "product_name": "Topo Chico TANGY LEMOM LIME",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "810078781035",
+      "product_name": "Topo Chico Tequila & Lime",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "021136180657",
+      "product_name": "Topo Chico Twist of Lime",
+      "brand": "Topo Chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "021136181371",
+      "product_name": "Topo Chico Sabores Lime with Mint Extract Flavored Sparkling Water",
+      "brand": "Topo Chico Sabores",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "01219258",
+      "product_name": "Topo Chico Sabores Raspberry with Lemon Flavored Sparkling Water 01219258",
+      "brand": "Topo Chico Sabores",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5449000300904",
+      "product_name": "Topo Chico Hard seltzer 5449000300904",
+      "brand": "Topo chico",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4061461151201",
+      "product_name": "Story of Serenity Vive Professor Peppy zero sugar",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7862106704472",
+      "product_name": "Vive 100 CERo",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7702354253585",
+      "product_name": "Vive 100 Zero",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "3837856243445",
+      "product_name": "Vive 100 energy",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "227760113140",
+      "product_name": "Vive 100 ultra 227760113140",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "2749354954635",
+      "product_name": "Vive 100 ultra 2749354954635",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "31285032",
+      "product_name": "Vive 100 ultra 31285032",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437011286031",
+      "product_name": "Vive Alcachofa",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948028",
+      "product_name": "Vive Alcachofa forte",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600373973",
+      "product_name": "Vive American style grape soda",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "197644021062",
+      "product_name": "Vive Apple Cinamon Almond Om Bar",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "197644675357",
+      "product_name": "Vive Apricot Cherry Cashew",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020414",
+      "product_name": "Vive Better Brownie Cherry Bakewell 5060594020414",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020421",
+      "product_name": "Vive Better Brownie Cherry Bakewell 5060594020421",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4061462854606",
+      "product_name": "Vive Blue Raspberry",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020438",
+      "product_name": "Vive Caramelised Hazelnut Superchoc",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "25284423",
+      "product_name": "Vive Cherry Cola Zero Sugar",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4061462845864",
+      "product_name": "Vive Cherry Flavoured Soda",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600413518",
+      "product_name": "Vive Cloudy Lemonade",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600276229",
+      "product_name": "Vive Cola original",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020537",
+      "product_name": "Vive Creamy Coconut Belgian Chocolate Bite",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948165",
+      "product_name": "Vive Cúrcuma con Silicio + pimienta y zinc",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600413549",
+      "product_name": "Vive Dandelion and Burdock",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600274072",
+      "product_name": "Vive Diet Lemonade",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600435008",
+      "product_name": "Vive Dry ginger ale",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600577623",
+      "product_name": "Vive Gonger Ale",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020452",
+      "product_name": "Vive Gooey Caramel Superchoc",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4061461934385",
+      "product_name": "Vive Grape & Raspberry Zero Sugar Sparkling Drink",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020056",
+      "product_name": "Vive Hazelnut snack bar",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020315",
+      "product_name": "Vive Jaffa Orange Fruity Nutta",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948363",
+      "product_name": "Vive Jengibre",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "126600865341",
+      "product_name": "Vive LOW CALORIE INDIAN TONIC WATER NO ARTIFICIAL",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "25198232",
+      "product_name": "Vive Low Calorie Tonic Water",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948394",
+      "product_name": "Vive Maca",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5940200030030",
+      "product_name": "Vive Mini Egg Bar",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020049",
+      "product_name": "Vive Natural Protein",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020278",
+      "product_name": "Vive Natural Protein, Peanut Butter Jelly",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020063",
+      "product_name": "Vive Nature protein",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600402468",
+      "product_name": "Vive On the beach",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4061459884586",
+      "product_name": "Vive Orange Zero Sugar Made with Fruit Juice no ar",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7708304454279",
+      "product_name": "Vive Pan Tajado Integral",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600327358",
+      "product_name": "Vive Pineapple cubes",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948424",
+      "product_name": "Vive Propolis y jalea real +equinacea",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "01125283",
+      "product_name": "Vive Protein Bite 01125283",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020490",
+      "product_name": "Vive Protein Mini, Peanut Butter Jelly",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020131",
+      "product_name": "Vive Protein bite 5060594020131",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4061459556612",
+      "product_name": "Vive Retro Soda Dandelion & Burdock",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "20647681",
+      "product_name": "Vive Soy",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8410128651244",
+      "product_name": "Vive Soy Melocotón",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600474076",
+      "product_name": "Vive Sparkling orange",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "11020257",
+      "product_name": "Vive Tosh",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "4088600553269",
+      "product_name": "Vive Vanilla Diet Cola",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "732030844919",
+      "product_name": "Vive amandes et noix de coco/coconut protein energy snack",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "732030844971",
+      "product_name": "Vive citron protein energy snack",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5060594020322",
+      "product_name": "Vive jammy cherry",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437010377693",
+      "product_name": "Vive la vida dulce y apasionadamente",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "3263280117555",
+      "product_name": "Vive la vie Pinot noir",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "2704960001012",
+      "product_name": "Vive le thé Thé vert parfumé",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "3700256730900",
+      "product_name": "Vive les fêtes",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "856502006848",
+      "product_name": "Vive organic",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "3614511245132",
+      "product_name": "Vive pâque",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "5449000218919",
+      "product_name": "Vive tropical",
+      "brand": "Vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948387",
+      "product_name": "Vive+ Cardo mariano",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948226",
+      "product_name": "Vive+ Colágeno hidrolizado con cúrcuma",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948004",
+      "product_name": "Vive+ Jalea real + vitamina C",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437011286314",
+      "product_name": "Vive+ Lecitina de soja",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948332",
+      "product_name": "Vive+ Magnesio Vit.+B6 Sport",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948011",
+      "product_name": "Vive+ Própolis y jalea real + equinacea",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437011286444",
+      "product_name": "Vive+ Vigor x2 plus",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948325",
+      "product_name": "Vive+ Vitamina C 500mg + zinc",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437011286109",
+      "product_name": "Vive+ Vitaminas Plus",
+      "brand": "Vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "06208172",
+      "product_name": "amp 06208172",
+      "brand": "amp",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "TRANSLATION_MISSING",
+      "gtin": "7501791605014",
+      "product_name": "Aurrera Nectar de Fresa",
+      "brand": "aurrera",
+      "size": "200ml",
+      "audit_set": "mango_fresa_beverage",
+      "spanish_flavor": "fresa",
+      "english_equivalent": "strawberry",
+      "suggestion": "Aurrera Nectar de strawberry"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "88710013",
+      "product_name": "electrolit 88710013",
+      "brand": "electrolit",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "090478007236",
+      "product_name": "jarritos mexico",
+      "brand": "jarritos",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "673206021270",
+      "product_name": "jumex guava nectar 673206021270",
+      "brand": "jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "076406064106",
+      "product_name": "jumex tomato n clam",
+      "brand": "jumex",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7702354253905",
+      "product_name": "vive 100 7702354253905",
+      "brand": "vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7702354254544",
+      "product_name": "vive 100 7702354254544",
+      "brand": "vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "7702354254551",
+      "product_name": "vive 100 7702354254551",
+      "brand": "vive",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948066",
+      "product_name": "vive+ Colageno+Magnesio",
+      "brand": "vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437011286307",
+      "product_name": "vive+ Levadura de Cerveza",
+      "brand": "vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437014948417",
+      "product_name": "vive+ Levadura roja de arroz",
+      "brand": "vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    },
+    {
+      "type": "MISSING_SIZE",
+      "gtin": "8437011286338",
+      "product_name": "vive+ Omega3",
+      "brand": "vive+",
+      "audit_set": "target_brand",
+      "reason": "Size field is NULL or empty"
+    }
+  ]
+}

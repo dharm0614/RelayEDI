@@ -1,0 +1,99 @@
+{
+  "invoice": {
+    "id": 23,
+    "number": "2000001",
+    "vendor": "MEXICO CENTRAL FOODS",
+    "store_id": 1,
+    "lines": 75,
+    "files": "4 JPEGs (ids 37-40). Pages 1-2 are invoice 2000001. Pages 3-4 are a later Mexico Central invoice (2000003/2000004) appended into the same upload."
+  },
+  "match_rate": {
+    "before_forensic": { "matched": 49, "unmatched": 26, "percent": 65.3 },
+    "after_forensic": { "matched": 62, "unmatched": 13, "percent": 82.7 }
+  },
+  "aggregation_original_unmatched": {
+    "ocr_miss": {
+      "count": 1,
+      "lines": ["777 Zambos 610259"],
+      "note": "Printed identifier was a 6-digit SKU, not a GTIN. Real GTIN 750894610259 found on the web."
+    },
+    "size_variant_do_not_convert": {
+      "count": 8,
+      "lines": [
+        "724 Jumex fresa/banana 16.9oz (catalog has 11.3oz and 16oz/473ml only)",
+        "754-760 Jarritos/Sangria Senorial 16oz (catalog is 12.5oz/370ml; PET is 16.9oz)"
+      ],
+      "note": "16.9oz already equals 500ml. 16.9oz is not 11.3oz. 16oz is not 12.5oz or 16.9oz."
+    },
+    "matcher_or_catalog_data_bug": {
+      "count": 10,
+      "fixed": [
+        "726 Jumex coco y pina: catalog size was null so packagingFits(LATA) failed; size backfilled to 500ml; GTIN 7501013100990",
+        "729 Aloevine pina 500ml: Go-UPC description listed other fruits; catalogFlavorHay no longer uses description; GTIN 896650001524",
+        "730 Aloevine mango 500ml: OFF size stored as 1cups; size set to 16.9oz; GTIN 896650001487",
+        "750 Aloevine granada 500ml: granada/pomegranate alias; GTIN 896650001722",
+        "771 Penafiel manzanita 600ml: GTIN 7501073839328",
+        "772 Penafiel naranja 600ml: naranja/naranjada alias; GTIN 7501073839854",
+        "773 Penafiel mangada 600ml: mangada/mango alias; GTIN 7501073842670",
+        "774 Penafiel pinada 600ml: pinada/pineapple alias; GTIN 7501073841925",
+        "775 Penafiel sangria 600ml: GTIN 7501073831933",
+        "777 Zambos: SKU plus web GTIN 750894610259"
+      ]
+    },
+    "genuine_public_db_gap": {
+      "count": 8,
+      "remaining": [
+        "741 AMP 365 500ml limon",
+        "779 Sabritas Rancherito Grande 30 pzas (no bag weight printed; 160g GTIN exists but grande is unconfirmed)",
+        "780 Sabritas Churrumaiz Grande 20 pzas (20ct 185g exists but flavor/size not printed)",
+        "781 Diana Alboroto 5.18oz (published Alboroto is 185g / ~6.5oz)",
+        "782 Diana Nacho Jalapeno 3.84oz (catalog jalapeno is 4.12oz)",
+        "plus Jumex 16.9oz fresa/banana and Jarritos 16oz counted under size_variant"
+      ]
+    },
+    "catalog_gap_filled_from_public_db": {
+      "count": 4,
+      "fixed": [
+        "785 Manzelazo 148g 10ct: 856905003109",
+        "787 Bubbaloo mora azul 47ct: 7622201692780",
+        "788 Bubbaloo platano 47ct: 7622201692803",
+        "789 Bubbaloo pik-pina 47ct: 7622201692841"
+      ]
+    }
+  },
+  "remaining_unmatched": [
+    { "id": 724, "name": "JUMEX LATA FRESA/BANANA 12X16.9OZ", "cause": "size_gap", "fix": "Jumex catalog for 500ml strawberry-banana can" },
+    { "id": 741, "name": "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)", "cause": "db_gap", "fix": "PepsiCo catalog for AMP 365 500ml lemon PET" },
+    { "id": 754, "name": "JARRITO AGUA MINERAL 24X16 oz.", "cause": "size_gap", "fix": "Jarritos 16oz Mineragua GTIN" },
+    { "id": 755, "name": "JARRITO FRUIT PUNCH 24X16OZ", "cause": "size_gap", "fix": "Jarritos 16oz fruit punch GTIN" },
+    { "id": 756, "name": "JARRITO TAMARINDO 24X 16 OZ", "cause": "size_gap", "fix": "Jarritos 16oz tamarind GTIN" },
+    { "id": 757, "name": "SANGRIA SENORIAL 24X 16 oz", "cause": "size_gap", "fix": "Sangria Senorial 16oz GTIN (11.1oz glass exists)" },
+    { "id": 758, "name": "JARRITO MANDARIN 24X 16 oz", "cause": "size_gap", "fix": "16oz mandarin GTIN (16.9oz PET 090478415017 is a different pack)" },
+    { "id": 759, "name": "JARRITO TORONJA 24X 16 oz.", "cause": "size_gap", "fix": "Jarritos 16oz grapefruit GTIN" },
+    { "id": 760, "name": "JARRITOS LIMON 24X 16 oz.", "cause": "size_gap", "fix": "Jarritos 16oz lime GTIN" },
+    { "id": 779, "name": "SABRITAS RANCHERITO GRANDE 30 PZAS", "cause": "db_gap", "fix": "Confirm grande bag weight; 7501011114517 is 160g/5oz not printed on the invoice" },
+    { "id": 780, "name": "SABRITAS CHURRUMAIZ GRANDE 20 PZAS", "cause": "db_gap", "fix": "Confirm grande bag weight and flavor; 7500478002559 is 185g limoncito 20ct" },
+    { "id": 781, "name": "DIANA CARAMELO CORN 24X5.18oz ALBOROTO", "cause": "size_gap", "fix": "5.18oz Alboroto GTIN; published 748757000378 is a different net weight" },
+    { "id": 782, "name": "DIANA NACHO JALAPENO 24X3.84 OZoz", "cause": "size_gap", "fix": "3.84oz nacho jalapeno GTIN; catalog 4.12oz is a different bag" }
+  ],
+  "matcher_fixes_shipped": [
+    "catalogFlavorHay ignores marketing description",
+    "naranja/naranjada, mangada/mango, granada/pomegranate, pinada/pineapple aliases",
+    "section headers ABARROTES/DULCERIA/SODAS stay unmatched on future invoices",
+    "churrumaiz/churrumais and rancherito aliases",
+    "16oz vs 16.9oz and 16oz vs 12.5oz stay incompatible"
+  ],
+  "supplier_requests": {
+    "Jumex": "cooldown (catalog@example.com previously requested)",
+    "Jarritos": "draft / contact form only",
+    "PepsiCo AMP": "draft / no public catalog email",
+    "Sabritas": "added to major-brand list; draft",
+    "Diana": "added to major-brand list; draft"
+  },
+  "flagged_existing_matches_not_overwritten": [
+    "732 ALOEVINE SABOR PINA 12X1.5LT is a user_correction to 0896650001524 (16.9oz pineapple, not 1.5L)",
+    "776 ABARROTES / 784 DULCERIA / 792 SODAS matched as products (section headers); matcher now skips these on new invoices",
+    "778 SABRITAS FRITOS matched invalid 9-digit 107508946",
+    "786 ADAMS BUBBALOO TUTTI FRUTTI matched 75073244 which Go-UPC names as Fresa 47pc"
+  ]
+}

@@ -1,0 +1,245 @@
+[
+  {
+    "invoice": "2000001",
+    "item_name": "JUMEX LATA MANGO 12X16.9oz",
+    "size": "16.9oz",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "JUMEX LATA FRESA/BANANA 12X16.9oz",
+    "size": "16.9oz",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "JUMEX LATA DURAZNO 12X16.9oz",
+    "size": "16.9oz",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "JUMEX LATA COCO Y PINA 12x16.9oz",
+    "size": "16.9oz",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "JARRITO MANDARINA 24X13oz",
+    "size": "13oz",
+    "upc": "814285001009",
+    "matched_name": "Jarritos Mandarin 12.5oz",
+    "method": "fuzzy",
+    "confidence": 1
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "JARRITO TAMARINDO 24x13oz",
+    "size": "13oz",
+    "upc": "090478410029",
+    "matched_name": "JARRITOS, SODA, TAMARIND TAMARNDO, TAMARIND TAMARNDO",
+    "method": "fuzzy",
+    "confidence": 0.4667
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "ALOEVINE SABOR PINA 20X500 ML",
+    "size": "500ml",
+    "upc": "0896650001524",
+    "matched_name": "Aloevine Aloe Vera Pineapple",
+    "method": "fuzzy",
+    "confidence": 0.5472
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "ALOEVINE SABOR MANGO 20X500",
+    "size": "500ml",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "ALOEVINE SABOR MANGO 12X1.5LT",
+    "size": "1.5L",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "ALOEVINE SABOR PINA 12X1.5LT",
+    "size": "1.5L",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "JARRITO AGUA MINERAL 24x12.5oz",
+    "size": "12.5oz",
+    "upc": "090478008332",
+    "matched_name": "Jarritos Mineragua",
+    "method": "fuzzy",
+    "confidence": 0.8091
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "RAPTOR ENERGY DRINK PLASTIC 24/20oz",
+    "size": "20oz",
+    "upc": "0081537205342",
+    "matched_name": "Raptor Energy Drink",
+    "method": "fuzzy",
+    "confidence": 1
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "VOLT BLUE ENERGY BLUEBERRY 15X16 OZ",
+    "size": "16oz",
+    "upc": "7503027753650",
+    "matched_name": "Volt Blue",
+    "method": "fuzzy",
+    "confidence": 1
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "ELECTROLIT BEBIDA MORA AZUL 12/625ml",
+    "size": "625ml",
+    "upc": "887725001310",
+    "matched_name": "Electrolit Blue Raspberry Electrolyte Beverage",
+    "method": "fuzzy",
+    "confidence": 0.541
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "ELECTROLIT BEBIDA CHERRY ICE 12/625",
+    "size": "625ml",
+    "upc": "887725002416",
+    "matched_name": "Electrolit Electrolyte Drink, Cherry Ice",
+    "method": "brand_flavor",
+    "confidence": 0.62
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "ELECTROLIT SABOR TORONJA 12/625 ML",
+    "size": "625ml",
+    "upc": "887725002317",
+    "matched_name": "Electrolit Pink Grapefruit 887725002317",
+    "method": "brand_flavor",
+    "confidence": 0.62
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "VIVE 100% MORA-AZUL BEBIDA ENERGETICA 24/16.09 OZ",
+    "size": "16.09oz",
+    "upc": "7702354254070",
+    "matched_name": "Vive 100% Blueberry 500ml",
+    "method": "fuzzy",
+    "confidence": 0.4658
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "VIVE 100% ORIGINAL VERDE BEBIDA ENERGETICA 24/16.09 OZ",
+    "size": "16.09oz",
+    "upc": "7702354253769",
+    "matched_name": "Vive 100% Original 500ml",
+    "method": "fuzzy",
+    "confidence": 0.4558
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)",
+    "size": "500ml",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "TOPOCHICO 24X12 OZ vidrio",
+    "size": "12oz",
+    "upc": "0021136180619",
+    "matched_name": "Topo Chico Mineral Water 12oz 0021136180619",
+    "method": "fuzzy",
+    "confidence": 1
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "FOCO COCO QUEMADO 24/17.6oz",
+    "size": "17.6oz",
+    "upc": "016229902933",
+    "matched_name": "Foco Roasted Coconut Juice 520ml",
+    "method": "fuzzy",
+    "confidence": 0.4172
+  },
+  {
+    "invoice": "2000001",
+    "item_name": "BOING TETRA DURAZNO 12/1 LT",
+    "size": "1L",
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  },
+  {
+    "invoice": "2000002",
+    "item_name": "SPRITE MEXICANO 24X500 OZ MEDIO LITRO",
+    "size": "500ml",
+    "upc": "5449000308719",
+    "matched_name": "Sprite",
+    "method": "fuzzy",
+    "confidence": 1
+  },
+  {
+    "invoice": "2000002",
+    "item_name": "SQUIRT MEXICANO",
+    "size": null,
+    "upc": "7501071120664",
+    "matched_name": "Squirt",
+    "method": "fuzzy",
+    "confidence": 1
+  },
+  {
+    "invoice": "2000002",
+    "item_name": "NATURAS",
+    "size": null,
+    "upc": "081537202952",
+    "matched_name": "naturas",
+    "method": "fuzzy",
+    "confidence": 1
+  },
+  {
+    "invoice": "2000002",
+    "item_name": "PEPSI",
+    "size": null,
+    "upc": "012000161155",
+    "matched_name": "Pepsi 20oz",
+    "method": "fuzzy",
+    "confidence": 0.9999
+  },
+  {
+    "invoice": "2000002",
+    "item_name": "PAKETAZO VERDE GRANDE",
+    "size": null,
+    "upc": null,
+    "matched_name": null,
+    "method": "none",
+    "confidence": 0
+  }
+]

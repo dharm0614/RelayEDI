@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-08-25T18:50:00.000Z",
+  "note": "Mexico Central 2000001 (22 lines) + 2000002 (5 lines). Prior matcher left 5 unmatched (22/27 = 81.5%). This rematch uses prefix siblings, aliases, and Botanero nicknames.",
+  "before": { "matched": 22, "total": 27, "match_rate": 81.5 },
+  "after": { "matched": 25, "total": 27, "match_rate": 92.6 },
+  "newly_found": [
+    { "item_name": "ALOEVINE SABOR MANGO 12X1.5LT", "upc": "896650001463" },
+    { "item_name": "ALOEVINE SABOR PINA 12X1.5LT", "upc": "896650001500" },
+    { "item_name": "PAKETAZO VERDE GRANDE", "upc": "7500478034048", "also_valid": "7501011154865" }
+  ],
+  "still_unmatched": [
+    "JUMEX LATA FRESA/BANANA 12X16.9oz",
+    "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)"
+  ]
+}

@@ -1,0 +1,14 @@
+SUPPLIER CATALOG REQUESTS
+generated_at: 2026-08-24T19:41:12.992Z
+Resend: live
+
+Jumex: SEND_FAILED catalog@example.com
+Boing (Cooperativa Pascual): SEND_FAILED orders@example.com
+Jarritos: DRAFT_ONLY No public catalog email; contact form only.
+Electrolit: DRAFT_ONLY No public catalog email listed.
+Vive: DRAFT_ONLY No public catalog email listed.
+Aloevine: DRAFT_ONLY No public trade email found.
+AMP: DRAFT_ONLY No public convenience-catalog email found.
+Paketazo: DRAFT_ONLY No public trade email found.
+
+Drafts: backend/reports/supplier-catalog-drafts/

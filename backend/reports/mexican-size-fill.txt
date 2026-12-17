@@ -1,0 +1,49 @@
+MEXICAN SIZE FILL (barcode lookup)
+generated_at: 2026-08-24T18:43:47.801Z
+Scanned empty-size Mexican rows: 215
+Filled: 4
+Still missing empty size: 241
+Still missing size and pack_size: 211
+
+By source:
+  go_upc: 4
+
+Not used:
+  Google Shopping scrape: Not scraped. A page regex can pin the wrong pack size (16.9oz vs 11.3oz).
+  Invoice GTIN clone: Refused. A GTIN is one SKU; inserting the same barcode at a second size would invent a false pack.
+  Manufacturer HTML: Fetched home pages only. No GTIN on those pages, so sizes were not copied onto catalog rows.
+
+Go-UPC live calls: 215 (barcode-only, $0.02 each)
+Vision calls: 0
+Barcode Lookup probe: undefined
+Mercado Libre probe: undefined
+
+Manufacturer home pages:
+
+Examples filled:
+  018804059308 Jarritos Spicy Pops -> 8oz (go_upc)
+  076406023189 Jumex sparkling soda Mango -> 12oz (go_upc)
+  887725001006 Electrolit Naranja/orange Mandarina/mandarin -> 625ml (go_upc)
+  887725001297 Electrolit ZERO Strawberry Banana -> 21oz (go_upc)
+
+Still missing (first 20):
+  048107170905 AMP AMP protein
+  012000043048 AMP ENERGY AMP ENERGY ENERGY DRINKS
+  896650001623 Aloevine Aloevine ALOE FLAVORED REFRESHING ALOE VERA DRINK, ALOE
+  7421601106206 Amp Amp 7421601106206
+  7436005000135 Amp Amp grande
+  012000142178 Amp Amp, flavored energy drink, strawberry limeade
+  040594615624 Boing Boing 040594615624
+  8000735005556 Boing Boing 8000735005556
+  8001205519108 Boing Boing 8001205519108
+  8000735006096 Boing Boing caramelle
+  7501039400470 Boing! Boing! Bebida con 12% de pulpa de guayaba
+  021136616507 Cia. Topo Chico  S.A. Cia. Topo Chico S.A. TOPO SABORES, SODA, TAMARIND, TAMARIND
+  021136015508 Cia. Topo Chico  S.A. Cia. Topo Chico S.A. Tope Sabores, Orange Soda, Orange
+  021136014501 Cia. Topo Chico  S.A. Cia. Topo Chico S.A. Topo sabores, artificially flavored soda, peach, peach
+  021136019506 Cia. Topo Chico  S.A. Cia. Topo Chico S.A. Topo sabores, artificially flavored soda, pineapple, pineapple
+  021136013504 Cia. Topo Chico  S.A. Cia. Topo Chico S.A. Topo sabores, flavored soda, strawberry, strawberry
+  745853401030 ELECTROLITOS ELECTROLITOS PRELOA
+  887725001532 Electrolit Electrolit 887725001532
+  887725001846 Electrolit Electrolit 887725001846
+  887725001563 Electrolit Electrolit Blue Raspberry 887725001563

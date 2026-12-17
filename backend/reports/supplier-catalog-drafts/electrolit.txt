@@ -1,0 +1,21 @@
+To: (contact form / no public email)
+Subject: GTIN catalog request for Electrolit (convenience-store invoice matching)
+Source: https://electrolit.com/
+Note: No public catalog email listed.
+
+Hello Electrolit trade / customer team,
+
+Invoice OCR is a convenience-store tool that photographs supplier invoices and matches each line to a real GTIN so stores can import a CSV. We do not invent barcodes.
+
+We are missing verified pack sizes for some Electrolit SKUs that appear on Mexican wholesale invoices (examples we cannot match without a published GTIN and net contents: Jumex lata 16.9oz, Aloevine 500ml / 1.5L, AMP 500ml plastic, Boing tetra 1L, Paketazo). Could you send a current product catalog for the US / Mexico convenience channel with:
+
+- GTIN / UPC / EAN (14, 13, or 12 digits)
+- Brand and product name (flavor as printed)
+- Net contents / pack size (oz, ml, or L on the package)
+- Case pack (for example 12x16.9oz) if you publish it
+
+CSV or Excel is ideal. We will store only the GTIN, name, and size you provide, and we will not copy a size from one barcode onto another.
+
+Thank you,
+Invoice OCR
+Convenience-store invoice matching

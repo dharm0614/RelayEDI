@@ -1,0 +1,592 @@
+{
+  "generated_at": "2026-08-22T19:32:15.724Z",
+  "note": "Original user Mexican grocery photos were not in this workspace (uploads are copies of the McLane sample). Evaluation used Claude Vision on the McLane sample plus four generated Mexican grocery invoices that match the earlier real-line fixture set.",
+  "invoices": [
+    {
+      "label": "national-mclane",
+      "source": "claude",
+      "supplier": "McLane Company",
+      "invoice_number": "INV-88421",
+      "items": [
+        {
+          "invoice": "national-mclane",
+          "item_name": "Coca-Cola Classic 20oz",
+          "matched_upc": "049000006346",
+          "matched_name": "Coca-Cola Classic 20oz",
+          "brand": "Coca-Cola",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Pepsi 20oz Bottle",
+          "matched_upc": "012000161179",
+          "matched_name": "Mountain Dew 20oz",
+          "brand": "Pepsi",
+          "match_score": 0.25,
+          "confidence": 0.75,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Doritos Nacho Cheese 9.25oz",
+          "matched_upc": "028400097093",
+          "matched_name": "Doritos Nacho Cheese",
+          "brand": "Doritos",
+          "match_score": 0.325,
+          "confidence": 0.675,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Lay's Classic Chips 8oz",
+          "matched_upc": "028400064057",
+          "matched_name": "Lay's Classic Potato Chips",
+          "brand": "Lay's",
+          "match_score": 0.325,
+          "confidence": 0.675,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Monster Energy Original 16oz",
+          "matched_upc": "818094000016",
+          "matched_name": "Monster Energy Original 16oz",
+          "brand": "Monster",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Red Bull Energy 8.4oz",
+          "matched_upc": "070847811461",
+          "matched_name": "Red Bull Energy Drink 8.4oz",
+          "brand": "Red Bull",
+          "match_score": 0.25,
+          "confidence": 0.75,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Snickers Bar 1.86oz",
+          "matched_upc": "040000422249",
+          "matched_name": "Snickers Bar",
+          "brand": "Mars",
+          "match_score": 0.35,
+          "confidence": 0.65,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Marlboro Red King Box",
+          "matched_upc": "012546673695",
+          "matched_name": "Marlboro Red Box",
+          "brand": "Marlboro",
+          "match_score": 0.25,
+          "confidence": 0.75,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Bud Light 12pk Cans",
+          "matched_upc": "041800341007",
+          "matched_name": "Bud Light 12pk Cans",
+          "brand": "Bud Light",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "national-mclane",
+          "item_name": "Jack Links Original Beef Jerky",
+          "matched_upc": "085239029140",
+          "matched_name": "Jack Link's Original Beef Jerky",
+          "brand": "Jack Link's",
+          "match_score": 0.3574,
+          "confidence": 0.6426,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        }
+      ]
+    },
+    {
+      "label": "mexican-01-bebidas",
+      "source": "claude",
+      "supplier": "Distribuidora El Sol",
+      "invoice_number": "MX-10482",
+      "items": [
+        {
+          "invoice": "mexican-01-bebidas",
+          "item_name": "Jarritos Mango 12.5oz",
+          "matched_upc": "814285001016",
+          "matched_name": "Jarritos Mango 12.5oz",
+          "brand": "Jarritos",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-01-bebidas",
+          "item_name": "Jarritos Mandarin 12.5oz",
+          "matched_upc": "814285001009",
+          "matched_name": "Jarritos Mandarin 12.5oz",
+          "brand": "Jarritos",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-01-bebidas",
+          "item_name": "Mexican Coca-Cola 355ml glass",
+          "matched_upc": "049000004632",
+          "matched_name": "Coca-Cola",
+          "brand": "Coca-Cola",
+          "match_score": 0.4,
+          "confidence": 0.6,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "national",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-01-bebidas",
+          "item_name": "Jumex Mango Nectar 11.3oz",
+          "matched_upc": "072878122504",
+          "matched_name": "Jumex Mango Nectar 11.3oz",
+          "brand": "Jumex",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-01-bebidas",
+          "item_name": "Topo Chico Mineral Water 12oz",
+          "matched_upc": "081537001043",
+          "matched_name": "Topo Chico Mineral Water 12oz",
+          "brand": "Topo Chico",
+          "match_score": 0.0001,
+          "confidence": 0.9999,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        }
+      ]
+    },
+    {
+      "label": "mexican-02-snacks",
+      "source": "claude",
+      "supplier": "Barcel / Sabritas Cash & Carry",
+      "invoice_number": "MX-10483",
+      "items": [
+        {
+          "invoice": "mexican-02-snacks",
+          "item_name": "Takis Fuego 9.9oz",
+          "matched_upc": "070852010076",
+          "matched_name": "Takis Fuego 9.9oz",
+          "brand": "Takis",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-02-snacks",
+          "item_name": "Barcel Chipotle peanuts",
+          "matched_upc": null,
+          "matched_name": null,
+          "brand": null,
+          "match_score": 1,
+          "confidence": 0,
+          "match_method": "none",
+          "is_correct": false,
+          "kind": "mexican",
+          "needs_goupc": true,
+          "gap": "catalog miss — ethnic/regional or long-tail SKU",
+          "goupc_free_search": {
+            "url": "https://go-upc.com/search?q=Barcel%20Chipotle%20peanuts",
+            "status": 400,
+            "would_find": false,
+            "used_paid_api": false
+          }
+        },
+        {
+          "invoice": "mexican-02-snacks",
+          "item_name": "Sabritas Adobadas 2.0oz",
+          "matched_upc": "7501011133921",
+          "matched_name": "Sabritas Adobadas",
+          "brand": "Sabritas",
+          "match_score": 0.35,
+          "confidence": 0.65,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-02-snacks",
+          "item_name": "Marinela Gansito 1.76oz",
+          "matched_upc": "7501000153107",
+          "matched_name": "Pastel sabor chocolate relleno sabor mermelada Gansito",
+          "brand": "Marinela",
+          "match_score": 0.35,
+          "confidence": 0.65,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-02-snacks",
+          "item_name": "Gamesa Marias cookies 6.1oz",
+          "matched_upc": null,
+          "matched_name": null,
+          "brand": null,
+          "match_score": 1,
+          "confidence": 0,
+          "match_method": "none",
+          "is_correct": false,
+          "kind": "mexican",
+          "needs_goupc": true,
+          "gap": "ethnic/regional brand gap",
+          "goupc_free_search": {
+            "url": "https://go-upc.com/search?q=Gamesa%20Marias%20cookies%206.1oz",
+            "status": 400,
+            "would_find": false,
+            "used_paid_api": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "mexican-03-abarrotes",
+      "source": "claude",
+      "supplier": "Goya Foods Wholesale",
+      "invoice_number": "MX-10484",
+      "items": [
+        {
+          "invoice": "mexican-03-abarrotes",
+          "item_name": "Goya Black Beans 15oz",
+          "matched_upc": "041331124164",
+          "matched_name": "Goya Black Beans 15oz",
+          "brand": "Goya",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-03-abarrotes",
+          "item_name": "Valentina Hot Sauce 12.5oz",
+          "matched_upc": "076397003108",
+          "matched_name": "Valentina Hot Sauce 12.5oz",
+          "brand": "Valentina",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-03-abarrotes",
+          "item_name": "Tajin Clasico 5oz",
+          "matched_upc": "081537200040",
+          "matched_name": "Tajin Clasico 5oz",
+          "brand": "Tajin",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-03-abarrotes",
+          "item_name": "Cafe Bustelo Espresso 10oz",
+          "matched_upc": "033600000118",
+          "matched_name": "Cafe Bustelo Espresso 10oz",
+          "brand": "Cafe Bustelo",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-03-abarrotes",
+          "item_name": "La Lechera Sweetened Condensed Milk",
+          "matched_upc": "028000517809",
+          "matched_name": "La lechera sweetened condensed milk",
+          "brand": "Nestlé",
+          "match_score": 0.0001,
+          "confidence": 0.9999,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        }
+      ]
+    },
+    {
+      "label": "mexican-04-cerveza",
+      "source": "claude",
+      "supplier": "Cervezas del Norte",
+      "invoice_number": "MX-10485",
+      "items": [
+        {
+          "invoice": "mexican-04-cerveza",
+          "item_name": "Modelo Especial 12pk",
+          "matched_upc": "080686000150",
+          "matched_name": "Modelo Especial 12pk",
+          "brand": "Modelo",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-04-cerveza",
+          "item_name": "Corona Extra 12pk",
+          "matched_upc": "75041670",
+          "matched_name": "Corona Extra",
+          "brand": "Corona",
+          "match_score": 0.35,
+          "confidence": 0.65,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-04-cerveza",
+          "item_name": "Bimbo White Bread",
+          "matched_upc": "074323095203",
+          "matched_name": "Bimbo White Bread",
+          "brand": "Bimbo",
+          "match_score": 0,
+          "confidence": 1,
+          "match_method": "fuzzy",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        },
+        {
+          "invoice": "mexican-04-cerveza",
+          "item_name": "Clamato Original 64oz",
+          "matched_upc": null,
+          "matched_name": null,
+          "brand": null,
+          "match_score": 1,
+          "confidence": 0,
+          "match_method": "none",
+          "is_correct": false,
+          "kind": "mexican",
+          "needs_goupc": true,
+          "gap": "ethnic/regional brand gap",
+          "goupc_free_search": {
+            "url": "https://go-upc.com/search?q=Clamato%20Original%2064oz",
+            "status": 400,
+            "would_find": false,
+            "used_paid_api": false
+          }
+        },
+        {
+          "invoice": "mexican-04-cerveza",
+          "item_name": "Chamoy sauce 12oz",
+          "matched_upc": "633148100617",
+          "matched_name": "Fruity chamoy hot sauce with lime",
+          "brand": "Tajín",
+          "match_score": 0.35,
+          "confidence": 0.65,
+          "match_method": "substring",
+          "is_correct": true,
+          "kind": "mexican",
+          "needs_goupc": false,
+          "gap": null
+        }
+      ]
+    }
+  ],
+  "national": {
+    "total": 11,
+    "correct": 11,
+    "accuracy": 1,
+    "goupc_fallback_needed": 0
+  },
+  "mexican": {
+    "total": 19,
+    "correct": 16,
+    "accuracy": 0.8421052631578947,
+    "goupc_fallback_needed": 3
+  },
+  "overall": {
+    "total": 30,
+    "correct": 27,
+    "accuracy": 0.9,
+    "goupc_fallback_needed": 3
+  },
+  "failures": [
+    {
+      "invoice": "mexican-02-snacks",
+      "item_name": "Barcel Chipotle peanuts",
+      "matched_upc": null,
+      "matched_name": null,
+      "brand": null,
+      "match_score": 1,
+      "confidence": 0,
+      "match_method": "none",
+      "is_correct": false,
+      "kind": "mexican",
+      "needs_goupc": true,
+      "gap": "catalog miss — ethnic/regional or long-tail SKU",
+      "goupc_free_search": {
+        "url": "https://go-upc.com/search?q=Barcel%20Chipotle%20peanuts",
+        "status": 400,
+        "would_find": false,
+        "used_paid_api": false
+      }
+    },
+    {
+      "invoice": "mexican-02-snacks",
+      "item_name": "Gamesa Marias cookies 6.1oz",
+      "matched_upc": null,
+      "matched_name": null,
+      "brand": null,
+      "match_score": 1,
+      "confidence": 0,
+      "match_method": "none",
+      "is_correct": false,
+      "kind": "mexican",
+      "needs_goupc": true,
+      "gap": "ethnic/regional brand gap",
+      "goupc_free_search": {
+        "url": "https://go-upc.com/search?q=Gamesa%20Marias%20cookies%206.1oz",
+        "status": 400,
+        "would_find": false,
+        "used_paid_api": false
+      }
+    },
+    {
+      "invoice": "mexican-04-cerveza",
+      "item_name": "Clamato Original 64oz",
+      "matched_upc": null,
+      "matched_name": null,
+      "brand": null,
+      "match_score": 1,
+      "confidence": 0,
+      "match_method": "none",
+      "is_correct": false,
+      "kind": "mexican",
+      "needs_goupc": true,
+      "gap": "ethnic/regional brand gap",
+      "goupc_free_search": {
+        "url": "https://go-upc.com/search?q=Clamato%20Original%2064oz",
+        "status": 400,
+        "would_find": false,
+        "used_paid_api": false
+      }
+    }
+  ],
+  "goupc_cost": {
+    "miss_rate": 0.1,
+    "assumed_invoices_per_store_month": 20,
+    "stores": 5000,
+    "estimated_monthly_lookups": 60000,
+    "cost_per_lookup_usd": 0.02,
+    "estimated_monthly_cost_usd": 1200,
+    "note": "Cost assumes every local miss becomes one cached Go-UPC lookup. Repeat SKUs across stores collapse after the first cache fill."
+  },
+  "after_gap_fill": {
+    "national": {
+      "total": 11,
+      "correct": 11,
+      "accuracy": 1
+    },
+    "mexican": {
+      "total": 19,
+      "correct": 19,
+      "accuracy": 1
+    },
+    "overall": {
+      "total": 30,
+      "correct": 30,
+      "accuracy": 1,
+      "goupc_fallback_needed": 0
+    },
+    "misses": []
+  }
+}

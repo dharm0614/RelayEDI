@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-08-24T03:25:13.229Z",
+  "catalog_before": 16239,
+  "catalog_size": 4141148,
+  "sources": [
+    {
+      "source": "open_food_facts",
+      "n": 4006290
+    },
+    {
+      "source": "usda_fdc",
+      "n": 64424
+    },
+    {
+      "source": "open_beauty_facts",
+      "n": 38875
+    },
+    {
+      "source": "open_products_facts",
+      "n": 24266
+    },
+    {
+      "source": "gs1_gdsn",
+      "n": 7156
+    },
+    {
+      "source": "seed",
+      "n": 83
+    },
+    {
+      "source": "curated",
+      "n": 42
+    },
+    {
+      "source": "go_upc",
+      "n": 11
+    },
+    {
+      "source": "user_correction",
+      "n": 1
+    }
+  ],
+  "categories": [
+    {
+      "category": "Grocery",
+      "n": 3162311
+    },
+    {
+      "category": "Beverages",
+      "n": 343234
+    },
+    {
+      "category": "Snacks",
+      "n": 305028
+    },
+    {
+      "category": "Dairy",
+      "n": 126059
+    },
+    {
+      "category": "Candy",
+      "n": 80960
+    },
+    {
+      "category": "Frozen",
+      "n": 61832
+    },
+    {
+      "category": "Bakery",
+      "n": 30333
+    },
+    {
+      "category": "Alcohol",
+      "n": 22362
+    },
+    {
+      "category": "Energy",
+      "n": 7764
+    },
+    {
+      "category": "Tobacco",
+      "n": 1265
+    }
+  ],
+  "sources_loaded": {
+    "open_food_facts": "Open Food Facts bulk TSV (static.openfoodfacts.org)",
+    "open_products_facts": "Open Products Facts bulk TSV",
+    "open_beauty_facts": "Open Beauty Facts bulk TSV",
+    "usda_fdc": "USDA FoodData Central branded foods CSV (GTIN column)",
+    "gs1_gdsn": "USDA branded foods with data_source=GDSN (GS1 US via GBFPD)",
+    "seed_curated": "Existing seed.sql, ethnic staples, tobacco staples, user corrections"
+  },
+  "sources_not_loaded": [
+    "GS1 Mexico portal (gs1.org.mx) has no public bulk GTIN dump; login-only lookup",
+    "GS1 USA GTIN lookup is not a free bulk dataset",
+    "barcodelookup.com, open-barcode.com, upc-database.org require paid API keys",
+    "ean-search.org free tier is rate-limited name search, not a bulk dump",
+    "Go-UPC is barcode-only paid lookup used as a last resort, not a catalog dump"
+  ],
+  "before": [
+    {
+      "invoice_id": 1,
+      "invoice_number": "2000002",
+      "supplier_name": "Mexico Central Foods",
+      "total_items": 22,
+      "matched": 5,
+      "unmatched": 17,
+      "match_rate": 22.7,
+      "unmatched_names": [
+        "JUMEX LATA MANGO 12X16.9oz",
+        "JUMEX LATA FRESA/BANANA 12X16.9oz",
+        "JUMEX LATA DURAZNO 12X16.9oz",
+        "JUMEX LATA COCO Y PINA 12x16.9oz",
+        "JARRITO TAMARINDO 24x13oz",
+        "ALOEVINE SABOR MANGO 12X1.5LT",
+        "ALOEVINE SABOR PINA 12X1.5LT",
+        "JARRITO AGUA MINERAL 24x12.5oz",
+        "VOLT BLUE ENERGY BLUEBERRY 15X16 OZ",
+        "ELECTROLIT BEBIDA MORA AZUL 12/625ml",
+        "ELECTROLIT BEBIDA CHERRY ICE 12/625",
+        "ELECTROLIT SABOR TORONJA 12/625 ML",
+        "VIVE 100% MORA-AZUL BEBIDA ENERGETICA 24/16.09 OZ",
+        "VIVE 100% ORIGINAL VERDE BEBIDA ENERGETICA 24/16.09 OZ",
+        "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)",
+        "FOCO COCO QUEMADO 24/17.6oz",
+        "BOING TETRA DURAZNO 12/1 LT"
+      ]
+    },
+    {
+      "invoice_id": 2,
+      "invoice_number": "2000003",
+      "supplier_name": "MEXICO CENTRAL FOODS",
+      "total_items": 19,
+      "matched": 4,
+      "unmatched": 15,
+      "match_rate": 21.1,
+      "unmatched_names": [
+        "SABRITAS FRITOS CON CHORIZO GRANDE 15 PZAS",
+        "SABRITAS RANCHERITO GRANDE 30 PZAS",
+        "SABRITAS CHURRUMAIZ GRANDE 20 PZAS",
+        "DIANA GARAMELO CORN 24x5.18oz ALBOROTO",
+        "DIANA NACHO JALAPENO 24x3.84 OZ",
+        "DIANA PALITOS CHILIMON 24/5.57 OZ",
+        "MANZELAZO CACAHUATE JAPONES 10/143 GR",
+        "ADAMS BUBBALOO TUTTI FRUTTI 47 PZ",
+        "ADAMS BUBBALOO MORA AZUL 47 PZ",
+        "ADAMS BUBBALOO PLATANO 47 PZ",
+        "ADAMS BUBBALOO PIK-PINA 47pz",
+        "RICOLINO PALETA PAYASO 10 PZ",
+        "KRANKY RICOLINO DISPLAY 10pc",
+        "SODAS MIRINDA 24X500 ML MEDIO LITRO",
+        "ALOEVINE ORIGINAL 12/1.5 LT"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "invoice_id": 1,
+      "invoice_number": "2000002",
+      "supplier_name": "Mexico Central Foods",
+      "total_items": 22,
+      "matched": 7,
+      "unmatched": 15,
+      "match_rate": 31.8,
+      "unmatched_names": [
+        "JUMEX LATA MANGO 12X16.9oz",
+        "JUMEX LATA FRESA/BANANA 12X16.9oz",
+        "JUMEX LATA DURAZNO 12X16.9oz",
+        "JUMEX LATA COCO Y PINA 12x16.9oz",
+        "JARRITO TAMARINDO 24x13oz",
+        "ALOEVINE SABOR MANGO 12X1.5LT",
+        "ALOEVINE SABOR PINA 12X1.5LT",
+        "JARRITO AGUA MINERAL 24x12.5oz",
+        "VOLT BLUE ENERGY BLUEBERRY 15X16 OZ",
+        "ELECTROLIT BEBIDA CHERRY ICE 12/625",
+        "ELECTROLIT SABOR TORONJA 12/625 ML",
+        "VIVE 100% ORIGINAL VERDE BEBIDA ENERGETICA 24/16.09 OZ",
+        "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)",
+        "FOCO COCO QUEMADO 24/17.6oz",
+        "BOING TETRA DURAZNO 12/1 LT"
+      ]
+    },
+    {
+      "invoice_id": 2,
+      "invoice_number": "2000003",
+      "supplier_name": "MEXICO CENTRAL FOODS",
+      "total_items": 19,
+      "matched": 3,
+      "unmatched": 16,
+      "match_rate": 15.8,
+      "unmatched_names": [
+        "610259 ZAMBOS PICOSITOS 24x5.46oz (155GR) CHICO",
+        "SABRITAS RANCHERITO GRANDE 30 PZAS",
+        "SABRITAS CHURRUMAIZ GRANDE 20 PZAS",
+        "DIANA GARAMELO CORN 24x5.18oz ALBOROTO",
+        "DIANA NACHO JALAPENO 24x3.84 OZ",
+        "DIANA PALITOS CHILIMON 24/5.57 OZ",
+        "MANZELAZO CACAHUATE JAPONES 10/143 GR",
+        "ADAMS BUBBALOO TUTTI FRUTTI 47 PZ",
+        "ADAMS BUBBALOO MORA AZUL 47 PZ",
+        "ADAMS BUBBALOO PLATANO 47 PZ",
+        "ADAMS BUBBALOO PIK-PINA 47pz",
+        "KRANKY RICOLINO DISPLAY 10pc",
+        "Mexican COLA 24X500 MEDIO LITRO",
+        "SODAS MIRINDA 24X500 ML MEDIO LITRO",
+        "FANTA NARANJA 24X500ML MEDIO LITRO",
+        "ALOEVINE ORIGINAL 12/1.5 LT"
+      ]
+    }
+  ],
+  "newly_matched": [
+    {
+      "invoice_id": 1,
+      "item_name": "JARRITO MANDARINA 24X13oz",
+      "from": "814285001009",
+      "to": "814285001009",
+      "method": "fuzzy",
+      "matched_name": "Jarritos Mandarin 12.5oz",
+      "confidence": 0.4103
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "ALOEVINE SABOR PINA 20X500 ML",
+      "from": "0896650001524",
+      "to": "0896650001524",
+      "method": "fuzzy",
+      "matched_name": "Aloevine Aloe Vera Pineapple",
+      "confidence": 0.4376
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "ALOEVINE SABOR MANGO 20X500",
+      "from": "48624039",
+      "to": "48624039",
+      "method": "fuzzy",
+      "matched_name": "Aloevine",
+      "confidence": 0.4407
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "RAPTOR ENERGY DRINK PLASTIC 24/20oz",
+      "from": "0081537205342",
+      "to": "0081537205342",
+      "method": "fuzzy",
+      "matched_name": "Raptor Energy Drink",
+      "confidence": 0.4283
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "ELECTROLIT BEBIDA MORA AZUL 12/625ml",
+      "from": null,
+      "to": "7501125183454",
+      "method": "substring",
+      "matched_name": "Suero rehidratante Electrolit sabor mora azul",
+      "confidence": 0.71
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "VIVE 100% MORA-AZUL BEBIDA ENERGETICA 24/16.09 OZ",
+      "from": null,
+      "to": "7702354254070",
+      "method": "substring",
+      "matched_name": "Vive 100% Blueberry 500ml",
+      "confidence": 0.7333
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "TOPOCHICO 24X12 OZ vidrio",
+      "from": "021136180954",
+      "to": "0021136180619",
+      "method": "fuzzy",
+      "matched_name": "Topo Chico Mineral Water",
+      "confidence": 0.411
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "SABRITAS FRITOS CON CHORIZO GRANDE 15 PZAS",
+      "from": null,
+      "to": "7501011112254",
+      "method": "substring",
+      "matched_name": "Fritos chorizo",
+      "confidence": 0.71
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "RICOLINO PALETA PAYASO 10 PZ",
+      "from": null,
+      "to": "7622202232473",
+      "method": "fuzzy",
+      "matched_name": "Paleta Payaso Snow",
+      "confidence": 0.7723
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "COCA COLA MINI 24/237 ML",
+      "from": "5449000239785",
+      "to": "06795108",
+      "method": "fuzzy",
+      "matched_name": "Coca-Cola",
+      "confidence": 0.456
+    }
+  ],
+  "still_unmatched": [
+    {
+      "invoice_id": 1,
+      "item_name": "JUMEX LATA MANGO 12X16.9oz",
+      "size": "16.9oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "JUMEX LATA FRESA/BANANA 12X16.9oz",
+      "size": "16.9oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "JUMEX LATA DURAZNO 12X16.9oz",
+      "size": "16.9oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "JUMEX LATA COCO Y PINA 12x16.9oz",
+      "size": "16.9oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "JARRITO TAMARINDO 24x13oz",
+      "size": "13oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "ALOEVINE SABOR MANGO 12X1.5LT",
+      "size": "1.5L"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "ALOEVINE SABOR PINA 12X1.5LT",
+      "size": "1.5L"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "JARRITO AGUA MINERAL 24x12.5oz",
+      "size": "12.5oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "VOLT BLUE ENERGY BLUEBERRY 15X16 OZ",
+      "size": "16oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "ELECTROLIT BEBIDA CHERRY ICE 12/625",
+      "size": "625ml"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "ELECTROLIT SABOR TORONJA 12/625 ML",
+      "size": "625ml"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "VIVE 100% ORIGINAL VERDE BEBIDA ENERGETICA 24/16.09 OZ",
+      "size": "16.09oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON)",
+      "size": "500ml"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "FOCO COCO QUEMADO 24/17.6oz",
+      "size": "17.6oz"
+    },
+    {
+      "invoice_id": 1,
+      "item_name": "BOING TETRA DURAZNO 12/1 LT",
+      "size": "1L"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "610259 ZAMBOS PICOSITOS 24x5.46oz (155GR) CHICO",
+      "size": "5.46oz"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "SABRITAS RANCHERITO GRANDE 30 PZAS",
+      "size": null
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "SABRITAS CHURRUMAIZ GRANDE 20 PZAS",
+      "size": null
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "DIANA GARAMELO CORN 24x5.18oz ALBOROTO",
+      "size": "5.18oz"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "DIANA NACHO JALAPENO 24x3.84 OZ",
+      "size": "3.84oz"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "DIANA PALITOS CHILIMON 24/5.57 OZ",
+      "size": "5.57oz"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "MANZELAZO CACAHUATE JAPONES 10/143 GR",
+      "size": "143gr"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "ADAMS BUBBALOO TUTTI FRUTTI 47 PZ",
+      "size": null
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "ADAMS BUBBALOO MORA AZUL 47 PZ",
+      "size": null
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "ADAMS BUBBALOO PLATANO 47 PZ",
+      "size": null
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "ADAMS BUBBALOO PIK-PINA 47pz",
+      "size": null
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "KRANKY RICOLINO DISPLAY 10pc",
+      "size": null
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "Mexican COLA 24X500 MEDIO LITRO",
+      "size": "500ml"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "SODAS MIRINDA 24X500 ML MEDIO LITRO",
+      "size": "500ml"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "FANTA NARANJA 24X500ML MEDIO LITRO",
+      "size": "500ml"
+    },
+    {
+      "invoice_id": 2,
+      "item_name": "ALOEVINE ORIGINAL 12/1.5 LT",
+      "size": "1.5L"
+    }
+  ],
+  "skipped_high_confidence": 0,
+  "totals": {
+    "items": 41,
+    "matched_before": 9,
+    "matched_after": 10,
+    "match_rate_before": 22,
+    "match_rate_after": 24.4
+  },
+  "merge_stats": {
+    "unique_gtins": 4140699,
+    "source_scanned": {
+      "open_food_facts": 4532767,
+      "open_products_facts": 41133,
+      "open_beauty_facts": 64237,
+      "gs1_gdsn": 160871,
+      "usda_fdc": 1839079
+    },
+    "source_first_seen": {
+      "open_food_facts": 4014383,
+      "open_products_facts": 24463,
+      "open_beauty_facts": 38875,
+      "gs1_gdsn": 5556,
+      "usda_fdc": 57422
+    },
+    "output": "/tmp/upc-dumps/merged_upcs.csv"
+  },
+  "notes": [
+    "Did not DELETE existing seed/user_correction rows; upserted by GTIN.",
+    "Paid barcode APIs and GS1 Mexico/USA portals have no public bulk GTIN dump and were not scraped.",
+    "Invoice 2 is a second Mexico Central Foods invoice (Sabritas/Diana/Bubbaloo), not national US brands.",
+    "Printed pack size is required when present: 16.9oz Jumex was not assigned the 11.3oz catalog can.",
+    "Low-confidence leftover UPCs (invalid short codes) were cleared when rematch could not confirm them, so invoice 2 match rate can fall even as true matches are added."
+  ]
+}

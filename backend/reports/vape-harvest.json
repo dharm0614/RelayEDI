@@ -1,0 +1,33 @@
+{
+  "junk_deleted": [],
+  "demoted": {
+    "scanned": 141,
+    "demoted": 0
+  },
+  "demoted_after": {
+    "scanned": 1964,
+    "demoted": 0
+  },
+  "existing": {
+    "scanned": 153,
+    "reclassified": 141
+  },
+  "imported": 1823,
+  "goupc": {
+    "enriched": 0,
+    "attempted": 0
+  },
+  "cleaned": {
+    "invalid_rejected": 0,
+    "missing_fields_review": 1202
+  },
+  "counts": {
+    "total": 1964,
+    "valid_gtin": 1964,
+    "with_nicotine": 892,
+    "with_device": 1475,
+    "with_size": 1209
+  },
+  "target": 5000,
+  "note": "Go-UPC HTML/API name search returns 400 Invalid Value (barcode-only). Extra GTINs come from NCDOR, Wisconsin DOR, Louisiana ATC published directories, then Open Products/Food Facts. Grocery false positives were demoted. GTINs were not invented."
+}

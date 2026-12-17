@@ -1,0 +1,1240 @@
+{
+  "generated_at": "2026-08-24T18:43:47.801Z",
+  "filled": 4,
+  "failed": 211,
+  "skipped_duplicate": 0,
+  "total": 215,
+  "still_missing_empty_size": 241,
+  "still_missing_empty_size_and_pack": 211,
+  "results": [
+    {
+      "gtin": "009047414481",
+      "item": "Jarritos370",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "01125283",
+      "item": "Vive Protein Bite 01125283",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "01219258",
+      "item": "Topo Chico Sabores Raspberry with Lemon Flavored Sparkling Water 01219258",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "018200263934",
+      "item": "Jarritos Cantaritos",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "018804059308",
+      "item": "Jarritos Spicy Pops",
+      "size": "8oz",
+      "status": "FILLED"
+    },
+    {
+      "gtin": "018804060144",
+      "item": "Jarritos sour gummies 018804060144",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "021136180619",
+      "item": "Topo Chico Mineral Water 021136180619",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "021136180657",
+      "item": "Topo Chico Twist of Lime",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "021136181371",
+      "item": "Topo Chico Sabores Lime with Mint Extract Flavored Sparkling Water",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "021136181623",
+      "item": "Topo Chico Lime With Mint",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "021266181371",
+      "item": "Topo Chico Sabores - Lime with Mint Extract",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "03118153",
+      "item": "Topo Chico Sabores Lime with Mint",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "040594615624",
+      "item": "Boing 040594615624",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "04782162",
+      "item": "Jarritos Grapefruit 04782162",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "048107170905",
+      "item": "AMP protein",
+      "status": "BAD_PARSE",
+      "raw": "2.62 Kilograms"
+    },
+    {
+      "gtin": "052738000012",
+      "item": "Electrolite drink",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "06208172",
+      "item": "amp 06208172",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "076403333205",
+      "item": "Jumex Strawberry-banana nectar 076403333205",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406020249",
+      "item": "Jumex Hydrlit",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406020409",
+      "item": "Jumex Xot Energy Tangerine Flavor Energy Drink",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406021093",
+      "item": "Jumex 076406021093",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406021864",
+      "item": "Jumex Mango Nectar 076406021864",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406022007",
+      "item": "Jumex Jumes pear nectar ounces",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406023189",
+      "item": "Jumex sparkling soda Mango",
+      "size": "12oz",
+      "status": "FILLED"
+    },
+    {
+      "gtin": "076406025800",
+      "item": "Jumex Mango 076406025800",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406030002",
+      "item": "Jumex Orange-Carrot Juice",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406061419",
+      "item": "Jumex Peach Nectar 076406061419",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406061433",
+      "item": "Jumex 076406061433",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406064106",
+      "item": "jumex tomato n clam",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406120215",
+      "item": "Jumex HYDRAL",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406633005",
+      "item": "Jumex Strawberry-banana Nectar 076406633005",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "076406668625",
+      "item": "Jumex Hydrolit 076406668625",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "088772500065",
+      "item": "Electrolit Zero Electrolyte Beverage Fruit Punch Splash 088772500065",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090007244637",
+      "item": "Jarritos Passion Fruit Soda",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478000589",
+      "item": "Jarritos lime 090478000589",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478000961",
+      "item": "Jarritos Pineapple soda",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478001807",
+      "item": "Jarritos Mango 090478001807",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478001937",
+      "item": "Jarritos 090478001937",
+      "status": "BAD_PARSE",
+      "raw": "Shrink"
+    },
+    {
+      "gtin": "090478002323",
+      "item": "Jarritos Mexican cola 090478002323",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478002361",
+      "item": "Jarritos mandarin soda 090478002361",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478002644",
+      "item": "Jarritos Boisson gazeuse Hibiscus",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478004600",
+      "item": "Jarritos Pineapple 090478004600",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478005614",
+      "item": "Jarritos Lime 090478005614",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478005829",
+      "item": "Jarritos Pineapple Flavor Soda",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478006963",
+      "item": "Jarritos Grapefruit Soda 090478006963",
+      "status": "BAD_PARSE",
+      "raw": "31.29 Lbs"
+    },
+    {
+      "gtin": "090478007106",
+      "item": "Tamarindo/tamarind Jarrito",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478007236",
+      "item": "jarritos mexico",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478007885",
+      "item": "Jarritos Mexican cola 090478007885",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "090478008288",
+      "item": "jarritos zero",
+      "status": "BAD_PARSE",
+      "raw": "Bottle"
+    },
+    {
+      "gtin": "090478008301",
+      "item": "Jarritos 090478008301",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478009087",
+      "item": "Jarritos Sana Sana Guava",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "090478214108",
+      "item": "Jarritos Pineapple Natural Flavor Soda",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478214139",
+      "item": "Jarritos Mandarin Soda 090478214139",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478230634",
+      "item": "Mineragua, Jarritos, Club Soda",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478232089",
+      "item": "Jarritos Mandarin 090478232089",
+      "status": "BAD_PARSE",
+      "raw": "19 X 14 X 8 Inches; 26.46 Pounds"
+    },
+    {
+      "gtin": "090478232485",
+      "item": "Jarritos Inc. Sidral Mundet, Caffeine Free Soda, Apple",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "090478415161",
+      "item": "Jarritos 090478415161",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "099000004002",
+      "item": "Jarritos Natural Flavour Soda Guava",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "11020257",
+      "item": "Vive Tosh",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "1110136105537",
+      "item": "Jumex Durazno/peach 1110136105537",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "1230000096027",
+      "item": "Jarritos Lime 1230000096027",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "126600865341",
+      "item": "Vive LOW CALORIE INDIAN TONIC WATER NO ARTIFICIAL",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "17823388",
+      "item": "Jarritos 17823388",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "197644021062",
+      "item": "Vive Apple Cinamon Almond Om Bar",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "197644675357",
+      "item": "Vive Apricot Cherry Cashew",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "19960098",
+      "item": "Jarritos Strawberry Soda",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "20647681",
+      "item": "Vive Soy",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "227760113140",
+      "item": "Vive 100 ultra 227760113140",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "25198232",
+      "item": "Vive Low Calorie Tonic Water",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "25284423",
+      "item": "Vive Cherry Cola Zero Sugar",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "2548013174038",
+      "item": "JUMEX mango 2548013174038",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "2704960001012",
+      "item": "Vive le thé Thé vert parfumé",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "2749354954635",
+      "item": "Vive 100 ultra 2749354954635",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "31285032",
+      "item": "Vive 100 ultra 31285032",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "3263280117555",
+      "item": "Vive la vie Pinot noir",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "33260310",
+      "item": "Jumex Mango nectar 33260310",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "33268354",
+      "item": "Jumex strawberry-banana nectar 33268354",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "3614511245132",
+      "item": "Vive pâque",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "3700256730900",
+      "item": "Vive les fêtes",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "3837856243445",
+      "item": "Vive 100 energy",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "4061459556612",
+      "item": "Vive Retro Soda Dandelion & Burdock",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4061459884586",
+      "item": "Vive Orange Zero Sugar Made with Fruit Juice no ar",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4061461151201",
+      "item": "Story of Serenity Vive Professor Peppy zero sugar",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4061461934385",
+      "item": "Vive Grape & Raspberry Zero Sugar Sparkling Drink",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4061462845864",
+      "item": "Vive Cherry Flavoured Soda",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "4061462854606",
+      "item": "Vive Blue Raspberry",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "4088600274072",
+      "item": "Vive Diet Lemonade",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600276229",
+      "item": "Vive Cola original",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600327358",
+      "item": "Vive Pineapple cubes",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600373973",
+      "item": "Vive American style grape soda",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600402468",
+      "item": "Vive On the beach",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600413518",
+      "item": "Vive Cloudy Lemonade",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600413549",
+      "item": "Vive Dandelion and Burdock",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600435008",
+      "item": "Vive Dry ginger ale",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600474076",
+      "item": "Vive Sparkling orange",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600553269",
+      "item": "Vive Vanilla Diet Cola",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "4088600577623",
+      "item": "Vive Gonger Ale",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "4501473102216",
+      "item": "Jumex ananas kokos",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "499006604570",
+      "item": "Jumex 499006604570",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020049",
+      "item": "Vive Natural Protein",
+      "status": "BAD_PARSE",
+      "raw": "49 G"
+    },
+    {
+      "gtin": "5060594020056",
+      "item": "Vive Hazelnut snack bar",
+      "status": "BAD_PARSE",
+      "raw": "50 G"
+    },
+    {
+      "gtin": "5060594020063",
+      "item": "Vive Nature protein",
+      "status": "BAD_PARSE",
+      "raw": "49 G"
+    },
+    {
+      "gtin": "5060594020131",
+      "item": "Vive Protein bite 5060594020131",
+      "status": "BAD_PARSE",
+      "raw": "20 G"
+    },
+    {
+      "gtin": "5060594020278",
+      "item": "Vive Natural Protein, Peanut Butter Jelly",
+      "status": "BAD_PARSE",
+      "raw": "0.6520 Kg"
+    },
+    {
+      "gtin": "5060594020315",
+      "item": "Vive Jaffa Orange Fruity Nutta",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020322",
+      "item": "Vive jammy cherry",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020414",
+      "item": "Vive Better Brownie Cherry Bakewell 5060594020414",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020421",
+      "item": "Vive Better Brownie Cherry Bakewell 5060594020421",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020438",
+      "item": "Vive Caramelised Hazelnut Superchoc",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020452",
+      "item": "Vive Gooey Caramel Superchoc",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020490",
+      "item": "Vive Protein Mini, Peanut Butter Jelly",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5060594020537",
+      "item": "Vive Creamy Coconut Belgian Chocolate Bite",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "5449000218919",
+      "item": "Vive tropical",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5449000294708",
+      "item": "Topo Chico Hard Seltzer 5449000294708",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5449000294746",
+      "item": "Topo Chico TANGY LEMOM LIME",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5449000300904",
+      "item": "Topo Chico Hard seltzer 5449000300904",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "547644604213",
+      "item": "Jarrito tamarindo/tamarind",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "5501213105766",
+      "item": "Jumex durazno/peach 0% 5501213105766",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "5940200030030",
+      "item": "Vive Mini Egg Bar",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "613008771928",
+      "item": "Jumex Pineapple Coconut Hard Nectar",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "613008771959",
+      "item": "Jumex Hard Nectar Strawberry",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "613008774677",
+      "item": "Jumex Energy Mango Nectar Energy",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "6704412051844",
+      "item": "La Michoacana Jarritos Fruit Ice Bars",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "673206021270",
+      "item": "jumex guava nectar 673206021270",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "732030844919",
+      "item": "Vive amandes et noix de coco/coconut protein energy snack",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "732030844971",
+      "item": "Vive citron protein energy snack",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7421601106206",
+      "item": "Amp 7421601106206",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "7436005000135",
+      "item": "Amp grande",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "74449637",
+      "item": "Jumex Guanabana/soursop nectar 74449637",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "7501013100655",
+      "item": "Jumex vita C unico fresco",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013101508",
+      "item": "Jumex Nectar de durazno/peach 7501013101508",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013101621",
+      "item": "Jumex Paupau 7501013101621",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013102116",
+      "item": "jumex uva y arandano",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013102154",
+      "item": "Jumex Junex",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013103151",
+      "item": "Jumex 7501013103151",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013103335",
+      "item": "Jumex Manzana Juice",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013104080",
+      "item": "jumex 7501013104080",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013104479",
+      "item": "Jumex Unico fresco granada 7501013104479",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013105087",
+      "item": "Jumex Unico Fresco Fusiones",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013106565",
+      "item": "Jumex Pica Mango",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "7501013106916",
+      "item": "Unico fresco jugo de manzana - Jumex - Jumex",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013122107",
+      "item": "Jumex Néctar de toronja/grapefruit",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013154184",
+      "item": "Jumex PauPau 7501013154184",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501013700435",
+      "item": "Jumex hydrolit 7501013700435",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7501039400470",
+      "item": "Boing! Bebida con 12% de pulpa de guayaba",
+      "status": "BAD_PARSE",
+      "raw": "36.25 Lbs"
+    },
+    {
+      "gtin": "7501055379866",
+      "item": "Topo Chico Hard seltzer strawberry guava",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7502316492522",
+      "item": "Electrolit Zero To Go",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "7503046131224",
+      "item": "Electrolit Suero Ponche De Frutas",
+      "status": "BAD_PARSE",
+      "raw": "12 Lbs"
+    },
+    {
+      "gtin": "75044466",
+      "item": "Jumex Chupi frut",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "75075385",
+      "item": "Jumex Manzana 75075385",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "75078904",
+      "item": "Jumex de mango",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "7702354253585",
+      "item": "Vive 100 Zero",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7702354253905",
+      "item": "vive 100 7702354253905",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "7702354254544",
+      "item": "vive 100 7702354254544",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "7702354254551",
+      "item": "vive 100 7702354254551",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7708304454279",
+      "item": "Vive Pan Tajado Integral",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "7862106704472",
+      "item": "Vive 100 CERo",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "797776159550",
+      "item": "Electrolite",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8000735005556",
+      "item": "Boing 8000735005556",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8000735006096",
+      "item": "Boing caramelle",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8001205519108",
+      "item": "Boing 8001205519108",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "810078780014",
+      "item": "Topo Chico Ranch Water Hard Seltzer Signature Lime",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "810078781035",
+      "item": "Topo Chico Tequila & Lime",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "810078781370",
+      "item": "Topo Chico Hard Seltzer: Oasis Cherry",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "810078782186",
+      "item": "Topo Chico Margarita Flavored Alcohol Beverage Prickly Pear",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "810078782193",
+      "item": "Topo Chico Margarita Flavored Alcohol Beverage",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "821125000702",
+      "item": "Electrolit Zero Electrolyte Beverage Lemon Breeze",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "821125001723",
+      "item": "Electrolit Lemon Breeze Electrolyte Beverage Zero",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "821125001815",
+      "item": "Electrolit Electrolyte Beverage 821125001815",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "8410128651244",
+      "item": "Vive Soy Melocotón",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437010377693",
+      "item": "Vive la vida dulce y apasionadamente",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437011286031",
+      "item": "Vive Alcachofa",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437011286109",
+      "item": "Vive+ Vitaminas Plus",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437011286307",
+      "item": "vive+ Levadura de Cerveza",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437011286314",
+      "item": "Vive+ Lecitina de soja",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437011286338",
+      "item": "vive+ Omega3",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437011286444",
+      "item": "Vive+ Vigor x2 plus",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948004",
+      "item": "Vive+ Jalea real + vitamina C",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948011",
+      "item": "Vive+ Própolis y jalea real + equinacea",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948028",
+      "item": "Vive Alcachofa forte",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948066",
+      "item": "vive+ Colageno+Magnesio",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948165",
+      "item": "Vive Cúrcuma con Silicio + pimienta y zinc",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948226",
+      "item": "Vive+ Colágeno hidrolizado con cúrcuma",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948325",
+      "item": "Vive+ Vitamina C 500mg + zinc",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948332",
+      "item": "Vive+ Magnesio Vit.+B6 Sport",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948363",
+      "item": "Vive Jengibre",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948387",
+      "item": "Vive+ Cardo mariano",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948394",
+      "item": "Vive Maca",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948417",
+      "item": "vive+ Levadura roja de arroz",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "8437014948424",
+      "item": "Vive Propolis y jalea real +equinacea",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "856502006848",
+      "item": "Vive organic",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "88710013",
+      "item": "electrolit 88710013",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001006",
+      "item": "Electrolit Naranja/orange Mandarina/mandarin",
+      "size": "625ml",
+      "status": "FILLED"
+    },
+    {
+      "gtin": "887725001297",
+      "item": "Electrolit ZERO Strawberry Banana",
+      "size": "21oz",
+      "status": "FILLED"
+    },
+    {
+      "gtin": "887725001303",
+      "item": "Electrolit Electrolyte Beverage Blue Raspberry",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "887725001327",
+      "item": "Electrolit Zero Fruit Punch Splash 887725001327",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001396",
+      "item": "Electrolit Electrolyte Beverage 887725001396",
+      "status": "BAD_PARSE",
+      "raw": "12ct"
+    },
+    {
+      "gtin": "887725001402",
+      "item": "Electrolit Strawberry-Kiwi Electrolyte Drink Mix",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001419",
+      "item": "Electrolit Powder - Grape",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "887725001426",
+      "item": "Electrolit Electrolyte Drink Mix Fruit Punch",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001488",
+      "item": "Electrolit Grape",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001495",
+      "item": "Electrolit Electrolyte Beverage 887725001495",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001525",
+      "item": "Electrolit Fruit Punch",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001532",
+      "item": "Electrolit 887725001532",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001563",
+      "item": "Electrolit Blue Raspberry 887725001563",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725001822",
+      "item": "Electrolit Strawberry Kiwi Mix",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "887725001846",
+      "item": "Electrolit 887725001846",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "887725001877",
+      "item": "Electrolit Lemon Lime Electrolyte Drink Mix",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725002065",
+      "item": "Electrolit Strawberry Kiwi Electrolyte Beverage",
+      "status": "BAD_PARSE",
+      "raw": "15"
+    },
+    {
+      "gtin": "887725002102",
+      "item": "Electrolit Zero",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "887725002416",
+      "item": "Electrolit Electrolyte Drink, Cherry Ice",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "887725002522",
+      "item": "Electrolit Cherry Ice",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "92018723",
+      "item": "Jumex Mango Nectar 92018723",
+      "status": "NOT_FOUND"
+    },
+    {
+      "gtin": "9836654056565",
+      "item": "Jarritos Raspados Ice Bars",
+      "status": "NOT_FOUND",
+      "error": "HTTP 200"
+    },
+    {
+      "gtin": "99668877",
+      "item": "Electrolit Electrolyte Beverage 99668877",
+      "status": "NOT_FOUND"
+    }
+  ]
+}

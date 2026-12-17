@@ -1,0 +1,64 @@
+{
+  "junk_barcodes": {
+    "deleted": [
+      "1787419288567",
+      "1787419318712",
+      "888419318712",
+      "888419376186",
+      "888419288567",
+      "107508946",
+      "814285000111"
+    ],
+    "remaining": 0,
+    "note": "Go-UPC demo rows, the 9-digit 107508946 stub (including an invoice_print Coca-Cola reuse), and the ethnic-moat Jarritos test UPC are gone. Printed barcodes inside product names are kept when the invoice prints them."
+  },
+  "seed_gtins": {
+    "fixed_with_published_codes": [
+      { "old": "021000658805", "new": "021000658800", "name": "Kraft Easy Mac Cups 4pk", "via": "GS1 check digit + Go-UPC" },
+      { "old": "029000016557", "new": "029000016552", "name": "Planters Salted Peanuts", "via": "GS1 check digit + Go-UPC" },
+      { "old": "034000126203", "new": "034000126200", "name": "Kit Kat Bar", "via": "GS1 check digit + Go-UPC" },
+      { "old": "070852010077", "new": "070852010076", "name": "Takis Fuego", "via": "GS1 check digit + catalog prefix" },
+      { "old": "072878122505", "new": "072878122504", "name": "Jumex Mango Nectar 11.3oz", "via": "GS1 check digit; 16.9oz invoices must not pin this can" },
+      { "old": "012546673695", "new": "028200136800", "name": "Marlboro Red Box", "via": "Go-UPC published tobacco GTIN" },
+      { "old": "026100008640", "new": "026100005752", "name": "Newport Menthol Box", "via": "Go-UPC published tobacco GTIN" },
+      { "old": "070847811461", "new": "611269991000", "name": "Red Bull Energy Drink 8.4oz", "via": "Go-UPC published GTIN" }
+    ],
+    "unresolved_invalid_seeds": 46,
+    "note": "Go-UPC is barcode-only and returned 404 or a different product for the remaining typed seed codes, including Skittles 010700590806 (022000005255 and 022000003961 also 404). Those rows stay source=seed with validation_status=rejected. Check digits were not invented. 49000006346 (Coke 12oz stub) was not merged into 20oz 049000006346."
+  },
+  "vapes_category": {
+    "regions": ["Mexico", "USA"],
+    "required_fields": ["nicotine_strength_mg", "device_type", "flavor", "pack_size"],
+    "suppliers": [
+      "Juul", "Elf Bar", "Lost Mary", "Geek Bar", "Breeze", "Hyde", "Flum", "Vuse",
+      "Vozol", "SMOK", "Suorin", "Vaporesso", "Innokin", "Aspire", "Geekvape",
+      "NJOY", "Funky Republic", "IVG", "88 Vape", "Hayati", "Relx"
+    ],
+    "size_conversions": "5000 puffs ≈ 13ml (BC5000 family, 15% tolerance); 5% nicotine = 50 mg/ml; 3mg = 0.3%; 5mg = 0.5%",
+    "aliases": "elfbar/elf bar, lostmary, geekbar, cool mint↔mint, strawbery↔strawberry, virginia tobacco↔tobacco"
+  },
+  "vape_gtins": {
+    "catalog_total_after_cleanup": 1964,
+    "valid_gtin": 1964,
+    "with_nicotine": 892,
+    "with_device": 1475,
+    "distinct_brands": 189,
+    "by_source": {
+      "ncdor": 674,
+      "wisconsin_dor": 599,
+      "louisiana_atc": 548,
+      "open_food_facts": 112,
+      "open_products_facts": 19,
+      "go_upc": 12
+    },
+    "target_requested": 5000,
+    "note": "Go-UPC name search returns HTTP 400 Invalid Value. Manufacturer homepages publish no JSON-LD GTINs. Extra barcodes came from NCDOR, Wisconsin DOR, and Louisiana ATC certified vapor directories (valid GS1 check digits only). Grocery false positives stay demoted. GTINs were not invented."
+  },
+  "regression": {
+    "mexico_central_floor_pct": 82.7,
+    "vape_invoice_10_floor_pct": 90,
+    "vape_invoice_50_floor_pct": 95,
+    "vape_invoice_10": { "matched": 10, "total": 10, "rate_pct": 100 },
+    "vape_invoice_50": { "matched": 49, "total": 50, "rate_pct": 98 }
+  }
+}

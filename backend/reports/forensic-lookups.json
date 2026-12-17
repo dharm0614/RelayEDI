@@ -1,0 +1,506 @@
+{
+  "codeHits": [
+    {
+      "off": {
+        "code": "7501013100990",
+        "name": "Coconut Pineapple Nectar",
+        "brands": "Jumex",
+        "quantity": null,
+        "product_quantity": null,
+        "unit": null
+      },
+      "goupc": {
+        "code": "7501013100990",
+        "http": 200,
+        "name": "Jumex Lata Botella Piña Coco 500ml",
+        "brand": "Jumex",
+        "specs": [
+          [
+            "Countries",
+            "France"
+          ]
+        ],
+        "description": "No description found."
+      }
+    },
+    {
+      "off": {
+        "code": "7501013107340",
+        "name": "Piña Coco",
+        "brands": "Jumex",
+        "quantity": null,
+        "product_quantity": null,
+        "unit": null
+      },
+      "goupc": {
+        "code": "7501013107340",
+        "http": 200,
+        "name": "Jumex Néctar De Coco Piña Lata, 460 Ml",
+        "brand": "Jumex",
+        "specs": [],
+        "description": "Deliciosa bebida elaborada a base de néctar sabor piña-coco. Mantén tus días llenos de sabor con Jumex en compañía de los que amas. Tómalo bien frío."
+      }
+    },
+    {
+      "off": {
+        "code": "33268354",
+        "name": "Jumex strawberry-banana nectar",
+        "brands": "Jumex",
+        "quantity": null,
+        "product_quantity": null,
+        "unit": null
+      },
+      "goupc": {
+        "code": "33268354",
+        "http": 404,
+        "name": null,
+        "brand": null,
+        "specs": null,
+        "description": ""
+      }
+    },
+    {
+      "off": {
+        "code": "076406668205",
+        "name": "Strawberry-Banana Nectar from concentrate",
+        "brands": "Jumex",
+        "quantity": "16 fl oz (1 pt) (473 mL)",
+        "product_quantity": 473.176,
+        "unit": "ml"
+      },
+      "goupc": {
+        "code": "076406668205",
+        "http": 200,
+        "name": "Jumex Strawberry Banana Nectar",
+        "brand": "Jumex",
+        "specs": [
+          [
+            "Department",
+            "Beverages"
+          ],
+          [
+            "Allergens",
+            "Free From Wheat And Their Derivatives,crustaceans And Their Derivates,eggs And Their Derivates,fish And Their Derivates,soybean And Its Derivatives,milk And Its Derivates,tree Nuts And Their Derivatives,peanuts And Their Derivates."
+          ],
+          [
+            "Category",
+            "Strawberry"
+          ],
+          [
+            "Length",
+            "11.0 In"
+          ],
+          [
+            "Width",
+            "8.1 In"
+          ],
+          [
+            "Non-GMO",
+            "No"
+          ],
+          [
+            "Gluten-Free",
+            "No"
+          ],
+          [
+            "Commodity",
+            "Juice"
+          ],
+          [
+            "Height",
+            "7.1 In"
+          ],
+          [
+            "Kosher",
+            "No"
+          ],
+          [
+            "Organic",
+            "No"
+          ],
+          [
+            "Low-Fat",
+            "No"
+          ],
+          [
+            "Fat-Free",
+            "No"
+          ]
+        ],
+        "description": "Jumex has been one of Mexico's most beloved brands of juices and nectars for more than 60 years. Try one yourself and you'll see why. They use the freshest, highest quality fruits grown in Mexico, wit"
+      }
+    },
+    {
+      "off": {
+        "code": "076406023103",
+        "name": "Strawberry and banana nectar",
+        "brands": "Comercializadora Eloro  S.A., Jumex, Jumex - Vilore Foods Company",
+        "quantity": "11.3 fl oz (335 mL)",
+        "product_quantity": 334.18055,
+        "unit": "ml"
+      },
+      "goupc": {
+        "code": "076406023103",
+        "http": 200,
+        "name": "Jumex Strawberry Banana Nectar From Concentrate 11.3 Fl Oz",
+        "brand": "Jumex",
+        "specs": [
+          [
+            "Case Volume",
+            "19.80"
+          ],
+          [
+            "Codigo",
+            "23103"
+          ],
+          [
+            "Weight",
+            "24 Lbs"
+          ],
+          [
+            "Quantity per Case",
+            "24"
+          ],
+          [
+            "Quantity per Pack",
+            "24"
+          ]
+        ],
+        "description": "Enjoy the flavorful and refreshing taste of truly irresistible strawberries and bananas. Fruitful, flavorsome and refreshingPerfect for smoothies and mixed drinksRich in vitamin C."
+      }
+    },
+    {
+      "off": {
+        "code": "896650001692",
+        "status": 0,
+        "http": 404
+      },
+      "goupc": {
+        "code": "896650001692",
+        "http": 200,
+        "name": "Aloevine Aloe Vera Juice 500ml 20ct",
+        "brand": "Aloevine",
+        "specs": [
+          [
+            "Number of Items",
+            "20"
+          ],
+          [
+            "Units",
+            "338 Fluid Ounces"
+          ],
+          [
+            "Specialty",
+            "Shelf Stable"
+          ],
+          [
+            "Product Dimensions",
+            "12.5 X 9.5 X 8.5 Inches; 24.9 Pounds"
+          ],
+          [
+            "Unit Count",
+            "338 Fluid Ounces"
+          ],
+          [
+            "Manufacturer",
+            "Aloevine"
+          ],
+          [
+            "ASIN",
+            "B07m8jfj2x"
+          ],
+          [
+            "Flavor",
+            "Strawberry"
+          ]
+        ],
+        "description": "Aloevine is a ready to drink delicious, refreshing alternative to sodas and artificial juices. Crafted with 8% fresh Aloe Vera gel pulp and natural and/or artificial fruity flavors, Aloe Vera contains"
+      }
+    },
+    {
+      "off": {
+        "code": "896650001777",
+        "status": 0,
+        "http": 404
+      },
+      "goupc": {
+        "code": "896650001777",
+        "http": 200,
+        "name": "Aloevine Aloe Vera Juice 500ml 20ct",
+        "brand": "Aloevine",
+        "specs": [
+          [
+            "Size",
+            "16.9 Fl Oz (Pack Of 20)"
+          ],
+          [
+            "Manufacturer",
+            "Aloevine"
+          ]
+        ],
+        "description": "Aloevine is a ready to drink delicious, refreshing alternative to sodas and artificial juices. Crafted with 8 fresh Aloe Vera gel pulp and natural and/or artificial fruity flavors, Aloe Vera contains "
+      }
+    },
+    {
+      "off": {
+        "code": "896650001814",
+        "status": 0,
+        "http": 404
+      },
+      "goupc": {
+        "code": "896650001814",
+        "http": 200,
+        "name": "Aloevine Aloe Vera Juice 500ml 20ct",
+        "brand": "Aloevine",
+        "specs": [
+          [
+            "Country of Registration",
+            "United States"
+          ]
+        ],
+        "description": "ALOEVINE It’s a fantastic refreshing juice drink is the leading aloe vera drink brand in New York City with 8% fresh aloe gel pulp made in South Korea."
+      }
+    },
+    {
+      "off": {
+        "code": "896650001487",
+        "name": "Aloe vine Mango",
+        "brands": "Jj Martin Group  Llc",
+        "quantity": null,
+        "product_quantity": null,
+        "unit": null
+      },
+      "goupc": {
+        "code": "896650001487",
+        "http": 200,
+        "name": "Aloevine Aloe Vera Drink, Refreshing, Mango",
+        "brand": "Aloevine",
+        "specs": [
+          [
+            "Length, IN",
+            "2.39"
+          ],
+          [
+            "Height, IN",
+            "8.2"
+          ],
+          [
+            "Marketing Description",
+            "Aloevine® Mango Aloe Vera Drink. Ready To Drink. Real Aloe Pulp. No Preservatives. Changing Of Color And Settling Of Pulp Is Natural."
+          ],
+          [
+            "Package Type",
+            "Bottle"
+          ],
+          [
+            "Package Size, FL OZ",
+            "16.9"
+          ],
+          [
+            "Net Weight, FL OZ",
+            "16.9"
+          ],
+          [
+            "Directions",
+            "Refrigerate After Opening. Shake Well Before Drinking."
+          ],
+          [
+            "Weight, LB",
+            "1.245"
+          ],
+          [
+            "Width, IN",
+            "2.39"
+          ],
+          [
+            "Ecommerce Description",
+            "Aloevine® Aloe Vera Drink Mango. Ready To Drink. Changing Of Color And Settling Of Pulp Is Natural. Made With Real Aloe Pulp. There Are No Preservatives."
+          ],
+          [
+            "Other Description",
+            "Please Recycle. Www.aloevine.com."
+          ],
+          [
+            "Country Of Origin",
+            "Usa"
+          ],
+          [
+            "Temperature Indicator",
+            "Shelf Stable"
+          ]
+        ],
+        "description": "Aloevine is a ready to drink delicious, refreshing alternative to sodas and artificial juices. Crafted with 8% fresh Aloe Vera gel pulp and natural and/or artificial fruity flavors, Aloe Vera contains"
+      }
+    },
+    {
+      "off": {
+        "code": "090478210445",
+        "status": 0,
+        "http": 404
+      },
+      "goupc": {
+        "code": "090478210445",
+        "http": 200,
+        "name": "Jarritos Mandarin Soda",
+        "brand": "Jarritos",
+        "specs": [],
+        "description": "Experience a burst of citrus sunshine that instantly elevates your mood and refreshes your palate. We take pride in offering the most iconic Beverages to power your busy afternoon with a crisp and swe"
+      }
+    },
+    {
+      "off": {
+        "code": "090478321004",
+        "name": "Senorial sangria",
+        "brands": "Jarritos  Inc.",
+        "quantity": null,
+        "product_quantity": null,
+        "unit": null
+      },
+      "goupc": {
+        "code": "090478321004",
+        "http": 200,
+        "name": "Senorial Sangria Carbonated Beverage - 11.1 Fl Oz Glass Bottle",
+        "brand": "Senorial",
+        "specs": [
+          [
+            "Case Volume",
+            "32.32"
+          ],
+          [
+            "Codigo",
+            "15931"
+          ],
+          [
+            "Weight",
+            "24 Lbs"
+          ],
+          [
+            "Quantity per Case",
+            "24"
+          ],
+          [
+            "Quantity per Pack",
+            "24"
+          ],
+          [
+            "Quantity per Pall",
+            "60"
+          ]
+        ],
+        "description": "Sangria Senorial is a delicious and iconic Mexican brand of non-alcoholic Sangria flavored soda. Originality and uniqueness are what we stand for and we make sure to celebrate that in you. Welcome to "
+      }
+    }
+  ],
+  "searches": [
+    {
+      "q": "Jumex strawberry banana 16.9 oz UPC",
+      "http": 200,
+      "codes": [
+        "076406668205",
+        "76406668205",
+        "0007640666820",
+        "20655273948",
+        "20131555864",
+        "960215460"
+      ],
+      "excerpt": " Jumex strawberry banana 16.9 oz UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New"
+    },
+    {
+      "q": "Jumex fresa banana 500ml codigo de barras",
+      "http": 200,
+      "codes": [],
+      "excerpt": " Jumex fresa banana 500ml codigo de barras at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlan"
+    },
+    {
+      "q": "Jarritos 16 oz mandarin UPC barcode",
+      "http": 200,
+      "codes": [
+        "090478415017",
+        "090478415031",
+        "90478210445",
+        "090478210445",
+        "090478410012",
+        "90478410012",
+        "0009047841501"
+      ],
+      "excerpt": " Jarritos 16 oz mandarin UPC barcode at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New"
+    },
+    {
+      "q": "Sangria Senorial 16 oz UPC",
+      "http": 200,
+      "codes": [
+        "009047832100",
+        "9047832100",
+        "086154151317",
+        "86154151317",
+        "090478321004",
+        "90478321004",
+        "090478321202",
+        "90478006994",
+        "09047800699",
+        "0009047832120",
+        "0009047832100",
+        "13736973565"
+      ],
+      "excerpt": " Sangria Senorial 16 oz UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand "
+    },
+    {
+      "q": "Penafiel naranja 600ml UPC",
+      "http": 200,
+      "codes": [
+        "7501073831551",
+        "0007800020027",
+        "078000200270",
+        "7501073839854",
+        "0007800020024",
+        "7501073831902"
+      ],
+      "excerpt": " Penafiel naranja 600ml UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand "
+    },
+    {
+      "q": "Penafiel mangada 600ml codigo",
+      "http": 200,
+      "codes": [
+        "7501073842670"
+      ],
+      "excerpt": " Penafiel mangada 600ml codigo at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zeala"
+    },
+    {
+      "q": "AMP 365 500ml limon UPC",
+      "http": 200,
+      "codes": [
+        "22080807"
+      ],
+      "excerpt": " AMP 365 500ml limon UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Nor"
+    },
+    {
+      "q": "Aloevine pineapple 500ml UPC 896650",
+      "http": 202,
+      "codes": [
+        "1787703496"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    },
+    {
+      "q": "Zambos picositos 155g UPC",
+      "http": 200,
+      "codes": [
+        "750894610259",
+        "750894613458",
+        "960489582",
+        "750894610549",
+        "00750894610549",
+        "0075089461025"
+      ],
+      "excerpt": " Zambos picositos 155g UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand N"
+    },
+    {
+      "q": "Bubbaloo mora azul codigo de barras",
+      "http": 202,
+      "codes": [
+        "1787703497"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    }
+  ]
+}

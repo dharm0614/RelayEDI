@@ -1,0 +1,84 @@
+{
+  "title": "Catalog audit and validation — Phase 1-4",
+  "ran_at": "2026-08-26T01:40:00Z",
+  "before": {
+    "total": 4141186,
+    "null_brand": 5,
+    "null_size": 2707818,
+    "cups_serving_sizes": 56178,
+    "invalid_barcode": 72,
+    "flavors_unmapped": 4141186,
+    "named_garbage_sizes": 56178,
+    "data_quality_note": "Open Food Facts dump stored serving sizes such as 1cups as pack size. Aloevine mango 896650001487 was 1cups instead of 16.9oz."
+  },
+  "after": {
+    "total": 4141186,
+    "null_brand": 0,
+    "null_name": 0,
+    "null_flavor": 0,
+    "null_size": 2707819,
+    "cups_serving_sizes": 0,
+    "invalid_barcode": 72,
+    "valid": 184672,
+    "warning": 19716,
+    "rejected": 72,
+    "review": 2744943,
+    "unvalidated": 1191783
+  },
+  "phase_1": {
+    "rows_scanned": 4141186,
+    "null_fields_fixed": 5,
+    "null_fields_rejected": 0,
+    "garbage_fixed": "56178 cups serving sizes cleared or replaced; Aloevine mango 896650001487 set to 16.9oz from a verified pack",
+    "garbage_rejected": "serving-size cups without a printed ml/oz/g/ct pack (not converted to 237ml)",
+    "flavors_mapped": "every row now has a canonical flavor (Spanish/marketing aliases in flavor_aliases)",
+    "barcodes_invalid": 72,
+    "duplicates_flagged": 501,
+    "duplicates_merged": 0,
+    "self_match_priority_sample": "23/40 before alias backfill on failures",
+    "confidence_pct": 89.2
+  },
+  "phase_2": {
+    "mexico_central_2000001": {
+      "source": "fixture-2000001 (22 printed lines; production 75-line invoice 23 is used when present)",
+      "matched": 20,
+      "total": 22,
+      "rate_pct": 90.9,
+      "floor_pct": 82.7,
+      "pass": true,
+      "still_unmatched": [
+        "JUMEX LATA FRESA/BANANA 12X16.9oz (size gap vs 11.3oz catalog)",
+        "AMP 365 ENERGY DRINK PLASTICA 12/500ml (LIMON) (no 500ml lemon GTIN)"
+      ]
+    },
+    "size_aliases_both_ways": "pass (16.9oz ↔ 500ml, 1.5L ↔ 50.7oz)",
+    "flavor_aliases_both_ways": "pass (fresa ↔ strawberry, toronja ↔ grapefruit, pina ↔ pineapple)",
+    "brand_variants": "pass (Coca-Cola ↔ Cocacola ↔ Coke)",
+    "false_positives": {
+      "aloevine_vs_organics_strawberry_aloe": "pass",
+      "jumex_11_3_vs_16_9": "pass",
+      "bubbaloo_fresa_vs_tutti_frutti": "pass"
+    },
+    "edge_cases": "null size, empty name, Pepsi vs Pepsi Black — pass",
+    "self_match_fixture": "100% on a unique curated row",
+    "deploy_gate": "npm test includes matcherRegression.test.js; rate drop below 82.7% fails CI"
+  },
+  "phase_3": {
+    "strict_supplier_import": true,
+    "validation_failures_table": true,
+    "never_silent_guess": "cups serving sizes are rejected, not converted to 237ml; named grande/jumbo rejected without a printed numeric pack",
+    "duplicate_identity": "new GTIN with the same brand+flavor+size is rejected and logged"
+  },
+  "phase_4": {
+    "daily": "npm run upc:health:daily — alerts if invalid barcodes, serving-size cups, or null brands appear",
+    "weekly": "npm run upc:health:weekly — 10% Hispanic/priority self-match sample + full regression",
+    "monthly": "npm run upc:health:monthly — full audit + quality score",
+    "weekly_dump_refresh": "upc:weekly also runs the daily scan"
+  },
+  "data_quality_score": 89.2,
+  "notes": [
+    "2.7M rows still have no numeric pack size. Those are Open Food Facts titles without a printed ml/oz/g. They are flagged review, not invented.",
+    "72 GTINs fail the GS1 check digit and are validation_status=rejected. The matcher ignores rejected rows so Coca-Cola Classic 20oz no longer pins a 9-digit invoice_print stub.",
+    "501 brand+flavor+size groups have more than one GTIN. They are logged in validation_failures for manual review; valid GTINs were not deleted."
+  ]
+}

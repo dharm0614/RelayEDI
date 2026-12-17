@@ -1,0 +1,16 @@
+{
+  "name": "invoice-ocr-tool",
+  "private": true,
+  "description": "Convenience-store invoice OCR. Railway starts backend/server.js from this repo root.",
+  "scripts": {
+    "start": "node backend/server.js",
+    "postinstall": "npm ci --prefix backend --omit=dev",
+    "build": "npm ci --prefix frontend --include=dev && npm run build --prefix frontend",
+    "dev": "npm run dev --prefix backend & npm run dev --prefix frontend; wait",
+    "setup": "npm install --prefix backend && npm install --prefix frontend && npm run db:setup --prefix backend",
+    "test": "npm test --prefix backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

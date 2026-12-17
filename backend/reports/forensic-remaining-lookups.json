@@ -1,0 +1,518 @@
+{
+  "go": [
+    {
+      "code": "076406023103",
+      "http": 200,
+      "name": "Jumex Strawberry Banana Nectar From Concentrate 11.3 Fl Oz",
+      "brand": "Jumex",
+      "specs": [
+        [
+          "Case Volume",
+          "19.80"
+        ],
+        [
+          "Codigo",
+          "23103"
+        ],
+        [
+          "Weight",
+          "24 Lbs"
+        ],
+        [
+          "Quantity per Case",
+          "24"
+        ],
+        [
+          "Quantity per Pack",
+          "24"
+        ]
+      ],
+      "description": "Enjoy the flavorful and refreshing taste of truly irresistible strawberries and bananas. Fruitful, flavorsome and refreshingPerfect for smoothies and mixed drinksRich in vitamin C."
+    },
+    {
+      "code": "076406668205",
+      "http": 200,
+      "name": "Jumex Strawberry Banana Nectar",
+      "brand": "Jumex",
+      "specs": [
+        [
+          "Department",
+          "Beverages"
+        ],
+        [
+          "Allergens",
+          "Free From Wheat And Their Derivatives,crustaceans And Their Derivates,eggs And Their Derivates,fish And Their Derivates,soybean And Its Derivatives,milk And Its Derivates,tree Nuts And Their Derivatives,peanuts And Their Derivates."
+        ],
+        [
+          "Category",
+          "Strawberry"
+        ],
+        [
+          "Length",
+          "11.0 In"
+        ],
+        [
+          "Width",
+          "8.1 In"
+        ],
+        [
+          "Non-GMO",
+          "No"
+        ],
+        [
+          "Gluten-Free",
+          "No"
+        ],
+        [
+          "Commodity",
+          "Juice"
+        ],
+        [
+          "Height",
+          "7.1 In"
+        ],
+        [
+          "Kosher",
+          "No"
+        ],
+        [
+          "Organic",
+          "No"
+        ],
+        [
+          "Low-Fat",
+          "No"
+        ],
+        [
+          "Fat-Free",
+          "No"
+        ]
+      ],
+      "description": "Jumex has been one of Mexico's most beloved brands of juices and nectars for more than 60 years. Try one yourself and you'll see why. They use the freshest, highest quality fruits "
+    },
+    {
+      "code": "090478415017",
+      "http": 200,
+      "name": "Jarritos Soda, Mandarin",
+      "brand": "Jarritos",
+      "specs": [
+        [
+          "Weight",
+          "16.9 Ounces"
+        ],
+        [
+          "Unit Count",
+          "405.6 Ounce"
+        ],
+        [
+          "Package Weight",
+          "28.9 Pounds"
+        ],
+        [
+          "Flavor",
+          "Mandarin"
+        ]
+      ],
+      "description": "Jarritos was Mexico's first national soft drink in 1950 and is now the best selling Mexican soft drink in the U.S. Jarritos is the best complement to Mexican food because of its ni"
+    },
+    {
+      "code": "090478321004",
+      "http": 200,
+      "name": "Senorial Sangria Carbonated Beverage - 11.1 Fl Oz Glass Bottle",
+      "brand": "Senorial",
+      "specs": [
+        [
+          "Case Volume",
+          "32.32"
+        ],
+        [
+          "Codigo",
+          "15931"
+        ],
+        [
+          "Weight",
+          "24 Lbs"
+        ],
+        [
+          "Quantity per Case",
+          "24"
+        ],
+        [
+          "Quantity per Pack",
+          "24"
+        ],
+        [
+          "Quantity per Pall",
+          "60"
+        ]
+      ],
+      "description": "Sangria Senorial is a delicious and iconic Mexican brand of non-alcoholic Sangria flavored soda. Originality and uniqueness are what we stand for and we make sure to celebrate that"
+    },
+    {
+      "code": "090478210445",
+      "http": 200,
+      "name": "Jarritos Mandarin Soda",
+      "brand": "Jarritos",
+      "specs": [],
+      "description": "Experience a burst of citrus sunshine that instantly elevates your mood and refreshes your palate. We take pride in offering the most iconic Beverages to power your busy afternoon "
+    },
+    {
+      "code": "012000126345",
+      "http": 200,
+      "name": "AMP Energy Active Lemonade 16 Fluid Ounce Can",
+      "brand": "Amp",
+      "specs": [],
+      "description": "Be smart about managing your energy. A one-size fits all jolt of energy isn't what your body needs. AMP has a range of energy products to make sure the energy level matches the occ"
+    },
+    {
+      "code": "7501073831551",
+      "http": 404,
+      "name": null,
+      "brand": null,
+      "specs": null,
+      "description": ""
+    }
+  ],
+  "off": [
+    {
+      "q": "jumex strawberry banana 500",
+      "hits": []
+    },
+    {
+      "q": "amp 365 lemon 500",
+      "hits": []
+    },
+    {
+      "q": "jarritos 16oz",
+      "hits": []
+    },
+    {
+      "q": "sangria senorial 16",
+      "hits": []
+    },
+    {
+      "q": "sabritas rancheritos",
+      "hits": []
+    },
+    {
+      "q": "sabritas churrumais",
+      "hits": [
+        {
+          "code": "7500478016587",
+          "name": "Churrumais",
+          "brands": "Sabritas",
+          "quantity": null
+        },
+        {
+          "code": "7501011154865",
+          "name": "Paketaxo Botanero",
+          "brands": "Sabritas",
+          "quantity": "270 g"
+        },
+        {
+          "code": "7501011132191",
+          "name": "Churrumais",
+          "brands": "Sabritas",
+          "quantity": null
+        },
+        {
+          "code": "7500478005031",
+          "name": "Churrumais",
+          "brands": "Sabritas",
+          "quantity": null
+        },
+        {
+          "code": "7500478031047",
+          "name": "karate con churrumais",
+          "brands": "sabritas",
+          "quantity": "90g"
+        },
+        {
+          "code": "7500478042296",
+          "name": "churrumais flaming hot",
+          "brands": "sabritas",
+          "quantity": null
+        },
+        {
+          "code": "7500478026784",
+          "name": "Churrumais",
+          "brands": "Sabritas",
+          "quantity": null
+        },
+        {
+          "code": "7500478034376",
+          "name": "Churrumais",
+          "brands": "Sabritas",
+          "quantity": null
+        }
+      ]
+    },
+    {
+      "q": "diana alboroto",
+      "hits": [
+        {
+          "code": "0748757000378",
+          "name": "Alboroto",
+          "brands": "DIANA",
+          "quantity": "185g"
+        },
+        {
+          "code": "74874446",
+          "name": "Alboroto",
+          "brands": "Diana",
+          "quantity": null
+        },
+        {
+          "code": "0748757005496",
+          "name": "Alboroto",
+          "brands": "Diana",
+          "quantity": null
+        }
+      ]
+    },
+    {
+      "q": "diana nacho jalapeno",
+      "hits": []
+    },
+    {
+      "q": "manzelazo cacahuate",
+      "hits": []
+    },
+    {
+      "q": "bubbaloo mora azul",
+      "hits": [
+        {
+          "code": "7622201770570",
+          "name": "Bubbaloo mora azul",
+          "brands": "Mondelez",
+          "quantity": null
+        }
+      ]
+    },
+    {
+      "q": "bubbaloo platano",
+      "hits": []
+    },
+    {
+      "q": "bubbaloo pina",
+      "hits": []
+    }
+  ],
+  "web": [
+    {
+      "q": "Jumex strawberry banana 16.9 oz UPC barcode",
+      "http": 200,
+      "codes": [
+        "076406668205",
+        "76406668205",
+        "0007640666820",
+        "888903060228",
+        "076406023103",
+        "76406023103",
+        "20655273948"
+      ],
+      "excerpt": " Jumex strawberry banana 16.9 oz UPC barcode at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Ara"
+    },
+    {
+      "q": "Jumex fresa banana 500ml codigo de barras",
+      "http": 200,
+      "codes": [],
+      "excerpt": " Jumex fresa banana 500ml codigo de barras at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabi"
+    },
+    {
+      "q": "Jumex nectar fresa banana lata 500ml GTIN",
+      "http": 200,
+      "codes": [
+        "076406668205",
+        "76406668205",
+        "10309076"
+      ],
+      "excerpt": " Jumex nectar fresa banana lata 500ml GTIN at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabi"
+    },
+    {
+      "q": "AMP 365 500ml limon UPC barcode",
+      "http": 200,
+      "codes": [
+        "069000030301"
+      ],
+      "excerpt": " AMP 365 500ml limon UPC barcode at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singapor"
+    },
+    {
+      "q": "AMP 365 energy drink plastic 500ml lemon GTIN",
+      "http": 200,
+      "codes": [
+        "22080807",
+        "012000016431",
+        "24949310",
+        "069000030301",
+        "257405737936",
+        "012000126345",
+        "12000126345",
+        "0850040427264",
+        "00850040427264"
+      ],
+      "excerpt": " AMP 365 energy drink plastic 500ml lemon GTIN at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi A"
+    },
+    {
+      "q": "Jarritos mineral water 16 oz UPC",
+      "http": 200,
+      "codes": [
+        "0009047841551",
+        "856652006019",
+        "834927009149",
+        "46791816"
+      ],
+      "excerpt": " Jarritos mineral water 16 oz UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singapo"
+    },
+    {
+      "q": "Jarritos fruit punch 16 oz barcode",
+      "http": 200,
+      "codes": [
+        "090478212135",
+        "90478006956",
+        "090478006956",
+        "90478410036",
+        "00090478216232"
+      ],
+      "excerpt": " Jarritos fruit punch 16 oz barcode at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singa"
+    },
+    {
+      "q": "Jarritos tamarindo 16 oz UPC",
+      "http": 202,
+      "codes": [
+        "1787704117"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    },
+    {
+      "q": "Sangria Senorial 16 oz UPC barcode",
+      "http": 200,
+      "codes": [
+        "086154151317",
+        "86154151317",
+        "009047832100",
+        "9047832100",
+        "090478321103",
+        "090478321004",
+        "90478321004",
+        "090478321301",
+        "090478321202",
+        "90478006994",
+        "09047800699",
+        "0009047832120"
+      ],
+      "excerpt": " Sangria Senorial 16 oz UPC barcode at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singa"
+    },
+    {
+      "q": "Jarritos mandarin 16 oz UPC",
+      "http": 202,
+      "codes": [
+        "1787704117"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    },
+    {
+      "q": "Jarritos toronja 16 oz barcode",
+      "http": 200,
+      "codes": [
+        "090478331102",
+        "090478415024",
+        "090478410067",
+        "090478230672",
+        "090478216263",
+        "90478216263",
+        "090478415017",
+        "26067112"
+      ],
+      "excerpt": " Jarritos toronja 16 oz barcode at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singapore"
+    },
+    {
+      "q": "Jarritos limon 16 oz UPC",
+      "http": 202,
+      "codes": [
+        "1787704118"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    },
+    {
+      "q": "Sabritas Rancheritos grande UPC",
+      "http": 200,
+      "codes": [
+        "7501011114517",
+        "192926851",
+        "28400770613",
+        "028400770613",
+        "028400019705",
+        "28400019705",
+        "102597038",
+        "0002840001970"
+      ],
+      "excerpt": " Sabritas Rancheritos grande UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singapor"
+    },
+    {
+      "q": "Sabritas Churrumais grande codigo de barras",
+      "http": 202,
+      "codes": [
+        "1787704119"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    },
+    {
+      "q": "Diana Alboroto 5.18 oz UPC",
+      "http": 200,
+      "codes": [
+        "748757000378",
+        "688474668188",
+        "740223767556"
+      ],
+      "excerpt": " Diana Alboroto 5.18 oz UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singapore Slo"
+    },
+    {
+      "q": "Diana Nacho Jalapeno 3.84 oz barcode",
+      "http": 202,
+      "codes": [
+        "1787704120"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    },
+    {
+      "q": "Manzelazo cacahuate japones 148g UPC",
+      "http": 200,
+      "codes": [
+        "856905003239",
+        "0856905003239",
+        "856905003314",
+        "166865777707",
+        "363601063203"
+      ],
+      "excerpt": " Manzelazo cacahuate japones 148g UPC at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Sin"
+    },
+    {
+      "q": "Bubbaloo mora azul codigo de barras",
+      "http": 202,
+      "codes": [
+        "1787704120"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    },
+    {
+      "q": "Bubbaloo platano UPC Adams",
+      "http": 200,
+      "codes": [
+        "37344054",
+        "7622201692803",
+        "15270913620",
+        "155259445527"
+      ],
+      "excerpt": " Bubbaloo platano UPC Adams at DuckDuckGo All Regions Argentina Australia Austria Belgium (fr) Belgium (nl) Brazil Bulgaria Canada (en) Canada (fr) Catalonia Chile China Colombia Croatia Czech Republic Denmark Estonia Finland France Germany Greece Hong Kong Hungary Iceland India (en) Indonesia (en) Ireland Israel (en) Italy Japan Korea Latvia Lithuania Malaysia (en) Mexico Netherlands New Zealand Norway Pakistan (en) Peru Philippines (en) Poland Portugal Romania Russia Saudi Arabia Singapore Slo"
+    },
+    {
+      "q": "Bubbaloo pik pina codigo de barras",
+      "http": 202,
+      "codes": [
+        "1787704121"
+      ],
+      "excerpt": " --> DuckDuckGo DuckDuckGo Unfortunately, bots use DuckDuckGo too. Please complete the following challenge to confirm this search was made by a human. Select all squares containing a duck: Submit Images not loading? Please email the following code to: error-lite@example.com Code: 1aef here . //--> "
+    }
+  ]
+}

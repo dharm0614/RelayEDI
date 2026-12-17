@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-08-24T18:43:47.801Z",
+  "scanned": 215,
+  "filled": 4,
+  "still_missing": 241,
+  "still_missing_empty_size_and_pack": 211,
+  "by_source": {
+    "go_upc": 4
+  },
+  "skipped": {
+    "google_shopping": "Not scraped. A page regex can pin the wrong pack size (16.9oz vs 11.3oz).",
+    "invoice_learning": "Refused. A GTIN is one SKU; inserting the same barcode at a second size would invent a false pack.",
+    "manufacturer_html": "Fetched home pages only. No GTIN on those pages, so sizes were not copied onto catalog rows."
+  },
+  "probes": {
+    "barcode_lookup": {
+      "source": "barcode_lookup",
+      "note": "skipped in Go-UPC-only pass"
+    },
+    "mercado_libre": {
+      "note": "skipped in Go-UPC-only pass"
+    },
+    "manufacturers": [],
+    "go_upc_calls": 215,
+    "vision_calls": 0
+  },
+  "examples": [
+    {
+      "upc": "018804059308",
+      "item_name": "Jarritos Spicy Pops",
+      "size": "8oz",
+      "source": "go_upc",
+      "looked_up_name": "Canel's Jarritos Spicy Pops - 19Pcs"
+    },
+    {
+      "upc": "076406023189",
+      "item_name": "Jumex sparkling soda Mango",
+      "size": "12oz",
+      "source": "go_upc",
+      "looked_up_name": "Jumex Mango Sparkling Soda"
+    },
+    {
+      "upc": "887725001006",
+      "item_name": "Electrolit Naranja/orange Mandarina/mandarin",
+      "size": "625ml",
+      "source": "go_upc",
+      "looked_up_name": "Electrolit Tangerine-Orange Electrolyte Drink, 625 Ml"
+    },
+    {
+      "upc": "887725001297",
+      "item_name": "Electrolit ZERO Strawberry Banana",
+      "size": "21oz",
+      "source": "go_upc",
+      "looked_up_name": "Electrolit Zero Sugar Strawberry Banana Electrolyte Beverage"
+    }
+  ],
+  "still_missing_examples": [
+    {
+      "upc": "048107170905",
+      "brand": "AMP",
+      "item_name": "AMP protein"
+    },
+    {
+      "upc": "012000043048",
+      "brand": "AMP ENERGY",
+      "item_name": "AMP ENERGY ENERGY DRINKS"
+    },
+    {
+      "upc": "896650001623",
+      "brand": "Aloevine",
+      "item_name": "Aloevine ALOE FLAVORED REFRESHING ALOE VERA DRINK, ALOE"
+    },
+    {
+      "upc": "7421601106206",
+      "brand": "Amp",
+      "item_name": "Amp 7421601106206"
+    },
+    {
+      "upc": "7436005000135",
+      "brand": "Amp",
+      "item_name": "Amp grande"
+    },
+    {
+      "upc": "012000142178",
+      "brand": "Amp",
+      "item_name": "Amp, flavored energy drink, strawberry limeade"
+    },
+    {
+      "upc": "040594615624",
+      "brand": "Boing",
+      "item_name": "Boing 040594615624"
+    },
+    {
+      "upc": "8000735005556",
+      "brand": "Boing",
+      "item_name": "Boing 8000735005556"
+    },
+    {
+      "upc": "8001205519108",
+      "brand": "Boing",
+      "item_name": "Boing 8001205519108"
+    },
+    {
+      "upc": "8000735006096",
+      "brand": "Boing",
+      "item_name": "Boing caramelle"
+    },
+    {
+      "upc": "7501039400470",
+      "brand": "Boing!",
+      "item_name": "Boing! Bebida con 12% de pulpa de guayaba"
+    },
+    {
+      "upc": "021136616507",
+      "brand": "Cia. Topo Chico  S.A.",
+      "item_name": "Cia. Topo Chico S.A. TOPO SABORES, SODA, TAMARIND, TAMARIND"
+    },
+    {
+      "upc": "021136015508",
+      "brand": "Cia. Topo Chico  S.A.",
+      "item_name": "Cia. Topo Chico S.A. Tope Sabores, Orange Soda, Orange"
+    },
+    {
+      "upc": "021136014501",
+      "brand": "Cia. Topo Chico  S.A.",
+      "item_name": "Cia. Topo Chico S.A. Topo sabores, artificially flavored soda, peach, peach"
+    },
+    {
+      "upc": "021136019506",
+      "brand": "Cia. Topo Chico  S.A.",
+      "item_name": "Cia. Topo Chico S.A. Topo sabores, artificially flavored soda, pineapple, pineapple"
+    },
+    {
+      "upc": "021136013504",
+      "brand": "Cia. Topo Chico  S.A.",
+      "item_name": "Cia. Topo Chico S.A. Topo sabores, flavored soda, strawberry, strawberry"
+    },
+    {
+      "upc": "745853401030",
+      "brand": "ELECTROLITOS",
+      "item_name": "ELECTROLITOS PRELOA"
+    },
+    {
+      "upc": "887725001532",
+      "brand": "Electrolit",
+      "item_name": "Electrolit 887725001532"
+    },
+    {
+      "upc": "887725001846",
+      "brand": "Electrolit",
+      "item_name": "Electrolit 887725001846"
+    },
+    {
+      "upc": "887725001563",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Blue Raspberry 887725001563"
+    },
+    {
+      "upc": "887725002522",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Cherry Ice"
+    },
+    {
+      "upc": "821125001815",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Electrolyte Beverage 821125001815"
+    },
+    {
+      "upc": "887725001396",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Electrolyte Beverage 887725001396"
+    },
+    {
+      "upc": "887725001495",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Electrolyte Beverage 887725001495"
+    },
+    {
+      "upc": "99668877",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Electrolyte Beverage 99668877"
+    },
+    {
+      "upc": "887725001303",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Electrolyte Beverage Blue Raspberry"
+    },
+    {
+      "upc": "887725001426",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Electrolyte Drink Mix Fruit Punch"
+    },
+    {
+      "upc": "887725002416",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Electrolyte Drink, Cherry Ice"
+    },
+    {
+      "upc": "887725001525",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Fruit Punch"
+    },
+    {
+      "upc": "887725001488",
+      "brand": "Electrolit",
+      "item_name": "Electrolit Grape"
+    }
+  ]
+}

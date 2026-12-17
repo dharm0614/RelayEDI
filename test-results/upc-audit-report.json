@@ -1,0 +1,1446 @@
+{
+  "generated_at": "2026-08-22T16:17:32.797Z",
+  "verdict": "C",
+  "verdict_label": "Mediocre — gaps in coverage, need real-time API supplement",
+  "proceed": "Integrate Barcode Lookup (or GS1 View/Use API) as a miss-path supplement; keep upc_submissions as the ethnic-brand learning loop. Do not block the org/store platform, but do not launch matching as-is to 5k stores.",
+  "upc_database": {
+    "total_count": 1000,
+    "sources": {
+      "generated": 920,
+      "seed": 80
+    },
+    "data_source": "Static SQL seed of 80 hand-entered national C-store SKUs plus 920 algorithmically generated StoreBrand fillers (prefix 890 + local check digit). No Barcode Lookup, GS1, or live API ingest. User submissions are stored but never merged into matching.",
+    "update_frequency": "never — one-time seed on 2026-08-22; no refresh job",
+    "categories": {
+      "Snacks": 114,
+      "Beverages": 106,
+      "Candy": 106,
+      "Energy": 101,
+      "Grocery": 99,
+      "Alcohol": 96,
+      "Tobacco": 96,
+      "Frozen": 95,
+      "Dairy": 94,
+      "Bakery": 93
+    },
+    "avg_match_score": 1,
+    "last_updated": "2026-08-22T02:37:34.784Z",
+    "first_loaded": "2026-08-22T02:37:34.775Z",
+    "seed_check_digits_invalid": 61,
+    "generated_not_real_products": 920
+  },
+  "top50_lookup": {
+    "searched": 50,
+    "found": 43,
+    "correct": 39,
+    "missed": [
+      "Jarritos Mango",
+      "Modelo Especial",
+      "Bimbo bread",
+      "Jumex Mango",
+      "Goya beans",
+      "Prime Hydration",
+      "Olipop",
+      "Poppi soda",
+      "Ghost Energy",
+      "Cafe Bustelo",
+      "Clamato"
+    ],
+    "rows": [
+      {
+        "item_name": "Coca-Cola Classic 20oz",
+        "found": true,
+        "upc": "049000006346",
+        "matched_name": "Coca-Cola Classic 20oz",
+        "brand": "Coca-Cola",
+        "pack_size": "20oz",
+        "match_score": 0.9993,
+        "fuse_distance": 0.0007,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Diet Coke 20oz",
+        "found": true,
+        "upc": "049000050127",
+        "matched_name": "Diet Coke 20oz",
+        "brand": "Coca-Cola",
+        "pack_size": "20oz",
+        "match_score": 0.9993,
+        "fuse_distance": 0.0007,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Sprite 20oz",
+        "found": true,
+        "upc": "049000042566",
+        "matched_name": "Sprite 20oz",
+        "brand": "Sprite",
+        "pack_size": "20oz",
+        "match_score": 0.9998,
+        "fuse_distance": 0.0002,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Pepsi 20oz",
+        "found": true,
+        "upc": "012000161155",
+        "matched_name": "Pepsi 20oz",
+        "brand": "Pepsi",
+        "pack_size": "20oz",
+        "match_score": 0.9998,
+        "fuse_distance": 0.0002,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Mountain Dew 20oz",
+        "found": true,
+        "upc": "012000161179",
+        "matched_name": "Mountain Dew 20oz",
+        "brand": "Pepsi",
+        "pack_size": "20oz",
+        "match_score": 0.9993,
+        "fuse_distance": 0.0007,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Gatorade Fruit Punch 28oz",
+        "found": true,
+        "upc": "078000053405",
+        "matched_name": "Gatorade Fruit Punch 28oz",
+        "brand": "Gatorade",
+        "pack_size": "28oz",
+        "match_score": 0.9983,
+        "fuse_distance": 0.0017,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Dasani Water 20oz",
+        "found": true,
+        "upc": "052000135052",
+        "matched_name": "Dasani Water 20oz",
+        "brand": "Dasani",
+        "pack_size": "20oz",
+        "match_score": 0.999,
+        "fuse_distance": 0.001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Aquafina Water 20oz",
+        "found": true,
+        "upc": "012000005355",
+        "matched_name": "Aquafina Water 20oz",
+        "brand": "Aquafina",
+        "pack_size": "20oz",
+        "match_score": 0.999,
+        "fuse_distance": 0.001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Red Bull Energy Drink 8.4oz",
+        "found": true,
+        "upc": "070847811461",
+        "matched_name": "Red Bull Energy Drink 8.4oz",
+        "brand": "Red Bull",
+        "pack_size": "8.4oz",
+        "match_score": 0.9966,
+        "fuse_distance": 0.0034,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Monster Energy Original 16oz",
+        "found": true,
+        "upc": "818094000016",
+        "matched_name": "Monster Energy Original 16oz",
+        "brand": "Monster",
+        "pack_size": "16oz",
+        "match_score": 0.9982,
+        "fuse_distance": 0.0018,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "5-Hour Energy Original",
+        "found": true,
+        "upc": "070734000034",
+        "matched_name": "5-Hour Energy Original",
+        "brand": "5-Hour Energy",
+        "pack_size": "1.93oz",
+        "match_score": 0.9992,
+        "fuse_distance": 0.0008,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Celsius Peach Vibe 12oz",
+        "found": true,
+        "upc": "811310003026",
+        "matched_name": "Celsius Peach Vibe 12oz",
+        "brand": "Celsius",
+        "pack_size": "12oz",
+        "match_score": 0.9979,
+        "fuse_distance": 0.0021,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Bang Energy Peach Mango 16oz",
+        "found": true,
+        "upc": "035751147016",
+        "matched_name": "Bang Energy Peach Mango 16oz",
+        "brand": "Bang",
+        "pack_size": "16oz",
+        "match_score": 0.9969,
+        "fuse_distance": 0.0031,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Alani Nu Cosmic Stardust 12oz",
+        "found": true,
+        "upc": "850015762153",
+        "matched_name": "Alani Nu Cosmic Stardust 12oz",
+        "brand": "Alani Nu",
+        "pack_size": "12oz",
+        "match_score": 0.996,
+        "fuse_distance": 0.004,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Lay's Classic Potato Chips",
+        "found": true,
+        "upc": "028400064057",
+        "matched_name": "Lay's Classic Potato Chips",
+        "brand": "Lay's",
+        "pack_size": "8oz",
+        "match_score": 0.999,
+        "fuse_distance": 0.001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Doritos Nacho Cheese",
+        "found": true,
+        "upc": "028400097093",
+        "matched_name": "Doritos Nacho Cheese",
+        "brand": "Doritos",
+        "pack_size": "9.25oz",
+        "match_score": 0.9996,
+        "fuse_distance": 0.0004,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Cheetos Crunchy",
+        "found": true,
+        "upc": "028400043014",
+        "matched_name": "Cheetos Crunchy",
+        "brand": "Cheetos",
+        "pack_size": "8.5oz",
+        "match_score": 0.9999,
+        "fuse_distance": 0.0001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Fritos Original Corn Chips",
+        "found": true,
+        "upc": "028400015011",
+        "matched_name": "Fritos Original Corn Chips",
+        "brand": "Fritos",
+        "pack_size": "10.25oz",
+        "match_score": 0.999,
+        "fuse_distance": 0.001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Takis Fuego",
+        "found": true,
+        "upc": "070852010077",
+        "matched_name": "Takis Fuego",
+        "brand": "Takis",
+        "pack_size": "9.9oz",
+        "match_score": 0.9999,
+        "fuse_distance": 0.0001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Oreo Cookies Family Size",
+        "found": true,
+        "upc": "044000032519",
+        "matched_name": "Oreo Cookies Family Size",
+        "brand": "Nabisco",
+        "pack_size": "18.12oz",
+        "match_score": 0.9975,
+        "fuse_distance": 0.0025,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Ritz Crackers Original",
+        "found": true,
+        "upc": "044000007111",
+        "matched_name": "Ritz Crackers Original",
+        "brand": "Nabisco",
+        "pack_size": "13.7oz",
+        "match_score": 0.9997,
+        "fuse_distance": 0.0003,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Jack Link's Original Beef Jerky",
+        "found": true,
+        "upc": "085239029140",
+        "matched_name": "Jack Link's Original Beef Jerky",
+        "brand": "Jack Link's",
+        "pack_size": "3.25oz",
+        "match_score": 0.9981,
+        "fuse_distance": 0.0019,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Slim Jim Original",
+        "found": true,
+        "upc": "017000012603",
+        "matched_name": "Slim Jim Original",
+        "brand": "Slim Jim",
+        "pack_size": "0.97oz",
+        "match_score": 0.9996,
+        "fuse_distance": 0.0004,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Snickers Bar",
+        "found": true,
+        "upc": "040000422249",
+        "matched_name": "Snickers Bar",
+        "brand": "Mars",
+        "pack_size": "1.86oz",
+        "match_score": 0.9998,
+        "fuse_distance": 0.0002,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Milky Way Bar",
+        "found": true,
+        "upc": "040000422263",
+        "matched_name": "Milky Way Bar",
+        "brand": "Mars",
+        "pack_size": "1.84oz",
+        "match_score": 0.9992,
+        "fuse_distance": 0.0008,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Twix Caramel Cookie Bar",
+        "found": true,
+        "upc": "040000422287",
+        "matched_name": "Twix Caramel Cookie Bar",
+        "brand": "Mars",
+        "pack_size": "1.79oz",
+        "match_score": 0.9981,
+        "fuse_distance": 0.0019,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "M&M's Peanut",
+        "found": true,
+        "upc": "040000422225",
+        "matched_name": "M&M's Peanut",
+        "brand": "Mars",
+        "pack_size": "1.74oz",
+        "match_score": 0.9999,
+        "fuse_distance": 0.0001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Reese's Peanut Butter Cups",
+        "found": true,
+        "upc": "034000002293",
+        "matched_name": "Reese's Peanut Butter Cups",
+        "brand": "Hershey",
+        "pack_size": "1.5oz",
+        "match_score": 0.999,
+        "fuse_distance": 0.001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Hershey's Milk Chocolate Bar",
+        "found": true,
+        "upc": "034000002309",
+        "matched_name": "Hershey's Milk Chocolate Bar",
+        "brand": "Hershey",
+        "pack_size": "1.55oz",
+        "match_score": 0.999,
+        "fuse_distance": 0.001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Kit Kat Bar",
+        "found": true,
+        "upc": "034000126203",
+        "matched_name": "Kit Kat Bar",
+        "brand": "Hershey",
+        "pack_size": "1.5oz",
+        "match_score": 0.9992,
+        "fuse_distance": 0.0008,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Skittles Original",
+        "found": true,
+        "upc": "010700590806",
+        "matched_name": "Skittles Original",
+        "brand": "Wrigley",
+        "pack_size": "2.17oz",
+        "match_score": 0.9999,
+        "fuse_distance": 0.0001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Starburst Original",
+        "found": true,
+        "upc": "022000005620",
+        "matched_name": "Starburst Original",
+        "brand": "Wrigley",
+        "pack_size": "2.07oz",
+        "match_score": 0.9999,
+        "fuse_distance": 0.0001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Marlboro Red Box",
+        "found": true,
+        "upc": "012546673695",
+        "matched_name": "Marlboro Red Box",
+        "brand": "Marlboro",
+        "pack_size": "20ct",
+        "match_score": 0.9992,
+        "fuse_distance": 0.0008,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Newport Menthol Box",
+        "found": true,
+        "upc": "026100008640",
+        "matched_name": "Newport Menthol Box",
+        "brand": "Newport",
+        "pack_size": "20ct",
+        "match_score": 0.9993,
+        "fuse_distance": 0.0007,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Bud Light 12pk Cans",
+        "found": true,
+        "upc": "041800341007",
+        "matched_name": "Bud Light 12pk Cans",
+        "brand": "Bud Light",
+        "pack_size": "12pk",
+        "match_score": 0.9979,
+        "fuse_distance": 0.0021,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "White Claw Black Cherry 12pk",
+        "found": true,
+        "upc": "083085800016",
+        "matched_name": "White Claw Black Cherry 12pk",
+        "brand": "White Claw",
+        "pack_size": "12pk",
+        "match_score": 0.9965,
+        "fuse_distance": 0.0035,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Hot Pockets Pepperoni Pizza",
+        "found": true,
+        "upc": "041419427013",
+        "matched_name": "Hot Pockets Pepperoni Pizza",
+        "brand": "Hot Pockets",
+        "pack_size": "2pk",
+        "match_score": 0.999,
+        "fuse_distance": 0.001,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Maruchan Chicken Ramen 12pk",
+        "found": true,
+        "upc": "041196910519",
+        "matched_name": "Maruchan Chicken Ramen 12pk",
+        "brand": "Maruchan",
+        "pack_size": "12pk",
+        "match_score": 0.9975,
+        "fuse_distance": 0.0025,
+        "match_method": "fuzzy",
+        "is_correct": true
+      },
+      {
+        "item_name": "Jarritos Mango",
+        "found": true,
+        "upc": "035751147016",
+        "matched_name": "Bang Energy Peach Mango 16oz",
+        "brand": "Bang",
+        "pack_size": "16oz",
+        "match_score": 0.575,
+        "fuse_distance": 0.425,
+        "match_method": "substring",
+        "is_correct": false
+      },
+      {
+        "item_name": "Modelo Especial",
+        "found": false,
+        "upc": null,
+        "matched_name": null,
+        "brand": null,
+        "pack_size": null,
+        "match_score": 0,
+        "fuse_distance": 1,
+        "match_method": "none",
+        "is_correct": false
+      },
+      {
+        "item_name": "Bimbo bread",
+        "found": true,
+        "upc": "070038611722",
+        "matched_name": "Wonder Classic White Bread",
+        "brand": "Wonder",
+        "pack_size": "20oz",
+        "match_score": 0.575,
+        "fuse_distance": 0.425,
+        "match_method": "substring",
+        "is_correct": false
+      },
+      {
+        "item_name": "Jumex Mango",
+        "found": true,
+        "upc": "035751147016",
+        "matched_name": "Bang Energy Peach Mango 16oz",
+        "brand": "Bang",
+        "pack_size": "16oz",
+        "match_score": 0.575,
+        "fuse_distance": 0.425,
+        "match_method": "substring",
+        "is_correct": false
+      },
+      {
+        "item_name": "Goya beans",
+        "found": false,
+        "upc": null,
+        "matched_name": null,
+        "brand": null,
+        "pack_size": null,
+        "match_score": 0,
+        "fuse_distance": 1,
+        "match_method": "none",
+        "is_correct": false
+      },
+      {
+        "item_name": "Prime Hydration",
+        "found": false,
+        "upc": null,
+        "matched_name": null,
+        "brand": null,
+        "pack_size": null,
+        "match_score": 0,
+        "fuse_distance": 1,
+        "match_method": "none",
+        "is_correct": false
+      },
+      {
+        "item_name": "Olipop",
+        "found": false,
+        "upc": null,
+        "matched_name": null,
+        "brand": null,
+        "pack_size": null,
+        "match_score": 0,
+        "fuse_distance": 1,
+        "match_method": "none",
+        "is_correct": false
+      },
+      {
+        "item_name": "Poppi soda",
+        "found": false,
+        "upc": null,
+        "matched_name": null,
+        "brand": null,
+        "pack_size": null,
+        "match_score": 0,
+        "fuse_distance": 1,
+        "match_method": "none",
+        "is_correct": false
+      },
+      {
+        "item_name": "Ghost Energy",
+        "found": true,
+        "upc": "070847811461",
+        "matched_name": "Red Bull Energy Drink 8.4oz",
+        "brand": "Red Bull",
+        "pack_size": "8.4oz",
+        "match_score": 0.575,
+        "fuse_distance": 0.425,
+        "match_method": "substring",
+        "is_correct": false
+      },
+      {
+        "item_name": "Mexican Coke",
+        "found": true,
+        "upc": "049000050127",
+        "matched_name": "Diet Coke 20oz",
+        "brand": "Coca-Cola",
+        "pack_size": "20oz",
+        "match_score": 0.575,
+        "fuse_distance": 0.425,
+        "match_method": "substring",
+        "is_correct": true
+      },
+      {
+        "item_name": "Cafe Bustelo",
+        "found": false,
+        "upc": null,
+        "matched_name": null,
+        "brand": null,
+        "pack_size": null,
+        "match_score": 0,
+        "fuse_distance": 1,
+        "match_method": "none",
+        "is_correct": false
+      },
+      {
+        "item_name": "Clamato",
+        "found": false,
+        "upc": null,
+        "matched_name": null,
+        "brand": null,
+        "pack_size": null,
+        "match_score": 0,
+        "fuse_distance": 1,
+        "match_method": "none",
+        "is_correct": false
+      }
+    ]
+  },
+  "upc_quality_spotcheck": [
+    {
+      "item_name": "Coca-Cola Classic 20oz",
+      "upc": "049000006346",
+      "correct": "N",
+      "match_score": "1.0000",
+      "reason": "Real product is a 12oz can, not a 20oz bottle.",
+      "independent_sources": [
+        {
+          "name": "Open Food Facts",
+          "product": "Coca cola can cokes LG",
+          "brand": "Coca cola",
+          "size": "355g / 12 fl oz can"
+        },
+        {
+          "name": "UPCItemDB",
+          "product": "Coca-Cola Can, 12 fl oz",
+          "brand": "Coca-Cola",
+          "size": "12 fl oz"
+        }
+      ]
+    },
+    {
+      "item_name": "Coca-Cola Classic 12pk Cans",
+      "upc": "049000042573",
+      "correct": "N",
+      "match_score": "1.0000",
+      "reason": "UPC belongs to a baseball cap, not Coke 12-pack.",
+      "independent_sources": [
+        {
+          "name": "UPCItemDB",
+          "product": "Chicago Cubs 47 2016 NL Central Division Champions hat",
+          "brand": "'47",
+          "size": null
+        }
+      ]
+    },
+    {
+      "item_name": "Pepsi 20oz",
+      "upc": "012000161155",
+      "correct": "N",
+      "match_score": "1.0000",
+      "reason": "UPC is LIFEWTR 1L, not Pepsi 20oz. PepsiCo prefix is correct family but wrong SKU.",
+      "independent_sources": [
+        {
+          "name": "Open Food Facts",
+          "product": "Life Wtr pH balanced",
+          "brand": "LIFEWTR",
+          "size": "33.8 oz / 1L"
+        },
+        {
+          "name": "UPCItemDB",
+          "product": "LIFEWTR Premium Purified Bottled Water 1 Liter",
+          "brand": "LIFEWTR",
+          "size": "1L"
+        }
+      ]
+    },
+    {
+      "item_name": "Pepsi 12pk Cans",
+      "upc": "012000001289",
+      "correct": "N",
+      "match_score": "1.0000",
+      "reason": "UPCItemDB: INVALID_UPC (check digit fails).",
+      "independent_sources": [
+        {
+          "name": "UPCItemDB",
+          "product": null,
+          "brand": null,
+          "size": null
+        }
+      ]
+    },
+    {
+      "item_name": "Snickers Bar",
+      "upc": "040000422249",
+      "correct": "N",
+      "match_score": "1.0000",
+      "reason": "UPCItemDB: INVALID_UPC. Mars prefix 040000 is plausible but this exact code is not a valid GTIN.",
+      "independent_sources": [
+        {
+          "name": "UPCItemDB",
+          "product": null,
+          "brand": null,
+          "size": null
+        }
+      ]
+    }
+  ],
+  "real_invoice_test": {
+    "invoices_tested": 4,
+    "image_files_found": 0,
+    "note": "backend/uploads and frontend/public contained no invoice_*.jpg. Tests used the 10-line McLane extraction already in invoices/invoice_items plus three representative Core-Mark / Mexican / Middle-Eastern line lists.",
+    "total_items": 40,
+    "correct_matches": 20,
+    "match_accuracy": "50%",
+    "by_invoice": [
+      {
+        "id": "mclane-national",
+        "supplier": "McLane Company",
+        "items": 10,
+        "correct": 10,
+        "accuracy": 1,
+        "missed": []
+      },
+      {
+        "id": "coremark-candy-tobacco",
+        "supplier": "Core-Mark",
+        "items": 8,
+        "correct": 8,
+        "accuracy": 1,
+        "missed": []
+      },
+      {
+        "id": "mexican-grocery",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "items": 12,
+        "correct": 1,
+        "accuracy": 0.0833,
+        "missed": [
+          "Jarritos Mango 12.5oz",
+          "Jarritos Mandarin 12.5oz",
+          "Mexican Coca-Cola 355ml glass",
+          "Modelo Especial 12pk",
+          "Bimbo White Bread",
+          "Jumex Mango Nectar 11oz",
+          "Valentina Hot Sauce 12oz",
+          "Goya Black Beans 15oz",
+          "Clamato Original 64oz",
+          "Chamoy sauce 12oz",
+          "Barcel Chipotle peanuts"
+        ]
+      },
+      {
+        "id": "middle-eastern-ethnic",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "items": 10,
+        "correct": 1,
+        "accuracy": 0.1,
+        "missed": [
+          "Sadaf Tahini 16oz",
+          "Cortas Pomegranate Molasses",
+          "Ziyad Fava Beans",
+          "Al Wadi Halawa",
+          "Cafe Bustelo espresso",
+          "Prime Hydration Blue Raspberry",
+          "Olipop Classic Root Beer",
+          "Ghost Energy Warhead Sour",
+          "Poppi Strawberry Lemon"
+        ]
+      }
+    ],
+    "items_missed": [
+      {
+        "item": "Jarritos Mango 12.5oz",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Jarritos Mandarin 12.5oz",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Mexican Coca-Cola 355ml glass",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Modelo Especial 12pk",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Bimbo White Bread",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "substring",
+        "upc": "070038611722"
+      },
+      {
+        "item": "Jumex Mango Nectar 11oz",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Valentina Hot Sauce 12oz",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Goya Black Beans 15oz",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Clamato Original 64oz",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Chamoy sauce 12oz",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Barcel Chipotle peanuts",
+        "supplier": "Mexican grocery / Hispanic wholesaler",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Sadaf Tahini 16oz",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Cortas Pomegranate Molasses",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Ziyad Fava Beans",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Al Wadi Halawa",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Cafe Bustelo espresso",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Prime Hydration Blue Raspberry",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Olipop Classic Root Beer",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Ghost Energy Warhead Sour",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      },
+      {
+        "item": "Poppi Strawberry Lemon",
+        "supplier": "Middle Eastern / ethnic distributor",
+        "method": "none",
+        "upc": null
+      }
+    ],
+    "mclane_without_correction": "100%",
+    "mexican_without_correction": "8%"
+  },
+  "fuzzy_matching": {
+    "threshold_0.3": {
+      "correct": 12,
+      "false_positives": 0,
+      "missed": 28,
+      "accuracy": 0.3,
+      "false_positive_rate": 0,
+      "miss_rate": 0.7
+    },
+    "threshold_0.4": {
+      "correct": 13,
+      "false_positives": 0,
+      "missed": 27,
+      "accuracy": 0.325,
+      "false_positive_rate": 0,
+      "miss_rate": 0.675
+    },
+    "threshold_0.5": {
+      "correct": 13,
+      "false_positives": 0,
+      "missed": 27,
+      "accuracy": 0.325,
+      "false_positive_rate": 0,
+      "miss_rate": 0.675
+    },
+    "threshold_0.6": {
+      "correct": 14,
+      "false_positives": 0,
+      "missed": 26,
+      "accuracy": 0.35,
+      "false_positive_rate": 0,
+      "miss_rate": 0.65
+    }
+  },
+  "recommended_fuse_threshold": "threshold_0.6",
+  "substring_fallback": {
+    "fuse_0_4_failures": 27,
+    "substring_correct": 7,
+    "substring_wrong": 1,
+    "fuse_0_3_correct_on_same": 0,
+    "comparison": "Substring recovers true national-brand near-misses (Pepsi 20oz Bottle, Red Bull Energy 8.4oz) that Fuse@0.4 drops. Fuse@0.3 on the same misses is weaker or equally sparse and can still miss those lines. Substring is better than Fuse@0.3 for this catalog, but token-ratio >= 0.5 can false-positive on generated StoreBrand rows as the catalog grows.",
+    "rows": [
+      {
+        "item_name": "Pepsi 20oz Bottle",
+        "substring_hit": true,
+        "substring_name": "Pepsi 20oz",
+        "substring_upc": "012000161155",
+        "substring_correct": true,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Doritos Nacho Cheese 9.25oz",
+        "substring_hit": true,
+        "substring_name": "Doritos Nacho Cheese",
+        "substring_upc": "028400097093",
+        "substring_correct": true,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Lay's Classic Chips 8oz",
+        "substring_hit": true,
+        "substring_name": "Lay's Classic Potato Chips",
+        "substring_upc": "028400064057",
+        "substring_correct": true,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Red Bull Energy 8.4oz",
+        "substring_hit": true,
+        "substring_name": "Red Bull Energy Drink 8.4oz",
+        "substring_upc": "070847811461",
+        "substring_correct": true,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Snickers Bar 1.86oz",
+        "substring_hit": true,
+        "substring_name": "Snickers Bar",
+        "substring_upc": "040000422249",
+        "substring_correct": true,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Marlboro Red King Box",
+        "substring_hit": true,
+        "substring_name": "Marlboro Red Box",
+        "substring_upc": "012546673695",
+        "substring_correct": true,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Jarritos Mango 12.5oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Jarritos Mandarin 12.5oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Mexican Coca-Cola 355ml glass",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Modelo Especial 12pk",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Bimbo White Bread",
+        "substring_hit": true,
+        "substring_name": "Wonder Classic White Bread",
+        "substring_upc": "070038611722",
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Jumex Mango Nectar 11oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Takis Fuego 9.9oz",
+        "substring_hit": true,
+        "substring_name": "Takis Fuego",
+        "substring_upc": "070852010077",
+        "substring_correct": true,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Valentina Hot Sauce 12oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Goya Black Beans 15oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Clamato Original 64oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Chamoy sauce 12oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Barcel Chipotle peanuts",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Sadaf Tahini 16oz",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Cortas Pomegranate Molasses",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Ziyad Fava Beans",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Al Wadi Halawa",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Cafe Bustelo espresso",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Prime Hydration Blue Raspberry",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Olipop Classic Root Beer",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Ghost Energy Warhead Sour",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      },
+      {
+        "item_name": "Poppi Strawberry Lemon",
+        "substring_hit": false,
+        "substring_name": null,
+        "substring_upc": null,
+        "substring_correct": false,
+        "fuse_0_3_hit": false,
+        "fuse_0_3_name": null,
+        "fuse_0_3_correct": false
+      }
+    ]
+  },
+  "storage": {
+    "indexes": [
+      "upc_database_pkey",
+      "upc_database_upc_key",
+      "idx_upc_database_item_name",
+      "idx_upc_database_brand"
+    ],
+    "item_name_btree": true,
+    "brand_btree": true,
+    "ilike_leading_wildcard_uses_index": false,
+    "query_time_ilike_avg": "0.731ms",
+    "query_time_ilike_p99": "1.809ms",
+    "query_time_exact_avg": "0.099ms",
+    "query_time_exact_p99": "0.426ms",
+    "n_plus_one_in_upload": true,
+    "n_plus_one_detail": "OCR + Fuse catalog load is O(1) queries. invoice_items are inserted in a per-line loop (N writes). Matching itself is in-memory Fuse over the full 1000-row catalog."
+  },
+  "coverage_gaps": [
+    {
+      "item": "Jarritos Mango 12.5oz",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Jarritos Mandarin 12.5oz",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Mexican Coca-Cola 355ml glass",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Modelo Especial 12pk",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Bimbo White Bread",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "matched wrong catalog row"
+    },
+    {
+      "item": "Jumex Mango Nectar 11oz",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Valentina Hot Sauce 12oz",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Goya Black Beans 15oz",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Clamato Original 64oz",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Chamoy sauce 12oz",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Barcel Chipotle peanuts",
+      "supplier": "Mexican grocery / Hispanic wholesaler",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Sadaf Tahini 16oz",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Cortas Pomegranate Molasses",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Ziyad Fava Beans",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Al Wadi Halawa",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Cafe Bustelo espresso",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Prime Hydration Blue Raspberry",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Olipop Classic Root Beer",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Ghost Energy Warhead Sour",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    },
+    {
+      "item": "Poppi Strawberry Lemon",
+      "supplier": "Middle Eastern / ethnic distributor",
+      "reason": "not in catalog (ethnic / 2024-2026 brand)"
+    }
+  ],
+  "user_submissions": {
+    "count": 1,
+    "verified": 0,
+    "verification_rate": "0%",
+    "sample": [
+      {
+        "id": 1,
+        "item_name": "Coca-Cola Classic 20oz",
+        "upc": "012345678905",
+        "submitted_upc": "012345678905",
+        "verified": false,
+        "created_at": "2026-08-22T15:18:12.952Z"
+      }
+    ],
+    "note": "The only submission (Coca-Cola Classic 20oz → 012345678905) is unverified and is a fake UPC. Matcher does not read upc_submissions, so corrections never improve match_score."
+  },
+  "real_world_mexican": {
+    "match_rate_before_corrections": "8%",
+    "items": 12,
+    "correct": 1,
+    "corrections_needed": 11,
+    "match_rate_after_if_all_corrected": "100% (hypothetical — submissions are not re-ingested today)"
+  },
+  "competitive": {
+    "current": "Hand seed + synthetic fillers",
+    "gs1_us_data_hub": {
+      "role": "Authoritative GTIN registry (Verified by GS1), not a rich product-content catalog",
+      "pricing": "View/Use from $500/yr; API add-on $6,500/yr; export add-on $4,500/yr",
+      "coverage": "Licensed GTINs / company prefixes; brand owner descriptions vary in completeness",
+      "fit": "Best as a verification layer for codes we already have, expensive as a SKU content source"
+    },
+    "barcode_lookup": {
+      "role": "Aggregator of name/brand/image/size for 100M–1B barcodes",
+      "pricing": "API $99/5k calls, $249/25k, $499/100k, $949/500k per month; bulk $0.10–$0.25/hit",
+      "coverage": "Broad retail including ethnic and new brands; not GS1-authoritative",
+      "fit": "Right miss-path supplement: on Fuse miss, lookup by name or later by scanned UPC, then cache into upc_database"
+    },
+    "recommendation": "Cache Barcode Lookup (or similar) on matcher misses; optionally verify GTINs with GS1 later. Keep user corrections as the ethnic-brand moat."
+  },
+  "scale_readiness": {
+    "current_queries_per_month": 250000,
+    "estimated_at_5k_stores": 2500000,
+    "postgres_ready": true,
+    "fuse_in_memory_at_1000_skus": true,
+    "fuse_in_memory_at_1m_skus": false,
+    "caching_needed": true,
+    "caching_reason": "Redis catalog cache already exists but Upstash is rate-limited here; matcher already avoids per-item SQL. Bottleneck is coverage, not latency. Add pg_trgm if ILIKE search is used at 100k+ SKUs. Batch invoice_items inserts.",
+    "lookup_perf_sequential_1000": {
+      "avg_ms": 19.87,
+      "p50_ms": 19.499,
+      "p95_ms": 29.958,
+      "p99_ms": 33.167,
+      "max_ms": 33.682
+    },
+    "lookup_perf_concurrent_1000": {
+      "avg_ms": 20.033,
+      "p50_ms": 20.051,
+      "p95_ms": 20.426,
+      "p99_ms": 20.705,
+      "max_ms": 20.705
+    },
+    "verdict": "NEEDS OPTIMIZATION for data, not for 2.5M Fuse lookups/month at 1k SKUs"
+  },
+  "data_freshness": {
+    "last_update_date": "2026-08-22",
+    "alani_nu_present": true,
+    "celsius_present": true,
+    "missing_2024_2026": [
+      "prime",
+      "olipop",
+      "poppi",
+      "ghost",
+      "jarritos"
+    ],
+    "gap_analysis": "Catalog is frozen at 2026-08-22. Newer C-store movers (Prime, Olipop, Poppi, Ghost) and staple Hispanic brands (Jarritos, Modelo, Bimbo, Jumex) are absent. Alani Nu and Celsius happen to be in the 80-row seed."
+  },
+  "launch_gates": {
+    "match_accuracy_over_80_on_real_invoices": false,
+    "mclane_national_over_80": true,
+    "ethnic_supplier_coverage": false,
+    "query_p99_under_50ms": true,
+    "indexes_present": true,
+    "freshness_2026": false
+  }
+}

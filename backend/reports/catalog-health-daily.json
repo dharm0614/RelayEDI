@@ -1,0 +1,24 @@
+{
+  "period": "daily",
+  "scanned": 4141186,
+  "counts": {
+    "total": 4141186,
+    "null_brand": 0,
+    "null_name": 0,
+    "null_size": 2744279,
+    "null_flavor": 0,
+    "garbage_size": 0,
+    "invalid_barcode": 72,
+    "valid": 184672,
+    "warning": 19716,
+    "rejected": 72,
+    "review": 2744942,
+    "unvalidated": 1191784
+  },
+  "issues_found": 72,
+  "data_quality_score": 99.999,
+  "alerts": [
+    "invalid barcodes: 72"
+  ],
+  "pass": false
+}

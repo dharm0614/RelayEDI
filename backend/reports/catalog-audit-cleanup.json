@@ -1,0 +1,154 @@
+{
+  "phase": 1,
+  "dry_run": false,
+  "duration_ms": 94744,
+  "before": {
+    "total": 4141186,
+    "null_brand": 0,
+    "null_name": 0,
+    "null_size": 2744319,
+    "null_flavor": 0,
+    "garbage_size": 0,
+    "invalid_barcode": 72,
+    "valid": 4,
+    "warning": 19676,
+    "rejected": 72,
+    "review": 36502,
+    "unvalidated": 4084932
+  },
+  "after": {
+    "total": 4141186,
+    "null_brand": 0,
+    "null_name": 0,
+    "null_size": 2744279,
+    "null_flavor": 0,
+    "garbage_size": 0,
+    "invalid_barcode": 72,
+    "valid": 4,
+    "warning": 19716,
+    "rejected": 72,
+    "review": 36462,
+    "unvalidated": 4084932
+  },
+  "stats": {
+    "scanned": 4141186,
+    "null_fields_fixed": 0,
+    "null_fields_rejected": 0,
+    "garbage_fixed": 40,
+    "garbage_rejected": 0,
+    "flavors_mapped": 0,
+    "barcodes_invalid": 72,
+    "duplicates_flagged": 501,
+    "duplicates_merged": 0,
+    "self_match_scanned": 40,
+    "self_match_failed": 17,
+    "self_match_fixed": 17
+  },
+  "self_match_failures": [
+    {
+      "upc": "814285000111",
+      "item_name": "Jarritos Mango 12.5oz ethnic-moat-1787695777233",
+      "matched": "700000000009",
+      "line": "Jarritos Mango 12.5oz ethnic-moat-1787695777233 mango 12.5oz"
+    },
+    {
+      "upc": "070734000034",
+      "item_name": "5-Hour Energy Original",
+      "matched": null,
+      "line": "5-Hour Energy Original 1.93oz"
+    },
+    {
+      "upc": "041800341007",
+      "item_name": "Bud Light 12pk Cans",
+      "matched": "018200007699",
+      "line": "Bud Light 12pk Cans 12pk"
+    },
+    {
+      "upc": "018200530300",
+      "item_name": "Budweiser 12pk Cans",
+      "matched": "01801828",
+      "line": "Budweiser 12pk Cans 12pk"
+    },
+    {
+      "upc": "040000422218",
+      "item_name": "M&M's Milk Chocolate",
+      "matched": "041376512674",
+      "line": "M&M's Milk Chocolate 1.69oz"
+    },
+    {
+      "upc": "041196910519",
+      "item_name": "Maruchan Chicken Ramen 12pk",
+      "matched": "3542104611876",
+      "line": "Maruchan Chicken Ramen 12pk 12pk"
+    },
+    {
+      "upc": "025500000013",
+      "item_name": "Dutch Apple Pie Single Serve",
+      "matched": "609722589895",
+      "line": "Dutch Apple Pie Single Serve apple 1ct"
+    },
+    {
+      "upc": "070847811461",
+      "item_name": "Red Bull Energy Drink 8.4oz",
+      "matched": "06009120",
+      "line": "Red Bull Energy Drink 8.4oz 8.4oz"
+    },
+    {
+      "upc": "041196010516",
+      "item_name": "Maruchan Beef Ramen 12pk",
+      "matched": "718199322789",
+      "line": "Maruchan Beef Ramen 12pk 12pk"
+    },
+    {
+      "upc": "070847811485",
+      "item_name": "Red Bull Sugar Free 8.4oz",
+      "matched": "06009120",
+      "line": "Red Bull Sugar Free 8.4oz 8.4oz"
+    },
+    {
+      "upc": "028400064057",
+      "item_name": "Lay's Classic Potato Chips",
+      "matched": null,
+      "line": "Lay's Classic Potato Chips 8oz"
+    },
+    {
+      "upc": "818094003703",
+      "item_name": "Monster Energy Zero Ultra 16oz",
+      "matched": "070847037989",
+      "line": "Monster Energy Zero Ultra 16oz 16oz"
+    },
+    {
+      "upc": "030000010407",
+      "item_name": "Quaker Chewy Chocolate Chip Granola Bar",
+      "matched": "59344063",
+      "line": "Quaker Chewy Chocolate Chip Granola Bar 8ct"
+    },
+    {
+      "upc": "018200000018",
+      "item_name": "Michelob Ultra 12pk Bottles",
+      "matched": "018200200595",
+      "line": "Michelob Ultra 12pk Bottles 12pk"
+    },
+    {
+      "upc": "070852010077",
+      "item_name": "Takis Fuego",
+      "matched": "070852010076",
+      "line": "Takis Fuego 9.9oz"
+    },
+    {
+      "upc": "012546673701",
+      "item_name": "Marlboro Gold Box",
+      "matched": "7622100891512",
+      "line": "Marlboro Gold Box 20ct"
+    },
+    {
+      "upc": "049000042573",
+      "item_name": "Coca-Cola Classic 12pk Cans",
+      "matched": "6928804011128",
+      "line": "Coca-Cola Classic 12pk Cans cola 12pk"
+    }
+  ],
+  "data_quality_score": 89.374,
+  "confidence_pct": 89.374,
+  "summary": "4141186 rows scanned. Nulls fixed 0/rejected 0. Garbage fixed 40/rejected 0. Invalid barcodes 72. Duplicates flagged 501 merged 0. Self-match 23/40. Quality 89.374%."
+}

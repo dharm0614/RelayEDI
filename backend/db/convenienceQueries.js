@@ -1,0 +1,42 @@
+/** Brand and category queries used to pull real convenience SKUs from USDA FDC. */
+
+export const CONVENIENCE_QUERIES = [
+  "coca-cola", "diet coke", "sprite", "fanta", "pepsi", "mountain dew", "dr pepper", "7up",
+  "gatorade", "powerade", "dasani", "aquafina", "lifewtr", "arizona tea", "bodyarmor",
+  "red bull", "monster energy", "celsius", "bang energy", "alani nu", "5 hour energy",
+  "prime hydration", "ghost energy", "olipop", "poppi",
+  "lays", "doritos", "cheetos", "fritos", "ruffles", "tostitos", "sunchips", "takis",
+  "barcel", "sabritas", "oreo", "ritz", "chips ahoy", "planters", "slim jim", "jack links",
+  "hostess", "little debbie", "nature valley", "quaker chewy",
+  "snickers", "milky way", "twix", "m&m", "reese", "hershey", "kit kat", "skittles",
+  "starburst", "extra gum", "trident",
+  "jarritos", "jumex", "modelo especial", "corona extra", "pacifico", "tecate",
+  "goya black beans", "goya pinto", "bimbo bread", "marinela", "la costena",
+  "herdez salsa", "valentina", "tajin", "tapatio", "cholula", "cafe bustelo",
+  "maruchan", "nissin cup noodles", "hot pockets", "totino",
+  "white claw", "truly hard seltzer", "bud light", "michelob ultra",
+  "topo chico", "hint water", "smartwater", "vitaminwater",
+  "cheez-it", "goldfish", "pringles", "combos",
+  "sadaf", "ziyad", "cortas", "al wadi",
+];
+
+export const ETHNIC_PRIORITY_QUERIES = [
+  "jarritos mango",
+  "jarritos mandarin",
+  "modelo especial",
+  "takis fuego",
+  "bimbo white bread",
+  "goya black beans",
+  "goya pinto beans",
+  "prime hydration blue raspberry",
+  "mexican coca-cola",
+  "jumex mango",
+  "herdez salsa verde",
+  "valentina hot sauce",
+  "tajin clasico",
+  "marinela gansito",
+  "cafe bustelo",
+  "corona extra",
+  "topo chico",
+  "la costena chipotle",
+];
